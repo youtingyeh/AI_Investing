@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 11:52:39 CST (UTC+8)",
+  "last_updated": "2026-11-30 12:23:57 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -160,6 +160,22 @@
       "market_cap_usd_b": 3633.9,
       "arxiv_papers": [
         {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
+        {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
           "authors": "Xinchi Han, Weihao Jiang et al.",
@@ -174,48 +190,32 @@
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
-          "link": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/",
-          "publisher": "Motley Fool",
+          "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+          "link": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-11-29"
         },
         {
-          "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-          "link": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29"
+          "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-11-30"
         },
         {
-          "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-          "link": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/",
+          "title": "Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity",
+          "link": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/",
           "publisher": "Motley Fool",
-          "published": "2026-11-29"
+          "published": "2026-11-30"
         },
         {
-          "title": "Nvidia faces a troubling new threat in four countries",
-          "link": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries",
-          "publisher": "TheStreet",
-          "published": "2026-11-29"
+          "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today",
+          "link": "https://www.fool.com/investing/2026/11/29/if-you-invested-usd1-000-in-anthropic-at-its-ipo-price-here-s-what-you-d-have-today/",
+          "publisher": "Motley Fool",
+          "published": "2026-11-30"
         }
       ]
     },
@@ -288,6 +288,14 @@
       "market_cap_usd_b": 1491.0,
       "arxiv_papers": [
         {
+          "title": "Beyond 100 GHz Silicon Mach-Zehnder Modulators Enabled by Spatially Selective Optimization",
+          "summary": "The growing demand for higher-capacity optical interconnects in artificial intelligence and high-performance computing calls for silicon modulators with electro-optic bandwidths beyond 100 GHz. Optical and electrical fun...",
+          "authors": "Xingyu Liu, Fengxin Yu et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.35453v1",
+          "category": "Silicon Photonics"
+        },
+        {
           "title": "Ferroionic CuCrP2S6 Integrated Silicon Photonics for Neuromorphic Computing",
           "summary": "Neuromorphic photonic computing calls for optical states that combine stimulus accumulation, spontaneous relaxation, and nonvolatile state retention without continuous power dissipation. Here, we demonstrate a ferroionic...",
           "authors": "Ghada Dushaq, Srinivasa R. Tamalampudi et al.",
@@ -310,40 +318,32 @@
           "published": "2026-11-21",
           "link": "http://arxiv.org/pdf/2611.28875v1",
           "category": "Silicon Photonics"
-        },
-        {
-          "title": "Simultaneous spectral measurement and programmable filtering on a universal silicon photonic chip",
-          "summary": "Spectral measurement and spectral filtering are two fundamental operations in optics, yet they are conventionally implemented using separate optical systems, hindering their simultaneous and programmable operation on a c...",
-          "authors": "Yangyang Wan, Rui Tang et al.",
-          "published": "2026-11-18",
-          "link": "http://arxiv.org/pdf/2611.23667v1",
-          "category": "Silicon Photonics"
         }
       ],
       "news": [
         {
-          "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
-          "link": "https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock",
-          "publisher": "Barchart",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-          "link": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/11/28/broadcom-vs-intel-which-technology-stock-is-a-better-buy-for-2027/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Marvell Stock Heads Into Tuesday’s Earnings on Pace for Its Worst November Since 2000",
-          "link": "https://247wallst.com/investing/2026/11/28/marvell-stock-heads-into-tuesdays-earnings-on-pace-for-its-worst-november-since-2000/",
+          "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+          "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
           "publisher": "24/7 Wall St.",
-          "published": "2026-11-28"
+          "published": "2026-11-29"
+        },
+        {
+          "title": "One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money",
+          "link": "https://www.tikr.com/blog/one-eli-lilly-drug-is-outselling-the-top-ai-lab-on-the-planet-and-it-actually-makes-money?ref=yahoofinance&tlnk=yf-261129-97qp4rfc",
+          "publisher": "TIKR",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
+          "link": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
+          "link": "https://www.tikr.com/blog/broadcom-is-the-real-winner-as-tpus-beat-nvidia-on-performance-per-dollar?ref=yahoofinance&tlnk=yf-261129-97r82662",
+          "publisher": "TIKR",
+          "published": "2026-11-29"
         }
       ]
     },
@@ -416,6 +416,22 @@
       "market_cap_usd_b": 702.6,
       "arxiv_papers": [
         {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
+        {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
           "authors": "Xinchi Han, Weihao Jiang et al.",
@@ -430,48 +446,32 @@
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here’s the Oracle Number That Matters",
-          "link": "https://www.tikr.com/blog/bloom-energy-rose-nearly-7-as-ai-stocks-rebounded-heres-the-oracle-number-that-matters?ref=yahoofinance&tlnk=yf-261128-2374mpmc",
-          "publisher": "TIKR",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Why Is Advanced Micro Devices (AMD) Powering A New U.S. AI Factory?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/why-advanced-micro-devices-amd-151109684.html",
+          "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift",
+          "link": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html",
           "publisher": "Simply Wall St.",
-          "published": "2026-11-28"
+          "published": "2026-11-30"
         },
         {
-          "title": "Intel Is Up 56% in a Year but 59% Off Its June High: Sell, or Load Up?",
-          "link": "https://www.tikr.com/blog/intel-is-up-56-in-a-year-but-59-off-its-june-high-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-x974344g",
-          "publisher": "TIKR",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Marvell Stock Heads Into Tuesday’s Earnings on Pace for Its Worst November Since 2000",
-          "link": "https://247wallst.com/investing/2026/11/28/marvell-stock-heads-into-tuesdays-earnings-on-pace-for-its-worst-november-since-2000/",
+          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
+          "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/",
           "publisher": "24/7 Wall St.",
-          "published": "2026-11-28"
+          "published": "2026-11-29"
+        },
+        {
+          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+          "link": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge.",
+          "link": "https://247wallst.com/investing/2026/11/29/musk-says-superintelligent-ai-erases-software-moats-what-that-means-for-nvidias-cuda-edge/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29"
         }
       ]
     },
@@ -544,6 +544,22 @@
       "market_cap_usd_b": 183.6,
       "arxiv_papers": [
         {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
+        {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
           "authors": "Xinchi Han, Weihao Jiang et al.",
@@ -558,47 +574,31 @@
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
+          "title": "What Arm Holders Bought Into",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holders-bought-170701301.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales “Now Very Achievable”",
+          "link": "https://www.tikr.com/blog/arm-is-down-25-in-a-month-but-rene-haas-calls-2-billion-in-chip-sales-now-very-achievable?ref=yahoofinance&tlnk=yf-261129-w65w92w6",
+          "publisher": "TIKR",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "NVIDIA Soars 20% in a Week on Jensen Huang’s Return: “I Can’t Wait to Get Back to Work”",
+          "link": "https://www.tikr.com/blog/nvidia-soars-20-in-a-week-on-jensen-huangs-return-i-cant-wait-to-get-back-to-work?ref=yahoofinance&tlnk=yf-261128-g3x8rg3f",
+          "publisher": "TIKR",
+          "published": "2026-11-28"
+        },
+        {
           "title": "Jim Cramer Likes Arm Holdings With One Supply Caveat",
           "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-likes-arm-holdings-184936769.html",
           "publisher": "Insider Monkey",
-          "published": "2026-11-27"
-        },
-        {
-          "title": "Arm Holdings Stocks Climb 3.12% as CEO Haas Commits Through 2033",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-stocks-climb-3-180219496.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-27"
-        },
-        {
-          "title": "PLTR vs. ARM: Which AI-Tech Stock is Better Positioned Now?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-arm-ai-tech-165200990.html",
-          "publisher": "Zacks",
-          "published": "2026-11-27"
-        },
-        {
-          "title": "AMD Rises 4% Despite Erste Group Downgrade on Valuation; Marvell Climbs 6%, Intel Gains 5%",
-          "link": "https://247wallst.com/investing/2026/11/27/amd-rises-4-despite-erste-group-downgrade-on-valuation-marvell-climbs-6-intel-gains-5/",
-          "publisher": "24/7 Wall St.",
           "published": "2026-11-27"
         }
       ]
@@ -706,6 +706,12 @@
       ],
       "news": [
         {
+          "title": "Vertiv Just Dropped 27% in a Month and Sits 53% Below Its May High. Time to Sell, or Load Up?",
+          "link": "https://www.tikr.com/blog/vertiv-just-dropped-12-in-a-week-and-sits-51-below-its-may-high-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261129-mgchj65g",
+          "publisher": "TIKR",
+          "published": "2026-11-29"
+        },
+        {
           "title": "Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here’s the Oracle Number That Matters",
           "link": "https://www.tikr.com/blog/bloom-energy-rose-nearly-7-as-ai-stocks-rebounded-heres-the-oracle-number-that-matters?ref=yahoofinance&tlnk=yf-261128-2374mpmc",
           "publisher": "TIKR",
@@ -722,12 +728,6 @@
           "link": "https://www.tikr.com/blog/ge-vernova-just-dropped-18-in-a-month-on-data-center-fears-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261128-923r6rpx",
           "publisher": "TIKR",
           "published": "2026-11-28"
-        },
-        {
-          "title": "Is NextEra A Safe Shelter Or A Fast Borrower?",
-          "link": "https://www.trefis.com/stock/nee/articles/629223/is-nextera-a-safe-shelter-or-a-fast-borrower/2026-11-27",
-          "publisher": "Trefis",
-          "published": "2026-11-27"
         }
       ]
     },
@@ -800,62 +800,62 @@
       "market_cap_usd_b": 3660.0,
       "arxiv_papers": [
         {
-          "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-          "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard ...",
-          "authors": "Zichen Tian, Yudong Lu et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34821v1",
+          "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+          "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, or sequential chains)...",
+          "authors": "Libo Sun, Peixiong He et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36726v1",
           "category": "LLM MoE"
         },
         {
-          "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
-          "summary": "Pipeline parallelism can serve long-context language models on PCIe servers and across heterogeneous GPU clusters. Existing engines split prefill into token chunks to limit decode stalls. The chunk size also sets the GPU...",
-          "authors": "Xiaoqiang Guo, Yifan Lin et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34615v1",
+          "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+          "summary": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffu...",
+          "authors": "Vikhyath Kothamasu, Sandeep Kumar et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36634v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
+          "title": "Iris Content Guard: Conversation Review at Scale",
+          "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs...",
+          "authors": "Anaelia Ovalle, Drew Proud et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36611v1",
           "category": "LLM MoE"
         },
         {
-          "title": "AliceAI-Foundation-80B-A3B-Base",
-          "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under ...",
-          "authors": "Nikolay Skachkov, Ekaterina Redina et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34529v1",
+          "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+          "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyon...",
+          "authors": "Maximilian Kleinegger, Dan Alistarh",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36547v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
-          "link": "https://www.thestreet.com/investing/bill-ackmans-microsoft-sale-hides-a-surprising-310-bet",
-          "publisher": "TheStreet",
+          "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
+          "link": "https://247wallst.com/investing/2026/11/29/bill-gates-parted-with-most-of-his-microsoft-shares-steve-ballmer-kept-most-of-his-through-a-33-fall-and-they-now-pay-him-about-3-million-a-day/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+          "link": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html",
+          "publisher": "Bloomberg",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html",
+          "publisher": "Insider Monkey",
           "published": "2026-11-29"
         },
         {
-          "title": "Is Microsoft Office's Moat In Trouble?",
-          "link": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Morningstar vs. Toast: Which Financial Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/11/28/morningstar-vs-toast-which-financial-stock-is-a-better-buy-for-2027/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy?",
-          "link": "https://www.tikr.com/blog/satya-nadella-if-amazon-doesnt-shop-will-shopify-just-gained-15-in-a-week-time-to-buy?ref=yahoofinance&tlnk=yf-261128-hfv5ff2x",
-          "publisher": "TIKR",
-          "published": "2026-11-28"
+          "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+          "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29"
         }
       ]
     },
@@ -928,62 +928,62 @@
       "market_cap_usd_b": 3380.4,
       "arxiv_papers": [
         {
-          "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-          "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard ...",
-          "authors": "Zichen Tian, Yudong Lu et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34821v1",
+          "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+          "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, or sequential chains)...",
+          "authors": "Libo Sun, Peixiong He et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36726v1",
           "category": "LLM MoE"
         },
         {
-          "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
-          "summary": "Pipeline parallelism can serve long-context language models on PCIe servers and across heterogeneous GPU clusters. Existing engines split prefill into token chunks to limit decode stalls. The chunk size also sets the GPU...",
-          "authors": "Xiaoqiang Guo, Yifan Lin et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34615v1",
+          "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+          "summary": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffu...",
+          "authors": "Vikhyath Kothamasu, Sandeep Kumar et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36634v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
+          "title": "Iris Content Guard: Conversation Review at Scale",
+          "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs...",
+          "authors": "Anaelia Ovalle, Drew Proud et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36611v1",
           "category": "LLM MoE"
         },
         {
-          "title": "AliceAI-Foundation-80B-A3B-Base",
-          "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under ...",
-          "authors": "Nikolay Skachkov, Ekaterina Redina et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34529v1",
+          "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+          "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyon...",
+          "authors": "Maximilian Kleinegger, Dan Alistarh",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36547v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Gemini Neon Predicts XRP’s Price for the End of 2027",
-          "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-predicts-xrps-price-for-the-end-of-2027/",
+          "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
+          "publisher": "Stocktwits",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "AI Stocks Look Cheap, But Skeptics Say It’s a Mirage",
+          "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+          "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
           "publisher": "24/7 Wall St.",
-          "published": "2026-11-28"
+          "published": "2026-11-29"
         },
         {
-          "title": "Spelling Out Intrinsic Value Using the Alphabet",
-          "link": "https://www.fool.com/investing/2026/11/28/spelling-out-intrinsic-value-using-the-alphabet/",
+          "title": "What Amazon Is Really Buying in Its Decart Deal",
+          "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/",
           "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Alphabet Stock Is Near a 52-Week Low. Here's Why I'd Buy the Dip.",
-          "link": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High",
-          "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-names-the-year-bitcoin-could-reclaim-its-126000-all-time-high/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-28"
+          "published": "2026-11-29"
         }
       ]
     },
@@ -1056,6 +1056,22 @@
       "market_cap_usd_b": 2747.8,
       "arxiv_papers": [
         {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
+        {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
           "authors": "Xinchi Han, Weihao Jiang et al.",
@@ -1070,48 +1086,32 @@
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once Told Employees ‘Amazon Will Go Bankrupt.’ Here’s What It Costs a 68-Year-Old With 1,000 Shares to Sell Half",
-          "link": "https://247wallst.com/investing/2026/11/28/jeff-bezos-just-gave-away-nearly-200-million-of-amazon-stock-he-once-told-employees-amazon-will-go-bankrupt-heres-what-it-costs-a-68-year-old-with-1000-shares-to-sell-half/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-29"
+          "title": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr",
+          "publisher": "Stocktwits",
+          "published": "2026-11-30"
         },
         {
-          "title": "Black Friday shoppers send retailers a troubling 82% warning",
-          "link": "https://www.thestreet.com/retail/black-friday-shoppers-send-retailers-a-troubling-82-warning",
+          "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/",
+          "publisher": "Motley Fool",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "Walmart, Amazon, and Target set holiday returns policies",
+          "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target",
           "publisher": "TheStreet",
-          "published": "2026-11-28"
+          "published": "2026-11-30"
         },
         {
-          "title": "Does Retailer Deals Change The Bull Case For Meta (META)?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
-          "link": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq",
-          "publisher": "TIKR",
-          "published": "2026-11-28"
+          "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-11-29"
         }
       ]
     },
@@ -1184,6 +1184,22 @@
       "market_cap_usd_b": 334.0,
       "arxiv_papers": [
         {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
+        {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
           "authors": "Xinchi Han, Weihao Jiang et al.",
@@ -1198,47 +1214,31 @@
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
+          "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+          "link": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle",
+          "link": "https://www.tikr.com/blog/openai-may-not-make-the-likely-survivor-list-per-steve-jurvetson-thats-a-big-problem-for-oracle?ref=yahoofinance&tlnk=yf-261129-xp8f7w6j",
+          "publisher": "TIKR",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "George Soros, Cathie Wood and 2 Other Famous Investors Own CoreWeave. Here’s Who Bought and Sold Recently",
+          "link": "https://www.tikr.com/blog/george-soros-cathie-wood-and-2-other-famous-investors-own-coreweave-heres-who-bought-and-sold-recently?ref=yahoofinance&tlnk=yf-261129-vg8j35fc",
+          "publisher": "TIKR",
+          "published": "2026-11-29"
+        },
+        {
           "title": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk.",
           "link": "https://247wallst.com/investing/2026/11/28/the-cost-of-insuring-spacex-and-oracle-against-default-just-hit-record-highs-wall-street-is-pricing-their-debt-like-junk/",
           "publisher": "24/7 Wall St.",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here’s the Oracle Number That Matters",
-          "link": "https://www.tikr.com/blog/bloom-energy-rose-nearly-7-as-ai-stocks-rebounded-heres-the-oracle-number-that-matters?ref=yahoofinance&tlnk=yf-261128-2374mpmc",
-          "publisher": "TIKR",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "AMD Is Still Up 98% in a Year. Erste Group Says That’s Enough",
-          "link": "https://www.tikr.com/blog/amd-is-still-up-98-in-a-year-erste-group-says-thats-enough?ref=yahoofinance&tlnk=yf-261128-4vhgppmx",
-          "publisher": "TIKR",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "SpaceX Is “a CoreWeave With Some Rockets,” per Patrick Boyle. Its AI Unit Is Now Over Half of Sales",
-          "link": "https://www.tikr.com/blog/spacex-is-a-coreweave-with-some-rockets-per-patrick-boyle-its-ai-unit-is-now-over-half-of-sales?ref=yahoofinance&tlnk=yf-261128-jqm72h56",
-          "publisher": "TIKR",
           "published": "2026-11-28"
         }
       ]
@@ -1312,61 +1312,61 @@
       "market_cap_usd_b": 414.8,
       "arxiv_papers": [
         {
-          "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-          "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard ...",
-          "authors": "Zichen Tian, Yudong Lu et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34821v1",
+          "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+          "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, or sequential chains)...",
+          "authors": "Libo Sun, Peixiong He et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36726v1",
           "category": "LLM MoE"
         },
         {
-          "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
-          "summary": "Pipeline parallelism can serve long-context language models on PCIe servers and across heterogeneous GPU clusters. Existing engines split prefill into token chunks to limit decode stalls. The chunk size also sets the GPU...",
-          "authors": "Xiaoqiang Guo, Yifan Lin et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34615v1",
+          "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+          "summary": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffu...",
+          "authors": "Vikhyath Kothamasu, Sandeep Kumar et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36634v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
+          "title": "Iris Content Guard: Conversation Review at Scale",
+          "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs...",
+          "authors": "Anaelia Ovalle, Drew Proud et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36611v1",
           "category": "LLM MoE"
         },
         {
-          "title": "AliceAI-Foundation-80B-A3B-Base",
-          "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under ...",
-          "authors": "Nikolay Skachkov, Ekaterina Redina et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34529v1",
+          "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+          "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyon...",
+          "authors": "Maximilian Kleinegger, Dan Alistarh",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36547v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
+          "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+          "link": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/",
+          "publisher": "Motley Fool",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF",
+          "publisher": "Stocktwits",
+          "published": "2026-11-30"
+        },
+        {
+          "title": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+          "link": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29"
+        },
+        {
           "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
           "link": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/",
           "publisher": "24/7 Wall St.",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
-          "link": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Michael Burry still sees 2 stocks worth betting against",
-          "link": "https://www.thestreet.com/investing/michael-burry-palantir-metlife-puts",
-          "publisher": "TheStreet",
-          "published": "2026-11-28"
-        },
-        {
-          "title": "Palantir Technologies (PLTR) Signed A Poland Defense Software Agreement",
-          "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-signed-poland-020938771.html",
-          "publisher": "Simply Wall St.",
           "published": "2026-11-28"
         }
       ]
@@ -1430,14 +1430,14 @@
           2600.0
         ]
       },
-      "price": 2180.0,
-      "market_cap_b": 56532.6,
+      "price": 2275.0,
+      "market_cap_b": 58996.1,
       "revenue_yoy": 50.9,
       "gross_margin": 65.8,
       "operating_margin": 58.0,
       "fcf_b": 1042.59,
       "debt_to_ebitda": 0.3,
-      "market_cap_usd_b": 1766.6,
+      "market_cap_usd_b": 1843.6,
       "arxiv_papers": [
         {
           "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
@@ -1474,28 +1474,28 @@
       ],
       "news": [
         {
+          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
+          "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
+          "link": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+          "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-reached-120919876.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-29"
+        },
+        {
           "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
           "link": "http://www.intellinews.com/taiwan-south-korea-share-chip-whiplash-but-not-the-factory-boom-488384/",
           "publisher": "IntelliNews",
           "published": "2026-11-28"
-        },
-        {
-          "title": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-27"
-        },
-        {
-          "title": "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here’s Who Sold Recently",
-          "link": "https://www.tikr.com/blog/stanley-druckenmiller-david-tepper-and-5-other-famous-investors-own-taiwan-semiconductor-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261127-678h6x89",
-          "publisher": "TIKR",
-          "published": "2026-11-27"
-        },
-        {
-          "title": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant",
-          "link": "https://247wallst.com/investing/2026/11/27/trump-is-heading-to-arizona-to-break-ground-on-tsmcs-newest-chip-plant/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-27"
         }
       ]
     },
@@ -1558,15 +1558,31 @@
           75.0
         ]
       },
-      "price": 3595.0,
-      "market_cap_b": 310.4,
+      "price": 3950.0,
+      "market_cap_b": 341.1,
       "revenue_yoy": 296.5,
       "gross_margin": 26.9,
       "operating_margin": 18.4,
       "fcf_b": -21.0,
       "debt_to_ebitda": 0.03,
-      "market_cap_usd_b": 9.7,
+      "market_cap_usd_b": 10.7,
       "arxiv_papers": [
+        {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
@@ -1581,22 +1597,6 @@
           "authors": "Xiaoqiang Guo, Yifan Lin et al.",
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1686,15 +1686,23 @@
           150.0
         ]
       },
-      "price": 1555.0,
-      "market_cap_b": 869.1,
+      "price": 1650.0,
+      "market_cap_b": 922.2,
       "revenue_yoy": 65.5,
       "gross_margin": 18.6,
       "operating_margin": 13.8,
       "fcf_b": -24.13,
       "debt_to_ebitda": 0.39,
-      "market_cap_usd_b": 27.2,
+      "market_cap_usd_b": 28.8,
       "arxiv_papers": [
+        {
+          "title": "Beyond 100 GHz Silicon Mach-Zehnder Modulators Enabled by Spatially Selective Optimization",
+          "summary": "The growing demand for higher-capacity optical interconnects in artificial intelligence and high-performance computing calls for silicon modulators with electro-optic bandwidths beyond 100 GHz. Optical and electrical fun...",
+          "authors": "Xingyu Liu, Fengxin Yu et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.35453v1",
+          "category": "Silicon Photonics"
+        },
         {
           "title": "Ferroionic CuCrP2S6 Integrated Silicon Photonics for Neuromorphic Computing",
           "summary": "Neuromorphic photonic computing calls for optical states that combine stimulus accumulation, spontaneous relaxation, and nonvolatile state retention without continuous power dissipation. Here, we demonstrate a ferroionic...",
@@ -1717,14 +1725,6 @@
           "authors": "Mengqi Guo, Ji Zhou et al.",
           "published": "2026-11-21",
           "link": "http://arxiv.org/pdf/2611.28875v1",
-          "category": "Silicon Photonics"
-        },
-        {
-          "title": "Simultaneous spectral measurement and programmable filtering on a universal silicon photonic chip",
-          "summary": "Spectral measurement and spectral filtering are two fundamental operations in optics, yet they are conventionally implemented using separate optical systems, hindering their simultaneous and programmable operation on a c...",
-          "authors": "Yangyang Wan, Rui Tang et al.",
-          "published": "2026-11-18",
-          "link": "http://arxiv.org/pdf/2611.23667v1",
           "category": "Silicon Photonics"
         }
       ],
@@ -1814,15 +1814,31 @@
           440.0
         ]
       },
-      "price": 1670.0,
-      "market_cap_b": 975.3,
+      "price": 1750.0,
+      "market_cap_b": 1022.0,
       "revenue_yoy": 62.9,
       "gross_margin": 8.3,
       "operating_margin": 6.8,
       "fcf_b": -88.8,
       "debt_to_ebitda": 2.06,
-      "market_cap_usd_b": 30.5,
+      "market_cap_usd_b": 31.9,
       "arxiv_papers": [
+        {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
@@ -1837,22 +1853,6 @@
           "authors": "Xiaoqiang Guo, Yifan Lin et al.",
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1942,14 +1942,14 @@
           1380.0
         ]
       },
-      "price": 219.0,
-      "market_cap_b": 3082.3,
+      "price": 224.0,
+      "market_cap_b": 3152.6,
       "revenue_yoy": 46.5,
       "gross_margin": 6.0,
       "operating_margin": 3.6,
       "fcf_b": -203.72,
       "debt_to_ebitda": 3.27,
-      "market_cap_usd_b": 96.3,
+      "market_cap_usd_b": 98.5,
       "arxiv_papers": [
         {
           "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
@@ -2070,15 +2070,31 @@
           810.0
         ]
       },
-      "price": 278.0,
-      "market_cap_b": 1139.7,
+      "price": 276.5,
+      "market_cap_b": 1133.5,
       "revenue_yoy": 125.2,
       "gross_margin": 5.1,
       "operating_margin": 3.2,
       "fcf_b": -95.05,
       "debt_to_ebitda": 3.09,
-      "market_cap_usd_b": 35.6,
+      "market_cap_usd_b": 35.4,
       "arxiv_papers": [
+        {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
@@ -2093,22 +2109,6 @@
           "authors": "Xiaoqiang Guo, Yifan Lin et al.",
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
           "category": "AI Accelerator"
         }
       ],
@@ -2198,14 +2198,14 @@
           78.0
         ]
       },
-      "price": 2805.0,
-      "market_cap_b": 1106.5,
+      "price": 3040.0,
+      "market_cap_b": 1199.2,
       "revenue_yoy": 51.8,
       "gross_margin": 30.8,
       "operating_margin": 25.5,
       "fcf_b": 32.25,
       "debt_to_ebitda": 0.7,
-      "market_cap_usd_b": 34.6,
+      "market_cap_usd_b": 37.5,
       "arxiv_papers": [
         {
           "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
@@ -2248,16 +2248,16 @@
           "published": "2026-11-24"
         },
         {
+          "title": "Taiwan Stocks: King Slide Works Leads Rebound as 15 High-Priced Stocks Hit Limit-Up Intraday, 10 Stay Locked - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40N2dFdDAzZk1OZXplV05tNHlJZ3M5c3p1VzdZLUQzWFBUUVNNRC11M0d4cW9wXzVNd2N2T2wtYWZjazJBZG93TkhreHZpWkJleURwNlI4X1hDaGdJXy1qOWFYaFRZTjlKeHdSQjBmNC1xbE8tVVE?oc=5",
+          "publisher": "Google News",
+          "published": "Thu, 26 Nov 2026"
+        },
+        {
           "title": "Asia Vital Components' October Revenue Surges to NT$22.1 Billion, Up 34% Year-over-Year, Marking Fourth Straight Monthly Record - BigGo Finance",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYWtWM0lIYk5xRFZQcVI0UFkzQW9Id3hLRHFZQnI2QlN0VDljN2ttdV9lQlFiOFZvalVaV1hNUndiTjlDclZLMGlsYWJSc01ZWDF0dTc3enF5emRtUXdjNjZUdHNadmF2SHdNOUxBbDAtTmRyZGc?oc=5",
           "publisher": "Google News",
           "published": "Sun, 08 Nov 2026"
-        },
-        {
-          "title": "[奇鋐 Q3 2026 Earnings Call] AVC Posts Record 33.86% Gross Margin as EPS More Than Doubles to NT$29.32; Says 2027 ASIC Revenue Will Surpass GPU - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TcFIyUk1xR3l1Y19IMXJWaTkweG1lQkdScm01bmtQem0wTUR2VzlXX3paZXY3eHZMUEJVbXdWUHVkNkhVRlMtUVFGRWxUZjZVQzU3ak1HWE1paGV2MXNTS3Zn?oc=5",
-          "publisher": "Google News",
-          "published": "Tue, 10 Nov 2026"
         },
         {
           "title": "Asia Vital Components Co., Ltd. (3017.TW) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -2326,15 +2326,31 @@
           350.0
         ]
       },
-      "price": 1125.0,
-      "market_cap_b": 2922.2,
+      "price": 1185.0,
+      "market_cap_b": 3078.1,
       "revenue_yoy": 31.1,
       "gross_margin": 35.3,
       "operating_margin": 16.9,
       "fcf_b": 44.52,
       "debt_to_ebitda": 0.77,
-      "market_cap_usd_b": 91.3,
+      "market_cap_usd_b": 96.2,
       "arxiv_papers": [
+        {
+          "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+          "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+          "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+          "published": "2026-11-26",
+          "link": "http://arxiv.org/pdf/2611.36273v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+          "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+          "authors": "Jiale Sun, Xinru Ji et al.",
+          "published": "2026-11-25",
+          "link": "http://arxiv.org/pdf/2611.35213v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
           "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
@@ -2349,22 +2365,6 @@
           "authors": "Xiaoqiang Guo, Yifan Lin et al.",
           "published": "2026-11-25",
           "link": "http://arxiv.org/pdf/2611.34615v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-          "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-          "authors": "Sentao Miao, Tianjiao Nie et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34584v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-          "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-          "authors": "Boning Huangfu, Boxiao Du et al.",
-          "published": "2026-11-25",
-          "link": "http://arxiv.org/pdf/2611.34161v1",
           "category": "AI Accelerator"
         }
       ],
@@ -2399,73 +2399,81 @@
   "arxiv_papers_by_category": {
     "LLM MoE": [
       {
-        "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-        "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard ...",
-        "authors": "Zichen Tian, Yudong Lu et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34821v1",
+        "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+        "summary": "Mixture-of-Experts (MoE) models scale through sparse expert routing, but experts process tokens independently. A natural hypothesis is that expert communication (learned topologies, message passing, or sequential chains)...",
+        "authors": "Libo Sun, Peixiong He et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36726v1",
         "category": "LLM MoE"
       },
       {
-        "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
-        "summary": "Pipeline parallelism can serve long-context language models on PCIe servers and across heterogeneous GPU clusters. Existing engines split prefill into token chunks to limit decode stalls. The chunk size also sets the GPU...",
-        "authors": "Xiaoqiang Guo, Yifan Lin et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34615v1",
+        "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+        "summary": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffu...",
+        "authors": "Vikhyath Kothamasu, Sandeep Kumar et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36634v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-        "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-        "authors": "Sentao Miao, Tianjiao Nie et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34584v1",
+        "title": "Iris Content Guard: Conversation Review at Scale",
+        "summary": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs...",
+        "authors": "Anaelia Ovalle, Drew Proud et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36611v1",
         "category": "LLM MoE"
       },
       {
-        "title": "AliceAI-Foundation-80B-A3B-Base",
-        "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under ...",
-        "authors": "Nikolay Skachkov, Ekaterina Redina et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34529v1",
+        "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+        "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyon...",
+        "authors": "Maximilian Kleinegger, Dan Alistarh",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36547v1",
         "category": "LLM MoE"
       }
     ],
     "Transformer & Attention": [
       {
-        "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-        "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-        "authors": "Sentao Miao, Tianjiao Nie et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34584v1",
+        "title": "cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs",
+        "summary": "Linear attention replaces the softmax attention of Transformers with a fixed-size recurrent state, so that the runtime of prefill grows linearly rather than quadratically with the sequence length and the runtime of every...",
+        "authors": "Joshua Park, Jingze Cui et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36424v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "State Space Attention: Learning Context-Dependent Memory Retention",
-        "summary": "Standard attention's key-value cache grows linearly with context length. Bounding it raises the question of what a sequence model should retain for long-context reasoning. We argue this choice should be learned, and intr...",
-        "authors": "Ege Çakar, Cengiz Pehlevan",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.33625v1",
+        "title": "Supervision, Not Architecture: A Controlled Study of Transformer Backbones for Local Feature Learning",
+        "summary": "Learned local feature detectors and descriptors remain predominantly convolutional, even as transformers have displaced convolutional backbones across dense prediction more broadly. The strongest published transformer re...",
+        "authors": "Amit Sharma",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36414v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "Simultaneously Boosting Efficiency and Capability for Linear Attention via Adaptive Channel Compression and Activation Purification",
-        "summary": "Self-attention's quadratic complexity constitutes a core bottleneck for Vision Transformers (ViTs). Existing efficiency-oriented optimizations, including softmax-based and linear attention (LA) variants, generally compro...",
-        "authors": "Senqi Guan, Xianchao Zhang et al.",
-        "published": "2026-11-24",
-        "link": "http://arxiv.org/pdf/2611.32877v1",
+        "title": "Fast Weights Recurrent Transformer",
+        "summary": "The key--value (KV) cache of softmax attention can be viewed as a nonlinear fast-weight network, yet standard sliding-window caching updates it through first-in-first-out (FIFO) replacement. By dropping the requirement f...",
+        "authors": "Ivan Anokhin, Daria Yasafova et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36210v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "InducedTFMs: A Family of Sub-Quadratic Tabular Foundation Models Using Induced Attention",
-        "summary": "Tabular foundation models (TFMs) have emerged as a serious competitor to gradient-boosted trees, predicting on a new table in a single forward pass by in-context learning. However, their attention is quadratic in the num...",
-        "authors": "Salome Gobbi, Nicolas Atienza et al.",
-        "published": "2026-11-24",
-        "link": "http://arxiv.org/pdf/2611.32504v1",
+        "title": "Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval",
+        "summary": "Linear-time sequence models and fast-weight associative memories (Linear Attention, RetNet, Mamba-2, Gated DeltaNet) compress sequence history into a fixed 2D matrix state to achieve O(1) per-token inference, but degree-...",
+        "authors": "Shubham Barmase",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36196v1",
         "category": "Transformer & Attention"
       }
     ],
     "RL & Test-Time Compute": [
+      {
+        "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+        "summary": "Reinforcement learning (RL) with rewards from LLM judges is increasingly used to improve medical multimodal large language models (MLLMs), yet the reliability and reproducibility of these pipelines remain insufficiently ...",
+        "authors": "Shayan Nasiriboukani, Sara Atito et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36732v1",
+        "category": "RL & Test-Time Compute"
+      },
       {
         "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
         "summary": "Reasoning models become long-horizon agents through reinforcement learning or, more cheaply, through fine-tuning on a stronger teacher's trajectories, which contain the teacher's chain-of-thought as well as its actions. ...",
@@ -2489,47 +2497,39 @@
         "published": "2026-11-24",
         "link": "http://arxiv.org/pdf/2611.32125v1",
         "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "Decoupling Solving from Abstention: Single-Rollout Conformal Risk Control for Hard-Budget LLM Reasoning",
-        "summary": "Hard token budgets often interrupt LLM reasoning before an answer is produced. Forcing reasoning to terminate recovers correct solutions but also increases confident errors, creating a joint challenge of solving within b...",
-        "authors": "Qianyi Chen, Bo Li",
-        "published": "2026-11-23",
-        "link": "http://arxiv.org/pdf/2611.31065v1",
-        "category": "RL & Test-Time Compute"
       }
     ],
     "Multimodal & World Models": [
       {
-        "title": "Can image generation help visual reasoning? An empirical study",
-        "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the ...",
-        "authors": "Xueyang Yu, Yifan Jing et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34935v1",
+        "title": "Apollo World: Building Driveable Worlds at Scale",
+        "summary": "Autonomous driving requires experience with rare and unfamiliar situations, as well as interactions that change in response to the vehicle's actions. Driving logs provide an essential foundation, but each recording captu...",
+        "authors": "Chao Ban, Yangyang Chang et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36445v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
-        "summary": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on...",
-        "authors": "Siddhartha Gairola, Jiahao Xie et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34881v1",
+        "title": "POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception",
+        "summary": "Humanoid tennis requires accurate 3D perception and coordinated whole-body control, yet existing systems rely heavily on motion-capture infrastructure, limiting their deployment on ordinary courts. We present POINT, a un...",
+        "authors": "Yiming Ren, Yichuan Yu et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36413v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models",
-        "summary": "Answering a knowledge-based visual question requires first recognizing the entity in the image and then recalling knowledge about it. Thinking vision-language models (VLMs) reason for thousands of tokens before answering...",
-        "authors": "Kyungmin Min, Soyeon Kim et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34681v1",
+        "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+        "summary": "Agricultural AI assistants are increasingly expected to support plant health consultation. Current agricultural benchmarks mainly evaluate agricultural knowledge understanding or consultation response generation, but the...",
+        "authors": "Boyu. Luo, Yilun. Liu et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36217v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation",
-        "summary": "Effective robotic manipulation calls for multimodal memory and rapid adaptation to shifts in contact dynamics. However, many existing policies, which retain either visual or wrench history, may miss key cues from the oth...",
-        "authors": "Liufan Tan, Tong Wang et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34560v1",
+        "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+        "summary": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success o...",
+        "authors": "Dingyu Zhang, Jiaxin Qi et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36077v1",
         "category": "Multimodal & World Models"
       }
     ],
@@ -2569,6 +2569,14 @@
     ],
     "Silicon Photonics": [
       {
+        "title": "Beyond 100 GHz Silicon Mach-Zehnder Modulators Enabled by Spatially Selective Optimization",
+        "summary": "The growing demand for higher-capacity optical interconnects in artificial intelligence and high-performance computing calls for silicon modulators with electro-optic bandwidths beyond 100 GHz. Optical and electrical fun...",
+        "authors": "Xingyu Liu, Fengxin Yu et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.35453v1",
+        "category": "Silicon Photonics"
+      },
+      {
         "title": "Ferroionic CuCrP2S6 Integrated Silicon Photonics for Neuromorphic Computing",
         "summary": "Neuromorphic photonic computing calls for optical states that combine stimulus accumulation, spontaneous relaxation, and nonvolatile state retention without continuous power dissipation. Here, we demonstrate a ferroionic...",
         "authors": "Ghada Dushaq, Srinivasa R. Tamalampudi et al.",
@@ -2591,17 +2599,25 @@
         "published": "2026-11-21",
         "link": "http://arxiv.org/pdf/2611.28875v1",
         "category": "Silicon Photonics"
-      },
-      {
-        "title": "Simultaneous spectral measurement and programmable filtering on a universal silicon photonic chip",
-        "summary": "Spectral measurement and spectral filtering are two fundamental operations in optics, yet they are conventionally implemented using separate optical systems, hindering their simultaneous and programmable operation on a c...",
-        "authors": "Yangyang Wan, Rui Tang et al.",
-        "published": "2026-11-18",
-        "link": "http://arxiv.org/pdf/2611.23667v1",
-        "category": "Silicon Photonics"
       }
     ],
     "AI Accelerator": [
+      {
+        "title": "Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring",
+        "summary": "Structural imperfections and processing residues in graphene are conventionally treated as defects to be eliminated before fabrication. We show they instead constitute a scalable resource: residues from incomplete remova...",
+        "authors": "Yaren Sezen, Mehmet Ali Sarsil et al.",
+        "published": "2026-11-26",
+        "link": "http://arxiv.org/pdf/2611.36273v1",
+        "category": "AI Accelerator"
+      },
+      {
+        "title": "Neodymium-implanted photonic integrated amplifiers, tunable lasers and femtosecond oscillators",
+        "summary": "Neodymium (Nd)-doped glasses, fibres and crystals emit near 1 $μ$m and enable applications ranging from ophthalmic surgery and nonlinear microscopy to laser machining and optical trapping of atoms for quantum science. Ph...",
+        "authors": "Jiale Sun, Xinru Ji et al.",
+        "published": "2026-11-25",
+        "link": "http://arxiv.org/pdf/2611.35213v1",
+        "category": "AI Accelerator"
+      },
       {
         "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
         "summary": "Optical circuit switches (OCSes) provide high-bandwidth point-to-point circuits in GPU clusters, but each optical port attaches to only one peer at a time, and reconfiguring a connection interrupts transmission. In large...",
@@ -2616,22 +2632,6 @@
         "authors": "Xiaoqiang Guo, Yifan Lin et al.",
         "published": "2026-11-25",
         "link": "http://arxiv.org/pdf/2611.34615v1",
-        "category": "AI Accelerator"
-      },
-      {
-        "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-        "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache...",
-        "authors": "Sentao Miao, Tianjiao Nie et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34584v1",
-        "category": "AI Accelerator"
-      },
-      {
-        "title": "CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility",
-        "summary": "Model routing sends each request to one of several large language models (LLMs) of different sizes. In practice, requests share a fixed compute budget: a spending cap on rented model APIs or the capacity of a private GPU...",
-        "authors": "Boning Huangfu, Boxiao Du et al.",
-        "published": "2026-11-25",
-        "link": "http://arxiv.org/pdf/2611.34161v1",
         "category": "AI Accelerator"
       }
     ]
