@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 06:12:53 CST (UTC+8)",
+  "last_updated": "2026-12-04 19:36:39 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -160,31 +160,43 @@
       "market_cap_usd_b": 3635.8,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Why Trump is backing away from being Jensen Huang's political shield",
-          "link": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-          "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-          "publisher": "Yahoo Finance Video",
+          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
+          "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-03"
         },
         {
@@ -194,9 +206,15 @@
           "published": "2026-12-03"
         },
         {
-          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-          "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-          "publisher": "Yahoo Finance",
+          "title": "Nvidia admits its chips reach China: What that costs shareholders",
+          "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03"
+        },
+        {
+          "title": "Why Trump is backing away from being Jensen Huang's political shield",
+          "link": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-03"
         }
       ]
@@ -270,17 +288,35 @@
       "market_cap_usd_b": 1642.5,
       "arxiv_papers": [
         {
-          "title": "1.6Tbps Co-Packaged Optics (CPO) with Kerr Microcomb Laser Sources for AI Scale-Up Fabrics",
-          "authors": "A. Bergman, D. Miller et al.",
-          "published": "2026-10-16",
-          "link": "https://arxiv.org/list/physics.optics/recent",
+          "title": "Reconfigurable silicon Talbot processor for user-defined rational repetition-rate control using a parallel microring bank",
+          "summary": "We propose a silicon photonic circuit that performs the complete phase controlled temporal Talbot method. It changes the repetition rate of an optical pulse train by rational factors, without dispersive media and in a us...",
+          "authors": "José Capmany, Daniel Pérez et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05096v1",
           "category": "Silicon Photonics"
         },
         {
-          "title": "Sub-Picojoule per Bit Silicon Photonic Transceivers for Optical Inter-Chiplet Interconnects",
-          "authors": "J. Bowers, R. Soref et al.",
-          "published": "2026-10-11",
-          "link": "https://arxiv.org/list/physics.optics/recent",
+          "title": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
+          "summary": "Integrating nanophotonic devices directly onto optical fibre facets enables compact probes for sensing and measurement in challenging environments, but preserving the performance of suspended high-index photonic structur...",
+          "authors": "Elise A. B. Burns, Sean P. Bommer et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02094v1",
+          "category": "Silicon Photonics"
+        },
+        {
+          "title": "A high-speed lithium tantalate transmitter with non-volatile dispersion pre-compensation",
+          "summary": "Non-volatile photonics enables optical circuits to retain programmed states without continuous power, advancing optical memristors, circuit trimming, and photonic computing. Yet its role in high-speed optical communicati...",
+          "authors": "Xinyang Yu, Miao Deng et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.00792v1",
+          "category": "Silicon Photonics"
+        },
+        {
+          "title": "Thermally Self-Compensated Differential Dual-Microring Sensor on Twin SiO$_2$ Membranes for Micronewton Force Probing",
+          "summary": "A silicon-photonic micronewton force sensor is proposed and numerically analyzed, in which two nominally matched all-pass microrings on one bus waveguide are placed on twin released SiO$_2$ membranes, and only one membra...",
+          "authors": "Phichai Youplao, Kittiwath Jeebkaew et al.",
+          "published": "2026-11-30",
+          "link": "http://arxiv.org/pdf/2611.40567v1",
           "category": "Silicon Photonics"
         }
       ],
@@ -292,22 +328,22 @@
           "published": "2026-12-03"
         },
         {
-          "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "Want Nvidia Without the Drama? Consider Broadcom.",
-          "link": "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-          "link": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
+          "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion",
+          "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
           "publisher": "24/7 Wall St.",
-          "published": "2026-12-03"
+          "published": "2026-12-04"
+        },
+        {
+          "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+          "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-04"
+        },
+        {
+          "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+          "link": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+          "publisher": "Reuters",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -380,17 +416,35 @@
       "market_cap_usd_b": 811.7,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
@@ -402,22 +456,22 @@
           "published": "2026-12-03"
         },
         {
-          "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-03"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck",
+          "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04"
         },
         {
-          "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-          "publisher": "Reuters",
-          "published": "2026-12-03"
+          "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
+          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-04"
         },
         {
-          "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-03"
+          "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion",
+          "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -490,26 +544,44 @@
       "market_cap_usd_b": 192.2,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03"
+          "title": "3 AI Stocks With Revenue Growth Over 14%",
+          "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04"
         },
         {
           "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
@@ -600,17 +672,35 @@
       "market_cap_usd_b": 79.1,
       "arxiv_papers": [
         {
-          "title": "Thermal-Mechanical Reliability of CoWoS-L Silicon Interposers for 1000W+ AI Accelerators",
-          "authors": "Y. T. Lin, H. C. Kuo et al.",
-          "published": "2026-10-14",
-          "link": "https://arxiv.org/list/physics.app-ph/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
           "category": "CoWoS Packaging"
         },
         {
-          "title": "3D SoIC Hybrid Bonding and Micro-Channel Direct Liquid Cooling for HBM4 Integration",
-          "authors": "S. W. Chen, K. P. Wu et al.",
-          "published": "2026-10-10",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
+          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03752v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
+          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
+          "authors": "Jinhong Huang, Boxiang Song et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03273v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+          "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 ...",
+          "authors": "Richard Soref",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02299v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -710,44 +800,62 @@
       "market_cap_usd_b": 3468.8,
       "arxiv_papers": [
         {
-          "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
-          "authors": "DeepSeek-AI Research et al.",
-          "published": "2026-10-18",
-          "link": "https://arxiv.org/list/cs.CL/recent",
+          "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+          "summary": "Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart...",
+          "authors": "Mateusz Pyla, Stanisław Jastrzębski et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05919v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Ultra-Sparse Mixture-of-Experts with Fine-Grained Token Routing on Multi-Node Clusters",
-          "authors": "L. Zhang, M. Chen et al.",
-          "published": "2026-10-15",
-          "link": "https://arxiv.org/list/cs.LG/recent",
+          "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training",
+          "summary": "We present Lens-MoRE, a 4B model for unified text-to-image (T2I) generation and instruction-based editing within a single model. Building upon the pretrained Lens T2I model, we construct Lens-Edit-200M with 203M editing ...",
+          "authors": "Qinhong Yang, Yanchen Dong et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05807v1",
+          "category": "LLM MoE"
+        },
+        {
+          "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+          "summary": "Multi-stage contact-rich manipulation requires robots to dynamically adapt global execution strategies across contact stages while responding to local contact changes in real time. However, existing methods primarily use...",
+          "authors": "Shengqi Xu, Guojin Zhong et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05631v1",
+          "category": "LLM MoE"
+        },
+        {
+          "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+          "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar...",
+          "authors": "Jintao Zhang, Kai Jiang et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05429v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-          "link": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
+          "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
+          "link": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-02"
+          "published": "2026-12-04"
         },
         {
-          "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-          "link": "https://www.investors.com/news/bitcoin-cryptocurrency-leaders-react-quantum-computing-ai-threat-coinbase-binance-elon-musk-crypto-stocks/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-03"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as OpenAI report revives AI fears, with jobs report on deck",
+          "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04"
         },
         {
-          "title": "This iShares ETF Packs Five Factors Into One Fund for 0.08% a Year, or $8 on $10,000",
-          "link": "https://247wallst.com/investing/etf/2026/12/03/this-ishares-etf-packs-five-factors-into-one-fund-for-0-08-a-year-or-8-on-10000/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03"
+          "title": "‘Water or power might be next’: Doomsday preppers finalize plans as outages worsen — Generac CEO warns ‘plan ahead’",
+          "link": "https://finance.yahoo.com/markets/articles/water-power-might-next-doomsday-111500701.html",
+          "publisher": "Moneywise",
+          "published": "2026-12-04"
+        },
+        {
+          "title": "Own Microsoft? Falls This Deep Usually End Within Months",
+          "link": "https://www.trefis.com/stock/msft/articles/631304/own-microsoft-falls-this-deep-usually-end-within-months/2026-12-04",
+          "publisher": "Trefis",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -820,44 +928,62 @@
       "market_cap_usd_b": 3586.3,
       "arxiv_papers": [
         {
-          "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
-          "authors": "DeepSeek-AI Research et al.",
-          "published": "2026-10-18",
-          "link": "https://arxiv.org/list/cs.CL/recent",
+          "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+          "summary": "Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart...",
+          "authors": "Mateusz Pyla, Stanisław Jastrzębski et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05919v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Ultra-Sparse Mixture-of-Experts with Fine-Grained Token Routing on Multi-Node Clusters",
-          "authors": "L. Zhang, M. Chen et al.",
-          "published": "2026-10-15",
-          "link": "https://arxiv.org/list/cs.LG/recent",
+          "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training",
+          "summary": "We present Lens-MoRE, a 4B model for unified text-to-image (T2I) generation and instruction-based editing within a single model. Building upon the pretrained Lens T2I model, we construct Lens-Edit-200M with 203M editing ...",
+          "authors": "Qinhong Yang, Yanchen Dong et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05807v1",
+          "category": "LLM MoE"
+        },
+        {
+          "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+          "summary": "Multi-stage contact-rich manipulation requires robots to dynamically adapt global execution strategies across contact stages while responding to local contact changes in real time. However, existing methods primarily use...",
+          "authors": "Shengqi Xu, Guojin Zhong et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05631v1",
+          "category": "LLM MoE"
+        },
+        {
+          "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+          "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar...",
+          "authors": "Jintao Zhang, Kai Jiang et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05429v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-          "link": "https://www.investors.com/news/bitcoin-cryptocurrency-leaders-react-quantum-computing-ai-threat-coinbase-binance-elon-musk-crypto-stocks/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-03"
+          "title": "Palo Alto Up 31% In 6 Days. Too Late?",
+          "link": "https://www.trefis.com/stock/panw/articles/631188/palo-alto-up-31-in-6-days-too-late/2026-12-04",
+          "publisher": "Trefis",
+          "published": "2026-12-04"
         },
         {
-          "title": "Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag",
-          "link": "https://www.benzinga.com/markets/private-markets/26/12/63857736/blackstone-sequoia-looking-to-lead-waymo-tender-at-140b-price-tag?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-          "publisher": "Benzinga Private Markets",
-          "published": "2026-12-03"
+          "title": "3 Canadian AI Stocks To Own In December 2026",
+          "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04"
         },
         {
-          "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
-          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-ai-growth-looks-214200610.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-03"
+          "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+          "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04"
         },
         {
-          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-          "link": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-          "publisher": "Reuters",
-          "published": "2026-12-03"
+          "title": "1 Stat That Makes Apple Hard to Ignore This December",
+          "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -930,17 +1056,35 @@
       "market_cap_usd_b": 2798.2,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
@@ -952,22 +1096,22 @@
           "published": "2026-12-03"
         },
         {
-          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03"
+          "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+          "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp",
+          "publisher": "Stocktwits",
+          "published": "2026-12-04"
         },
         {
-          "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
-          "link": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html",
+          "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+          "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-03"
+          "published": "2026-12-04"
         },
         {
-          "title": "What to know about Amazon's new open-source AI model 'Ergo'",
-          "link": "https://finance.yahoo.com/video/what-to-know-about-amazons-new-open-source-ai-model-ergo-142806789.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03"
+          "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS",
+          "publisher": "Stocktwits",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -1040,44 +1184,62 @@
       "market_cap_usd_b": 335.7,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-          "link": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-          "publisher": "Reuters",
-          "published": "2026-12-03"
+          "title": "Palo Alto Up 31% In 6 Days. Too Late?",
+          "link": "https://www.trefis.com/stock/panw/articles/631188/palo-alto-up-31-in-6-days-too-late/2026-12-04",
+          "publisher": "Trefis",
+          "published": "2026-12-04"
         },
         {
-          "title": "A Stark Warning: The “AI Debt Crisis Is Getting Worse.” Here’s Who Falls First.",
-          "link": "https://www.tikr.com/blog/a-stark-warning-the-ai-debt-crisis-is-getting-worse-heres-who-falls-first?ref=yahoofinance&tlnk=yf-261203-mc8j3w32",
-          "publisher": "TIKR",
-          "published": "2026-12-03"
+          "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion",
+          "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-04"
         },
         {
-          "title": "Anthropic Eyes New High After Joint Statement",
-          "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/anthropic-eyes-new-high-after-joint-statement-qQRfkw7ZBDPOVfQMY3sz?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-03"
+          "title": "Stocks to Watch: Nvidia, Sandisk, CoreWeave, Strategy",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-04"
         },
         {
-          "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
-          "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
-          "publisher": "TIKR",
-          "published": "2026-12-03"
+          "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+          "publisher": "Stocktwits",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -1150,44 +1312,62 @@
       "market_cap_usd_b": 438.0,
       "arxiv_papers": [
         {
-          "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
-          "authors": "DeepSeek-AI Research et al.",
-          "published": "2026-10-18",
-          "link": "https://arxiv.org/list/cs.CL/recent",
+          "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+          "summary": "Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart...",
+          "authors": "Mateusz Pyla, Stanisław Jastrzębski et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05919v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Ultra-Sparse Mixture-of-Experts with Fine-Grained Token Routing on Multi-Node Clusters",
-          "authors": "L. Zhang, M. Chen et al.",
-          "published": "2026-10-15",
-          "link": "https://arxiv.org/list/cs.LG/recent",
+          "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training",
+          "summary": "We present Lens-MoRE, a 4B model for unified text-to-image (T2I) generation and instruction-based editing within a single model. Building upon the pretrained Lens T2I model, we construct Lens-Edit-200M with 203M editing ...",
+          "authors": "Qinhong Yang, Yanchen Dong et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05807v1",
+          "category": "LLM MoE"
+        },
+        {
+          "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+          "summary": "Multi-stage contact-rich manipulation requires robots to dynamically adapt global execution strategies across contact stages while responding to local contact changes in real time. However, existing methods primarily use...",
+          "authors": "Shengqi Xu, Guojin Zhong et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05631v1",
+          "category": "LLM MoE"
+        },
+        {
+          "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+          "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar...",
+          "authors": "Jintao Zhang, Kai Jiang et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05429v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-          "link": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-03"
+          "title": "Is Palantir Still a Millionaire-Maker Stock?",
+          "link": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04"
         },
         {
-          "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-          "link": "https://247wallst.com/investing/2026/12/03/c3-ai-stock-plunges-19-after-hours-as-it-pulls-its-full-year-forecast/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03"
+          "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+          "link": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7",
+          "publisher": "TIKR",
+          "published": "2026-12-04"
         },
         {
-          "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-          "link": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03"
+          "title": "Palantir’s Louis Mosley reveals his AI fear: ‘What if we no longer live in a world where the West can be sovereign over its own fate?’",
+          "link": "https://finance.yahoo.com/technology/ai/articles/palantir-louis-mosley-reveals-ai-080000591.html",
+          "publisher": "Fortune",
+          "published": "2026-12-04"
         },
         {
-          "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
-          "link": "https://www.investors.com/news/technology/ai-stocks-amazon-stock-ai-outlook-2027-morgan-stanley/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-03"
+          "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ",
+          "publisher": "Stocktwits",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -1250,54 +1430,72 @@
           2600.0
         ]
       },
-      "price": 2315.0,
-      "market_cap_b": 60033.4,
+      "price": 2260.0,
+      "market_cap_b": 58607.1,
       "revenue_yoy": 50.9,
       "gross_margin": 65.8,
       "operating_margin": 58.0,
       "fcf_b": 1042.59,
       "debt_to_ebitda": 0.3,
-      "market_cap_usd_b": 1876.0,
+      "market_cap_usd_b": 1831.5,
       "arxiv_papers": [
         {
-          "title": "Thermal-Mechanical Reliability of CoWoS-L Silicon Interposers for 1000W+ AI Accelerators",
-          "authors": "Y. T. Lin, H. C. Kuo et al.",
-          "published": "2026-10-14",
-          "link": "https://arxiv.org/list/physics.app-ph/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
           "category": "CoWoS Packaging"
         },
         {
-          "title": "3D SoIC Hybrid Bonding and Micro-Channel Direct Liquid Cooling for HBM4 Integration",
-          "authors": "S. W. Chen, K. P. Wu et al.",
-          "published": "2026-10-10",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
+          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03752v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
+          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
+          "authors": "Jinhong Huang, Boxiang Song et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03273v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+          "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 ...",
+          "authors": "Richard Soref",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02299v1",
           "category": "CoWoS Packaging"
         }
       ],
       "news": [
         {
-          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-          "link": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03"
+          "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-04"
         },
         {
-          "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-          "link": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-03"
+          "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+          "publisher": "Zacks",
+          "published": "2026-12-04"
         },
         {
-          "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-          "link": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03"
-        },
-        {
-          "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
-          "link": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
+          "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS",
           "publisher": "Stocktwits",
-          "published": "2026-12-03"
+          "published": "2026-12-04"
+        },
+        {
+          "title": "“The Entire AI Bubble Rests on Nvidia” Selling $670 Billion of GPUs Next Year, Warns Ed Zitron",
+          "link": "https://www.tikr.com/blog/the-entire-ai-bubble-rests-on-nvidia-selling-670-billion-of-gpus-next-year-warns-ed-zitron?ref=yahoofinance&tlnk=yf-261204-h2xv2mhh",
+          "publisher": "TIKR",
+          "published": "2026-12-04"
         }
       ]
     },
@@ -1360,27 +1558,45 @@
           75.0
         ]
       },
-      "price": 4200.0,
-      "market_cap_b": 362.7,
+      "price": 4220.0,
+      "market_cap_b": 364.4,
       "revenue_yoy": 296.5,
       "gross_margin": 26.9,
       "operating_margin": 18.4,
       "fcf_b": -21.0,
       "debt_to_ebitda": 0.03,
-      "market_cap_usd_b": 11.3,
+      "market_cap_usd_b": 11.4,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1470,27 +1686,45 @@
           150.0
         ]
       },
-      "price": 1720.0,
-      "market_cap_b": 961.3,
+      "price": 1565.0,
+      "market_cap_b": 874.7,
       "revenue_yoy": 65.5,
       "gross_margin": 18.6,
       "operating_margin": 13.8,
       "fcf_b": -24.13,
       "debt_to_ebitda": 0.39,
-      "market_cap_usd_b": 30.0,
+      "market_cap_usd_b": 27.3,
       "arxiv_papers": [
         {
-          "title": "1.6Tbps Co-Packaged Optics (CPO) with Kerr Microcomb Laser Sources for AI Scale-Up Fabrics",
-          "authors": "A. Bergman, D. Miller et al.",
-          "published": "2026-10-16",
-          "link": "https://arxiv.org/list/physics.optics/recent",
+          "title": "Reconfigurable silicon Talbot processor for user-defined rational repetition-rate control using a parallel microring bank",
+          "summary": "We propose a silicon photonic circuit that performs the complete phase controlled temporal Talbot method. It changes the repetition rate of an optical pulse train by rational factors, without dispersive media and in a us...",
+          "authors": "José Capmany, Daniel Pérez et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.05096v1",
           "category": "Silicon Photonics"
         },
         {
-          "title": "Sub-Picojoule per Bit Silicon Photonic Transceivers for Optical Inter-Chiplet Interconnects",
-          "authors": "J. Bowers, R. Soref et al.",
-          "published": "2026-10-11",
-          "link": "https://arxiv.org/list/physics.optics/recent",
+          "title": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
+          "summary": "Integrating nanophotonic devices directly onto optical fibre facets enables compact probes for sensing and measurement in challenging environments, but preserving the performance of suspended high-index photonic structur...",
+          "authors": "Elise A. B. Burns, Sean P. Bommer et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02094v1",
+          "category": "Silicon Photonics"
+        },
+        {
+          "title": "A high-speed lithium tantalate transmitter with non-volatile dispersion pre-compensation",
+          "summary": "Non-volatile photonics enables optical circuits to retain programmed states without continuous power, advancing optical memristors, circuit trimming, and photonic computing. Yet its role in high-speed optical communicati...",
+          "authors": "Xinyang Yu, Miao Deng et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.00792v1",
+          "category": "Silicon Photonics"
+        },
+        {
+          "title": "Thermally Self-Compensated Differential Dual-Microring Sensor on Twin SiO$_2$ Membranes for Micronewton Force Probing",
+          "summary": "A silicon-photonic micronewton force sensor is proposed and numerically analyzed, in which two nominally matched all-pass microrings on one bus waveguide are placed on twin released SiO$_2$ membranes, and only one membra...",
+          "authors": "Phichai Youplao, Kittiwath Jeebkaew et al.",
+          "published": "2026-11-30",
+          "link": "http://arxiv.org/pdf/2611.40567v1",
           "category": "Silicon Photonics"
         }
       ],
@@ -1580,27 +1814,45 @@
           440.0
         ]
       },
-      "price": 1640.0,
-      "market_cap_b": 957.8,
+      "price": 1550.0,
+      "market_cap_b": 905.2,
       "revenue_yoy": 62.9,
       "gross_margin": 8.3,
       "operating_margin": 6.8,
       "fcf_b": -88.8,
       "debt_to_ebitda": 2.06,
-      "market_cap_usd_b": 29.9,
+      "market_cap_usd_b": 28.3,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1690,27 +1942,45 @@
           1380.0
         ]
       },
-      "price": 228.0,
-      "market_cap_b": 3208.9,
+      "price": 223.0,
+      "market_cap_b": 3138.6,
       "revenue_yoy": 46.5,
       "gross_margin": 6.0,
       "operating_margin": 3.6,
       "fcf_b": -203.72,
       "debt_to_ebitda": 3.27,
-      "market_cap_usd_b": 100.3,
+      "market_cap_usd_b": 98.1,
       "arxiv_papers": [
         {
-          "title": "Thermal-Mechanical Reliability of CoWoS-L Silicon Interposers for 1000W+ AI Accelerators",
-          "authors": "Y. T. Lin, H. C. Kuo et al.",
-          "published": "2026-10-14",
-          "link": "https://arxiv.org/list/physics.app-ph/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
           "category": "CoWoS Packaging"
         },
         {
-          "title": "3D SoIC Hybrid Bonding and Micro-Channel Direct Liquid Cooling for HBM4 Integration",
-          "authors": "S. W. Chen, K. P. Wu et al.",
-          "published": "2026-10-10",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
+          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03752v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
+          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
+          "authors": "Jinhong Huang, Boxiang Song et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03273v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+          "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 ...",
+          "authors": "Richard Soref",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02299v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -1800,27 +2070,45 @@
           810.0
         ]
       },
-      "price": 278.0,
-      "market_cap_b": 1139.7,
+      "price": 270.0,
+      "market_cap_b": 1106.9,
       "revenue_yoy": 125.2,
       "gross_margin": 5.1,
       "operating_margin": 3.2,
       "fcf_b": -95.05,
       "debt_to_ebitda": 3.09,
-      "market_cap_usd_b": 35.6,
+      "market_cap_usd_b": 34.6,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1910,27 +2198,45 @@
           78.0
         ]
       },
-      "price": 3045.0,
-      "market_cap_b": 1201.2,
+      "price": 2855.0,
+      "market_cap_b": 1126.2,
       "revenue_yoy": 51.8,
       "gross_margin": 30.8,
       "operating_margin": 25.5,
       "fcf_b": 32.25,
       "debt_to_ebitda": 0.7,
-      "market_cap_usd_b": 37.5,
+      "market_cap_usd_b": 35.2,
       "arxiv_papers": [
         {
-          "title": "Thermal-Mechanical Reliability of CoWoS-L Silicon Interposers for 1000W+ AI Accelerators",
-          "authors": "Y. T. Lin, H. C. Kuo et al.",
-          "published": "2026-10-14",
-          "link": "https://arxiv.org/list/physics.app-ph/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
           "category": "CoWoS Packaging"
         },
         {
-          "title": "3D SoIC Hybrid Bonding and Micro-Channel Direct Liquid Cooling for HBM4 Integration",
-          "authors": "S. W. Chen, K. P. Wu et al.",
-          "published": "2026-10-10",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
+          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03752v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
+          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
+          "authors": "Jinhong Huang, Boxiang Song et al.",
+          "published": "2026-12-02",
+          "link": "http://arxiv.org/pdf/2612.03273v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+          "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 ...",
+          "authors": "Richard Soref",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02299v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2020,27 +2326,45 @@
           350.0
         ]
       },
-      "price": 1235.0,
-      "market_cap_b": 3208.0,
+      "price": 1200.0,
+      "market_cap_b": 3117.1,
       "revenue_yoy": 31.1,
       "gross_margin": 35.3,
       "operating_margin": 16.9,
       "fcf_b": 44.52,
       "debt_to_ebitda": 0.77,
-      "market_cap_usd_b": 100.2,
+      "market_cap_usd_b": 97.4,
       "arxiv_papers": [
         {
-          "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-          "authors": "S. Dally, W. J. Song et al.",
-          "published": "2026-10-17",
-          "link": "https://arxiv.org/list/cs.AR/recent",
+          "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+          "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+          "authors": "Yibo Rui, Jiajun Zhang",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04877v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-          "authors": "N. Jouppi, K. Sato et al.",
-          "published": "2026-10-13",
-          "link": "https://arxiv.org/list/cs.DC/recent",
+          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+          "published": "2026-12-03",
+          "link": "http://arxiv.org/pdf/2612.04797v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+          "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+          "authors": "Breno Beleza, Felipe Lima et al.",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02766v1",
+          "category": "AI Accelerator"
+        },
+        {
+          "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+          "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+          "authors": "Jiaheng Xiong, Qiaolun Zhang",
+          "published": "2026-12-01",
+          "link": "http://arxiv.org/pdf/2612.02749v1",
           "category": "AI Accelerator"
         }
       ],
@@ -2075,134 +2399,239 @@
   "arxiv_papers_by_category": {
     "LLM MoE": [
       {
-        "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
-        "authors": "DeepSeek-AI Research et al.",
-        "published": "2026-10-18",
-        "link": "https://arxiv.org/list/cs.CL/recent",
+        "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+        "summary": "Increasing the learning rate (LR) tends to improve generalisation and robustness. We investigate the role of step size for Mixture of Experts (MoE) models - an increasingly popular paradigm in modern deep learning. Apart...",
+        "authors": "Mateusz Pyla, Stanisław Jastrzębski et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05919v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Ultra-Sparse Mixture-of-Experts with Fine-Grained Token Routing on Multi-Node Clusters",
-        "authors": "L. Zhang, M. Chen et al.",
-        "published": "2026-10-15",
-        "link": "https://arxiv.org/list/cs.LG/recent",
+        "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training",
+        "summary": "We present Lens-MoRE, a 4B model for unified text-to-image (T2I) generation and instruction-based editing within a single model. Building upon the pretrained Lens T2I model, we construct Lens-Edit-200M with 203M editing ...",
+        "authors": "Qinhong Yang, Yanchen Dong et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05807v1",
+        "category": "LLM MoE"
+      },
+      {
+        "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+        "summary": "Multi-stage contact-rich manipulation requires robots to dynamically adapt global execution strategies across contact stages while responding to local contact changes in real time. However, existing methods primarily use...",
+        "authors": "Shengqi Xu, Guojin Zhong et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05631v1",
+        "category": "LLM MoE"
+      },
+      {
+        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar...",
+        "authors": "Jintao Zhang, Kai Jiang et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05429v1",
         "category": "LLM MoE"
       }
     ],
     "Transformer & Attention": [
       {
-        "title": "Multi-Head Latent Attention (MLA) and Low-Rank KV Cache Compression for 1M+ Context LLMs",
-        "authors": "H. Liu, Y. Wang et al.",
-        "published": "2026-10-18",
-        "link": "https://arxiv.org/list/cs.CL/recent",
+        "title": "Not Every Token Deserves Softmax",
+        "summary": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length...",
+        "authors": "Aviv Bick, Arshia Afzal et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.06276v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision FP8/FP4",
-        "authors": "T. Dao, J. Shah et al.",
-        "published": "2026-10-15",
-        "link": "https://arxiv.org/list/cs.LG/recent",
+        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+        "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place per...",
+        "authors": "Guoxi Huang",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.04759v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "Hybrid Mamba-Transformer State Space Architectures for Linear-Time Long-Sequence Modeling",
-        "authors": "A. Gu, T. Dao et al.",
-        "published": "2026-10-12",
-        "link": "https://arxiv.org/list/cs.LG/recent",
+        "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+        "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural ro...",
+        "authors": "Wenjun Feng, Yifei Shen et al.",
+        "published": "2026-12-02",
+        "link": "http://arxiv.org/pdf/2612.03907v1",
+        "category": "Transformer & Attention"
+      },
+      {
+        "title": "BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments",
+        "summary": "A typical approach to robot locomotion in highly unstructured environments is to retrain (or finetune) them for every scenario. Retraining, however, is not always possible or even successful. This is because even though ...",
+        "authors": "Vignesh Rajagopal, Rohan Chandra",
+        "published": "2026-12-02",
+        "link": "http://arxiv.org/pdf/2612.03153v1",
         "category": "Transformer & Attention"
       }
     ],
     "RL & Test-Time Compute": [
       {
-        "title": "Scaling Test-Time Compute Optimally Can Be More Effective Than Scaling Model Parameters",
-        "authors": "C. Snell, A. Kumar et al.",
-        "published": "2026-10-18",
-        "link": "https://arxiv.org/list/cs.LG/recent",
+        "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+        "summary": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing do...",
+        "authors": "Jack Hsieh, Neil Band et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05253v1",
         "category": "RL & Test-Time Compute"
       },
       {
-        "title": "Group Relative Policy Optimization (GRPO) for Critic-Free Mathematical & Code Reasoning",
-        "authors": "Z. Shao, P. Wang et al.",
-        "published": "2026-10-16",
-        "link": "https://arxiv.org/list/cs.AI/recent",
+        "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+        "summary": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precis...",
+        "authors": "Bomin Wei, Junwei Yu et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.04778v1",
         "category": "RL & Test-Time Compute"
       },
       {
-        "title": "Process Reward Models (PRM) and Monte Carlo Tree Search in Large Reasoning Models",
-        "authors": "J. Lightman, H. Sutskever et al.",
-        "published": "2026-10-13",
-        "link": "https://arxiv.org/list/cs.AI/recent",
+        "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+        "summary": "Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding truncation and early-e...",
+        "authors": "Qihong Lin, Xinyu Xie et al.",
+        "published": "2026-12-02",
+        "link": "http://arxiv.org/pdf/2612.04220v1",
+        "category": "RL & Test-Time Compute"
+      },
+      {
+        "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+        "summary": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-ho...",
+        "authors": "Fuyuan Zhang, Xiaodong Zhong et al.",
+        "published": "2026-12-02",
+        "link": "http://arxiv.org/pdf/2612.04106v1",
         "category": "RL & Test-Time Compute"
       }
     ],
     "Multimodal & World Models": [
       {
-        "title": "Native Autoregressive Multimodal Pre-training Across Text, Audio, Image, and Video Tokens",
-        "authors": "Gemini Core Team et al.",
-        "published": "2026-10-17",
-        "link": "https://arxiv.org/list/cs.CV/recent",
+        "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+        "summary": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, mul...",
+        "authors": "Zhihao Tang, Chao Li et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.06157v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Diffusion-Transformer (DiT) World Simulators with 3D Spatio-Temporal Physics Consistency",
-        "authors": "B. Peebles, S. Xie et al.",
-        "published": "2026-10-14",
-        "link": "https://arxiv.org/list/cs.CV/recent",
+        "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+        "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbon...",
+        "authors": "Haoxiang Ma, Jiahao Jiang et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.06090v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Autonomous GUI Computer-Use Agents via Vision-Language Reinforcement Learning",
-        "authors": "Anthropic Agent Research et al.",
-        "published": "2026-10-11",
-        "link": "https://arxiv.org/list/cs.AI/recent",
+        "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+        "summary": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to j...",
+        "authors": "Dongming Wu, Xilin He et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05971v1",
+        "category": "Multimodal & World Models"
+      },
+      {
+        "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
+        "summary": "Automatic radiology report generation has the potential to assist radiologists by providing preliminary clinical descriptions. Despite recent progress in medical vision-language models, generated reports often contain fa...",
+        "authors": "Jintao Zhu, Yi Gu et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05878v1",
         "category": "Multimodal & World Models"
       }
     ],
     "CoWoS Packaging": [
       {
-        "title": "Thermal-Mechanical Reliability of CoWoS-L Silicon Interposers for 1000W+ AI Accelerators",
-        "authors": "Y. T. Lin, H. C. Kuo et al.",
-        "published": "2026-10-14",
-        "link": "https://arxiv.org/list/physics.app-ph/recent",
+        "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+        "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+        "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.04797v1",
         "category": "CoWoS Packaging"
       },
       {
-        "title": "3D SoIC Hybrid Bonding and Micro-Channel Direct Liquid Cooling for HBM4 Integration",
-        "authors": "S. W. Chen, K. P. Wu et al.",
-        "published": "2026-10-10",
-        "link": "https://arxiv.org/list/cs.AR/recent",
+        "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+        "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
+        "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
+        "published": "2026-12-02",
+        "link": "http://arxiv.org/pdf/2612.03752v1",
+        "category": "CoWoS Packaging"
+      },
+      {
+        "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
+        "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
+        "authors": "Jinhong Huang, Boxiang Song et al.",
+        "published": "2026-12-02",
+        "link": "http://arxiv.org/pdf/2612.03273v1",
+        "category": "CoWoS Packaging"
+      },
+      {
+        "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+        "summary": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range that extends from 210 ...",
+        "authors": "Richard Soref",
+        "published": "2026-12-01",
+        "link": "http://arxiv.org/pdf/2612.02299v1",
         "category": "CoWoS Packaging"
       }
     ],
     "Silicon Photonics": [
       {
-        "title": "1.6Tbps Co-Packaged Optics (CPO) with Kerr Microcomb Laser Sources for AI Scale-Up Fabrics",
-        "authors": "A. Bergman, D. Miller et al.",
-        "published": "2026-10-16",
-        "link": "https://arxiv.org/list/physics.optics/recent",
+        "title": "Reconfigurable silicon Talbot processor for user-defined rational repetition-rate control using a parallel microring bank",
+        "summary": "We propose a silicon photonic circuit that performs the complete phase controlled temporal Talbot method. It changes the repetition rate of an optical pulse train by rational factors, without dispersive media and in a us...",
+        "authors": "José Capmany, Daniel Pérez et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.05096v1",
         "category": "Silicon Photonics"
       },
       {
-        "title": "Sub-Picojoule per Bit Silicon Photonic Transceivers for Optical Inter-Chiplet Interconnects",
-        "authors": "J. Bowers, R. Soref et al.",
-        "published": "2026-10-11",
-        "link": "https://arxiv.org/list/physics.optics/recent",
+        "title": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
+        "summary": "Integrating nanophotonic devices directly onto optical fibre facets enables compact probes for sensing and measurement in challenging environments, but preserving the performance of suspended high-index photonic structur...",
+        "authors": "Elise A. B. Burns, Sean P. Bommer et al.",
+        "published": "2026-12-01",
+        "link": "http://arxiv.org/pdf/2612.02094v1",
+        "category": "Silicon Photonics"
+      },
+      {
+        "title": "A high-speed lithium tantalate transmitter with non-volatile dispersion pre-compensation",
+        "summary": "Non-volatile photonics enables optical circuits to retain programmed states without continuous power, advancing optical memristors, circuit trimming, and photonic computing. Yet its role in high-speed optical communicati...",
+        "authors": "Xinyang Yu, Miao Deng et al.",
+        "published": "2026-12-01",
+        "link": "http://arxiv.org/pdf/2612.00792v1",
+        "category": "Silicon Photonics"
+      },
+      {
+        "title": "Thermally Self-Compensated Differential Dual-Microring Sensor on Twin SiO$_2$ Membranes for Micronewton Force Probing",
+        "summary": "A silicon-photonic micronewton force sensor is proposed and numerically analyzed, in which two nominally matched all-pass microrings on one bus waveguide are placed on twin released SiO$_2$ membranes, and only one membra...",
+        "authors": "Phichai Youplao, Kittiwath Jeebkaew et al.",
+        "published": "2026-11-30",
+        "link": "http://arxiv.org/pdf/2611.40567v1",
         "category": "Silicon Photonics"
       }
     ],
     "AI Accelerator": [
       {
-        "title": "Wafer-Scale Photonic-Electronic Heterogeneous Accelerators for Trillion-Parameter LLM Inference",
-        "authors": "S. Dally, W. J. Song et al.",
-        "published": "2026-10-17",
-        "link": "https://arxiv.org/list/cs.AR/recent",
+        "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
+        "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach...",
+        "authors": "Yibo Rui, Jiajun Zhang",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.04877v1",
         "category": "AI Accelerator"
       },
       {
-        "title": "FP4 / Microscaling Formats and High-Radix NVLink Topologies for Next-Gen GPU Clusters",
-        "authors": "N. Jouppi, K. Sato et al.",
-        "published": "2026-10-13",
-        "link": "https://arxiv.org/list/cs.DC/recent",
+        "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+        "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
+        "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
+        "published": "2026-12-03",
+        "link": "http://arxiv.org/pdf/2612.04797v1",
+        "category": "AI Accelerator"
+      },
+      {
+        "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+        "summary": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LL...",
+        "authors": "Breno Beleza, Felipe Lima et al.",
+        "published": "2026-12-01",
+        "link": "http://arxiv.org/pdf/2612.02766v1",
+        "category": "AI Accelerator"
+      },
+      {
+        "title": "Optimal GPU Placement for Collective Communication over Reconfigurable Optical Networks",
+        "summary": "Optical circuit switches (OCSs) provide high-bandwidth inter-server connectivity for GPU clusters, but their reconfiguration can introduce substantial waiting during collective communication. We observe that such waiting...",
+        "authors": "Jiaheng Xiong, Qiaolun Zhang",
+        "published": "2026-12-01",
+        "link": "http://arxiv.org/pdf/2612.02749v1",
         "category": "AI Accelerator"
       }
     ]
