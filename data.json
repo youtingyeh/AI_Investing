@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 16:24:46 CST (UTC+8)",
+  "last_updated": "2026-12-09 15:48:01 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -150,14 +150,14 @@
           71.0
         ]
       },
-      "price": 130.87,
-      "market_cap_b": 3160.1,
+      "price": 129.86,
+      "market_cap_b": 3135.7,
       "revenue_yoy": 103.2,
       "gross_margin": 74.9,
       "operating_margin": 66.1,
       "fcf_b": 99.24,
       "debt_to_ebitda": 0.16,
-      "market_cap_usd_b": 3160.1,
+      "market_cap_usd_b": 3135.7,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -194,28 +194,28 @@
       ],
       "news": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+          "link": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08"
         },
         {
-          "title": "What Vance's call for stronger export controls could mean for open source AI",
-          "link": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "title": "The next big trade may have nothing to do with AI",
+          "link": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08"
         },
         {
-          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-          "link": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "title": "Nvidia's legal headache may only be beginning: Expert",
+          "link": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08"
         },
         {
-          "title": "Why Cerebras is partnering with Nvidia",
-          "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
+          "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
+          "link": "https://finance.yahoo.com/video/pressure-building-for-ai-limitations-december-fed-rate-decision-looms-divergence-inside-nvidia-185308589.html",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "published": "2026-12-08"
         }
       ]
     },
@@ -278,15 +278,23 @@
           76.8
         ]
       },
-      "price": 310.22,
-      "market_cap_b": 1480.9,
+      "price": 312.04,
+      "market_cap_b": 1489.6,
       "revenue_yoy": 85.5,
       "gross_margin": 75.5,
       "operating_margin": 48.8,
       "fcf_b": 30.6,
       "debt_to_ebitda": 1.14,
-      "market_cap_usd_b": 1480.9,
+      "market_cap_usd_b": 1489.6,
       "arxiv_papers": [
+        {
+          "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+          "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+          "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13368v1",
+          "category": "Silicon Photonics"
+        },
         {
           "title": "How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects",
           "summary": "Mixture-of-experts models dispatch token activations to selected experts across accelerators and combine their outputs. Optical circuits can redirect bandwidth as destinations change, but receiver and protocol recovery c...",
@@ -310,40 +318,32 @@
           "published": "2026-12-03",
           "link": "http://arxiv.org/pdf/2612.05096v1",
           "category": "Silicon Photonics"
-        },
-        {
-          "title": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
-          "summary": "Integrating nanophotonic devices directly onto optical fibre facets enables compact probes for sensing and measurement in challenging environments, but preserving the performance of suspended high-index photonic structur...",
-          "authors": "Elise A. B. Burns, Sean P. Bommer et al.",
-          "published": "2026-12-01",
-          "link": "http://arxiv.org/pdf/2612.02094v1",
-          "category": "Silicon Photonics"
         }
       ],
       "news": [
         {
-          "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
-          "link": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux",
-          "publisher": "Stocktwits",
+          "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "publisher": "Benzinga Prediction Markets",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "Arista Networks Just Gained 13% in Roughly a Month. What Will It Take to Get Back to Its October High?",
+          "link": "https://www.tikr.com/blog/arista-networks-just-gained-13-in-roughly-a-month-what-will-it-take-to-get-back-to-its-october-high?ref=yahoofinance&tlnk=yf-261208-pv5r23rj",
+          "publisher": "TIKR",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "link": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-08"
         },
         {
-          "title": "Review & Preview: Tech Turbulence",
-          "link": "https://www.barrons.com/articles/nvidia-spacex-tesla-musk-review-preview-b6a3a187?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-08"
-        },
-        {
-          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-          "link": "https://www.fool.com/investing/2026/12/07/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07"
+          "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+          "link": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -406,14 +406,14 @@
           14.2
         ]
       },
-      "price": 428.69,
-      "market_cap_b": 709.5,
+      "price": 418.96,
+      "market_cap_b": 693.4,
       "revenue_yoy": 44.7,
       "gross_margin": 56.0,
       "operating_margin": 17.8,
       "fcf_b": 7.36,
       "debt_to_ebitda": 0.83,
-      "market_cap_usd_b": 709.5,
+      "market_cap_usd_b": 693.4,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -450,27 +450,27 @@
       ],
       "news": [
         {
-          "title": "Why Cerebras is partnering with Nvidia",
-          "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-robotics-automation-002213988.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-09"
         },
         {
-          "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-          "link": "https://beincrypto.com/amd-stock-china-risk-nvidia/",
-          "publisher": "BeInCrypto",
+          "title": "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
           "published": "2026-12-08"
         },
         {
-          "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1",
-          "publisher": "Stocktwits",
+          "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
+          "link": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
           "published": "2026-12-08"
         },
         {
-          "title": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
-          "link": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9",
-          "publisher": "TIKR",
+          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+          "link": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-08"
         }
       ]
@@ -534,14 +534,14 @@
           2.75
         ]
       },
-      "price": 153.85,
-      "market_cap_b": 164.6,
+      "price": 153.43,
+      "market_cap_b": 164.2,
       "revenue_yoy": 27.1,
       "gross_margin": 97.4,
       "operating_margin": 17.0,
       "fcf_b": 1.14,
       "debt_to_ebitda": 0.44,
-      "market_cap_usd_b": 164.6,
+      "market_cap_usd_b": 164.2,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -578,27 +578,27 @@
       ],
       "news": [
         {
+          "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral",
+          "link": "https://www.barchart.com/story/news/9192913/how-to-play-the-selloff-in-arm-stock-as-openai-sends-tech-names-into-a-spiral",
+          "publisher": "Barchart",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is “Propping Up” Arm. Time to Sell, or Load Up?",
+          "link": "https://www.tikr.com/blog/arm-dropped-10-in-a-week-as-hunterbrook-claims-softbank-is-propping-up-arm-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261208-8wvv82ph",
+          "publisher": "TIKR",
+          "published": "2026-12-08"
+        },
+        {
           "title": "What Arm Holdings Short Seller Report Means For Shareholders",
           "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-short-seller-report-211024261.html",
           "publisher": "Simply Wall St.",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Why Arm Stock Was Falling Today",
-          "link": "https://www.fool.com/investing/2026/12/07/why-arm-stock-was-falling-today/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "ARM Stock Declines 53% in 6 Months: Is This a Buying Opportunity?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-declines-53-6-163000234.html",
-          "publisher": "Zacks",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Arm Stock Could Have Another Big Year After 5 Straight Quarters of 20%+ Growth",
-          "link": "https://247wallst.com/investing/2026/12/07/arm-stock-could-have-another-big-year-after-5-straight-quarters-of-20-growth/",
-          "publisher": "24/7 Wall St.",
           "published": "2026-12-07"
         }
       ]
@@ -662,15 +662,23 @@
           7.9
         ]
       },
-      "price": 174.77,
-      "market_cap_b": 67.3,
+      "price": 178.85,
+      "market_cap_b": 68.9,
       "revenue_yoy": 61.2,
       "gross_margin": 38.1,
       "operating_margin": 21.1,
       "fcf_b": 2.96,
       "debt_to_ebitda": 1.05,
-      "market_cap_usd_b": 67.3,
+      "market_cap_usd_b": 68.9,
       "arxiv_papers": [
+        {
+          "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+          "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+          "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13368v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
           "summary": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challen...",
@@ -694,40 +702,32 @@
           "published": "2026-12-02",
           "link": "http://arxiv.org/pdf/2612.03752v1",
           "category": "CoWoS Packaging"
-        },
-        {
-          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
-          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
-          "authors": "Jinhong Huang, Boxiang Song et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03273v1",
-          "category": "CoWoS Packaging"
         }
       ],
       "news": [
         {
-          "title": "Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack",
-          "link": "https://www.investors.com/news/bloom-energy-quanta-vertiv-soared-fit-together-ai-stack/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-07"
+          "title": "Vertiv Stocks Drop 8.76% as JPMorgan Trims Target to $233 on AI Capex Doubts",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-drop-8-76-182751772.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-08"
         },
         {
-          "title": "What Triggered The Move In Vertiv Stock?",
-          "link": "https://www.trefis.com/stock/vrt/articles/631850/what-triggered-the-move-in-vertiv-stock/2026-12-07",
+          "title": "Can Vertiv Stock Double From Here?",
+          "link": "https://www.trefis.com/stock/vrt/articles/632053/can-vertiv-stock-double-from-here/2026-12-08",
           "publisher": "Trefis",
-          "published": "2026-12-07"
+          "published": "2026-12-08"
         },
         {
-          "title": "Vertiv (VRT) Stock Still Looks Undervalued After A Very Large Run",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-stock-still-looks-160812250.html",
+          "title": "Vertiv Holdings Co (VRT) Opens UAE Facility That Lifts Regional Capacity 120%",
+          "link": "https://finance.yahoo.com/technology/articles/vertiv-holdings-co-vrt-opens-171729722.html",
           "publisher": "Simply Wall St.",
-          "published": "2026-12-07"
+          "published": "2026-12-08"
         },
         {
-          "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags “Peaking Power Orders and FCF”",
-          "link": "https://www.tikr.com/blog/ge-vernova-sinks-7-on-jpmorgan-downgrade-analyst-flags-peaking-power-orders-and-fcf?ref=yahoofinance&tlnk=yf-261207-jc2789j3",
-          "publisher": "TIKR",
-          "published": "2026-12-07"
+          "title": "Modexus Stock Jumps 33% as Samsung Nears a $15 Billion Deal",
+          "link": "https://247wallst.com/investing/2026/12/08/modexus-stock-jumps-33-as-samsung-nears-a-15-billion-deal/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08"
         }
       ]
     },
@@ -790,72 +790,72 @@
           312.0
         ]
       },
-      "price": 458.57,
-      "market_cap_b": 3405.4,
+      "price": 476.88,
+      "market_cap_b": 3541.4,
       "revenue_yoy": 18.8,
       "gross_margin": 67.7,
       "operating_margin": 47.1,
       "fcf_b": 2.99,
       "debt_to_ebitda": 0.65,
-      "market_cap_usd_b": 3405.4,
+      "market_cap_usd_b": 3541.4,
       "arxiv_papers": [
         {
-          "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
-          "summary": "Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed ins...",
-          "authors": "Xuanming Cui, Shlok Kumar Mishra et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11604v1",
+          "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+          "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views:...",
+          "authors": "Tardelli Ronan Coelho Stekel",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13444v1",
           "category": "LLM MoE"
         },
         {
-          "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-          "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligenc...",
-          "authors": "MiniMax, : et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11484v1",
+          "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+          "summary": "Test-time expert reduction (top-k reduction) is a popular way to cut inference cost in Mixture-of-Experts (MoE) language models, avoiding the expensive model retraining. Existing work, however, analyzes the effects of to...",
+          "authors": "Benedikt Ebing, Goran Glavaš",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13386v1",
           "category": "LLM MoE"
         },
         {
-          "title": "C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation",
-          "summary": "Achieving unified multi-skill locomotion for a wheellegged robot via a single policy is challenging because wheel rolling, bipedal walking, jumping, base-height regulation, and terrain traversal involve distinct contact ...",
-          "authors": "Xing He, Jiatao Ding et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11178v1",
+          "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+          "summary": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We ...",
+          "authors": "Boyi Zeng, Jianyu Wei et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13385v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Contrastive Influence Score for Improving Midtraining on Multimodal Understanding",
-          "summary": "Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference gradient on high-qua...",
-          "authors": "Siyu Chen, James et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11048v1",
+          "title": "How Predictable Is Expert Routing in MoE Models?",
+          "summary": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the...",
+          "authors": "Daize Dong, Ximeng Sun et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13265v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+          "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
+          "link": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-          "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
-          "publisher": "BeInCrypto",
           "published": "2026-12-08"
         },
         {
-          "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
-          "link": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut",
-          "publisher": "TheStreet",
+          "title": "Chance of an AI accident 'is growing,' Microsoft president explains",
+          "link": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-08"
         },
         {
-          "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
-          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB",
-          "publisher": "Stocktwits",
+          "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
+          "link": "https://finance.yahoo.com/video/pressure-building-for-ai-limitations-december-fed-rate-decision-looms-divergence-inside-nvidia-185308589.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-08"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html",
+          "publisher": "Zacks",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -918,72 +918,72 @@
           92.4
         ]
       },
-      "price": 287.75,
-      "market_cap_b": 3537.6,
+      "price": 284.55,
+      "market_cap_b": 3498.3,
       "revenue_yoy": 24.7,
       "gross_margin": 60.9,
       "operating_margin": 33.3,
       "fcf_b": -1.16,
       "debt_to_ebitda": 0.81,
-      "market_cap_usd_b": 3537.6,
+      "market_cap_usd_b": 3498.3,
       "arxiv_papers": [
         {
-          "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
-          "summary": "Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed ins...",
-          "authors": "Xuanming Cui, Shlok Kumar Mishra et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11604v1",
+          "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+          "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views:...",
+          "authors": "Tardelli Ronan Coelho Stekel",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13444v1",
           "category": "LLM MoE"
         },
         {
-          "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-          "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligenc...",
-          "authors": "MiniMax, : et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11484v1",
+          "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+          "summary": "Test-time expert reduction (top-k reduction) is a popular way to cut inference cost in Mixture-of-Experts (MoE) language models, avoiding the expensive model retraining. Existing work, however, analyzes the effects of to...",
+          "authors": "Benedikt Ebing, Goran Glavaš",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13386v1",
           "category": "LLM MoE"
         },
         {
-          "title": "C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation",
-          "summary": "Achieving unified multi-skill locomotion for a wheellegged robot via a single policy is challenging because wheel rolling, bipedal walking, jumping, base-height regulation, and terrain traversal involve distinct contact ...",
-          "authors": "Xing He, Jiatao Ding et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11178v1",
+          "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+          "summary": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We ...",
+          "authors": "Boyi Zeng, Jianyu Wei et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13385v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Contrastive Influence Score for Improving Midtraining on Multimodal Understanding",
-          "summary": "Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference gradient on high-qua...",
-          "authors": "Siyu Chen, James et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11048v1",
+          "title": "How Predictable Is Expert Routing in MoE Models?",
+          "summary": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the...",
+          "authors": "Daize Dong, Ximeng Sun et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13265v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+          "link": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09"
         },
         {
-          "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
-          "link": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux",
-          "publisher": "Stocktwits",
+          "title": "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-planning-drone-delivery-054217116.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "link": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-08"
         },
         {
-          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-          "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-08"
-        },
-        {
-          "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
-          "link": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-08"
+          "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -1046,14 +1046,14 @@
           171.5
         ]
       },
-      "price": 255.26,
-      "market_cap_b": 2760.2,
+      "price": 259.43,
+      "market_cap_b": 2805.3,
       "revenue_yoy": 12.1,
       "gross_margin": 51.4,
       "operating_margin": 13.1,
       "fcf_b": -34.73,
       "debt_to_ebitda": 1.66,
-      "market_cap_usd_b": 2760.2,
+      "market_cap_usd_b": 2805.3,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -1090,28 +1090,28 @@
       ],
       "news": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
-          "link": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html",
+          "title": "The next big trade may have nothing to do with AI",
+          "link": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check",
-          "link": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM",
-          "publisher": "Stocktwits",
           "published": "2026-12-08"
         },
         {
-          "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
-          "link": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut",
-          "publisher": "TheStreet",
+          "title": "Is the department store dead? Saks and Neiman Marcus' CEO has a very different bet on holiday shopping.",
+          "link": "https://finance.yahoo.com/markets/article/is-the-department-store-dead-saks-and-neiman-marcus-ceo-has-a-very-different-bet-on-holiday-shopping-165845618.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-08"
+        },
+        {
+          "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
+          "publisher": "Zacks",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
+          "link": "https://247wallst.com/personal-finance/2026/12/08/a-four-legged-delivery-robot-knocks-him-down-on-his-own-sidewalk-and-he-settles-for-300000-medicare-paid-his-hospital-bills-and-takes-its-cut-before-he-sees-a-dollar/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -1174,14 +1174,14 @@
           108.0
         ]
       },
-      "price": 94.8,
-      "market_cap_b": 295.6,
+      "price": 97.18,
+      "market_cap_b": 303.0,
       "revenue_yoy": 29.6,
       "gross_margin": 64.0,
       "operating_margin": 34.3,
       "fcf_b": -45.85,
       "debt_to_ebitda": 4.91,
-      "market_cap_usd_b": 295.6,
+      "market_cap_usd_b": 303.0,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -1218,28 +1218,28 @@
       ],
       "news": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07"
+          "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+          "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO",
+          "publisher": "Stocktwits",
+          "published": "2026-12-09"
         },
         {
-          "title": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
-          "link": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9",
+          "title": "Does Debt Funded AI Buildout Change The Bull Case For Oracle Stock (ORCL)?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/does-debt-funded-ai-buildout-001635173.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+          "link": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx",
           "publisher": "TIKR",
           "published": "2026-12-08"
         },
         {
-          "title": "Oracle Stock Is Down 55% in a Year, Pushing Its Dividend Yield to 2%",
-          "link": "https://www.tikr.com/blog/oracle-stock-is-down-55-in-a-year-pushing-its-dividend-yield-to-2?ref=yahoofinancedividend&tlnk=yf-261207-q9x4rf86",
-          "publisher": "TIKR",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Larry Ellison lost about $10B as Oracle stock plunged 9.4% — the same day a $2B investor suit against him went public",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/larry-ellison-lost-10b-oracle-223000658.html",
-          "publisher": "Moneywise",
-          "published": "2026-12-07"
+          "title": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
+          "link": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-08"
         }
       ]
     },
@@ -1302,72 +1302,72 @@
           4.9
         ]
       },
-      "price": 177.56,
-      "market_cap_b": 427.8,
+      "price": 184.42,
+      "market_cap_b": 444.4,
       "revenue_yoy": 95.9,
       "gross_margin": 84.7,
       "operating_margin": 45.6,
       "fcf_b": 2.65,
       "debt_to_ebitda": 0.07,
-      "market_cap_usd_b": 427.8,
+      "market_cap_usd_b": 444.4,
       "arxiv_papers": [
         {
-          "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
-          "summary": "Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed ins...",
-          "authors": "Xuanming Cui, Shlok Kumar Mishra et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11604v1",
+          "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+          "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views:...",
+          "authors": "Tardelli Ronan Coelho Stekel",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13444v1",
           "category": "LLM MoE"
         },
         {
-          "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-          "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligenc...",
-          "authors": "MiniMax, : et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11484v1",
+          "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+          "summary": "Test-time expert reduction (top-k reduction) is a popular way to cut inference cost in Mixture-of-Experts (MoE) language models, avoiding the expensive model retraining. Existing work, however, analyzes the effects of to...",
+          "authors": "Benedikt Ebing, Goran Glavaš",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13386v1",
           "category": "LLM MoE"
         },
         {
-          "title": "C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation",
-          "summary": "Achieving unified multi-skill locomotion for a wheellegged robot via a single policy is challenging because wheel rolling, bipedal walking, jumping, base-height regulation, and terrain traversal involve distinct contact ...",
-          "authors": "Xing He, Jiatao Ding et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11178v1",
+          "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+          "summary": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We ...",
+          "authors": "Boyi Zeng, Jianyu Wei et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13385v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Contrastive Influence Score for Improving Midtraining on Multimodal Understanding",
-          "summary": "Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference gradient on high-qua...",
-          "authors": "Siyu Chen, James et al.",
-          "published": "2026-12-07",
-          "link": "http://arxiv.org/pdf/2612.11048v1",
+          "title": "How Predictable Is Expert Routing in MoE Models?",
+          "summary": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the...",
+          "authors": "Daize Dong, Ximeng Sun et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13265v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html",
-          "publisher": "Simply Wall St.",
+          "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj",
+          "publisher": "Stocktwits",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html",
+          "publisher": "MT Newswires",
           "published": "2026-12-08"
         },
         {
-          "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
-          "link": "https://www.intellinews.com/ukraines-mdp-seeks-1bn-funding-round-with-palantir-as-potential-lead-investor/",
-          "publisher": "IntelliNews",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
-          "link": "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Cybersecurity vs quantum computing: which sector offers better value",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-vs-quantum-computing-sector-212456309.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-07"
+          "title": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
+          "link": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-08"
         }
       ]
     },
@@ -1430,15 +1430,23 @@
           2600.0
         ]
       },
-      "price": 2130.0,
-      "market_cap_b": 55235.9,
+      "price": 2120.0,
+      "market_cap_b": 54976.6,
       "revenue_yoy": 50.9,
       "gross_margin": 65.8,
       "operating_margin": 58.0,
       "fcf_b": 1042.59,
       "debt_to_ebitda": 0.3,
-      "market_cap_usd_b": 1726.1,
+      "market_cap_usd_b": 1718.0,
       "arxiv_papers": [
+        {
+          "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+          "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+          "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13368v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
           "summary": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challen...",
@@ -1462,40 +1470,32 @@
           "published": "2026-12-02",
           "link": "http://arxiv.org/pdf/2612.03752v1",
           "category": "CoWoS Packaging"
-        },
-        {
-          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
-          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
-          "authors": "Jinhong Huang, Boxiang Song et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03273v1",
-          "category": "CoWoS Packaging"
         }
       ],
       "news": [
         {
-          "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
-          "link": "https://www.tikr.com/blog/9-big-funds-bought-slb-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261207-xm46wmgg",
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right?",
+          "link": "https://www.tikr.com/blog/nvidia-stock-is-not-coming-back-warns-dan-nathan-gene-munster-sees-80-growth-whos-right?ref=yahoofinance&tlnk=yf-261208-9pg6p2gc",
           "publisher": "TIKR",
           "published": "2026-12-08"
         },
         {
-          "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-          "link": "https://www.tikr.com/blog/citi-just-cut-its-nvidia-target-to-190-from-240-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261207-w867vgr4",
-          "publisher": "TIKR",
-          "published": "2026-12-07"
-        },
-        {
-          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-          "link": "https://www.fool.com/investing/2026/12/07/not-nvidia-not-broadcom-this-is-the-artificial-intelligence-ai-chip-stock-wall-street-is-underestimating-for-2027/",
+          "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
+          "link": "https://www.fool.com/investing/2026/12/08/prediction-this-is-what-nvidia-stock-will-do-over-the-next-5-years-based-on-its-usd390-billion-in-supply-commitments/",
           "publisher": "Motley Fool",
-          "published": "2026-12-07"
+          "published": "2026-12-08"
         },
         {
-          "title": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-07"
+          "title": "Citi sees 77% upside in TSMC after Arizona milestone",
+          "link": "https://www.thestreet.com/investing/stocks/citi-sees-77-upside-in-tsmc-after-arizona-milestone",
+          "publisher": "TheStreet",
+          "published": "2026-12-08"
         }
       ]
     },
@@ -1558,14 +1558,14 @@
           75.0
         ]
       },
-      "price": 4150.0,
-      "market_cap_b": 358.4,
+      "price": 4050.0,
+      "market_cap_b": 349.7,
       "revenue_yoy": 296.5,
       "gross_margin": 26.9,
       "operating_margin": 18.4,
       "fcf_b": -21.0,
       "debt_to_ebitda": 0.03,
-      "market_cap_usd_b": 11.2,
+      "market_cap_usd_b": 10.9,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -1686,15 +1686,23 @@
           150.0
         ]
       },
-      "price": 1510.0,
-      "market_cap_b": 847.2,
+      "price": 1660.0,
+      "market_cap_b": 931.4,
       "revenue_yoy": 65.5,
       "gross_margin": 18.6,
       "operating_margin": 13.8,
       "fcf_b": -24.13,
       "debt_to_ebitda": 0.39,
-      "market_cap_usd_b": 26.5,
+      "market_cap_usd_b": 29.1,
       "arxiv_papers": [
+        {
+          "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+          "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+          "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13368v1",
+          "category": "Silicon Photonics"
+        },
         {
           "title": "How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects",
           "summary": "Mixture-of-experts models dispatch token activations to selected experts across accelerators and combine their outputs. Optical circuits can redirect bandwidth as destinations change, but receiver and protocol recovery c...",
@@ -1717,14 +1725,6 @@
           "authors": "José Capmany, Daniel Pérez et al.",
           "published": "2026-12-03",
           "link": "http://arxiv.org/pdf/2612.05096v1",
-          "category": "Silicon Photonics"
-        },
-        {
-          "title": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
-          "summary": "Integrating nanophotonic devices directly onto optical fibre facets enables compact probes for sensing and measurement in challenging environments, but preserving the performance of suspended high-index photonic structur...",
-          "authors": "Elise A. B. Burns, Sean P. Bommer et al.",
-          "published": "2026-12-01",
-          "link": "http://arxiv.org/pdf/2612.02094v1",
           "category": "Silicon Photonics"
         }
       ],
@@ -1814,14 +1814,14 @@
           440.0
         ]
       },
-      "price": 1505.0,
-      "market_cap_b": 879.0,
+      "price": 1485.0,
+      "market_cap_b": 867.3,
       "revenue_yoy": 62.9,
       "gross_margin": 8.3,
       "operating_margin": 6.8,
       "fcf_b": -88.8,
       "debt_to_ebitda": 2.06,
-      "market_cap_usd_b": 27.5,
+      "market_cap_usd_b": 27.1,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -1942,15 +1942,23 @@
           1380.0
         ]
       },
-      "price": 217.0,
-      "market_cap_b": 3054.1,
+      "price": 215.5,
+      "market_cap_b": 3033.0,
       "revenue_yoy": 46.5,
       "gross_margin": 6.0,
       "operating_margin": 3.6,
       "fcf_b": -203.72,
       "debt_to_ebitda": 3.27,
-      "market_cap_usd_b": 95.4,
+      "market_cap_usd_b": 94.8,
       "arxiv_papers": [
+        {
+          "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+          "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+          "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13368v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
           "summary": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challen...",
@@ -1973,14 +1981,6 @@
           "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
           "published": "2026-12-02",
           "link": "http://arxiv.org/pdf/2612.03752v1",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
-          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
-          "authors": "Jinhong Huang, Boxiang Song et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03273v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2070,14 +2070,14 @@
           810.0
         ]
       },
-      "price": 266.5,
-      "market_cap_b": 1092.5,
+      "price": 268.5,
+      "market_cap_b": 1100.7,
       "revenue_yoy": 125.2,
       "gross_margin": 5.1,
       "operating_margin": 3.2,
       "fcf_b": -95.05,
       "debt_to_ebitda": 3.09,
-      "market_cap_usd_b": 34.1,
+      "market_cap_usd_b": 34.4,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -2198,15 +2198,23 @@
           78.0
         ]
       },
-      "price": 2615.0,
-      "market_cap_b": 1031.6,
+      "price": 2545.0,
+      "market_cap_b": 1003.9,
       "revenue_yoy": 51.8,
       "gross_margin": 30.8,
       "operating_margin": 25.5,
       "fcf_b": 32.25,
       "debt_to_ebitda": 0.7,
-      "market_cap_usd_b": 32.2,
+      "market_cap_usd_b": 31.4,
       "arxiv_papers": [
+        {
+          "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+          "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+          "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+          "published": "2026-12-08",
+          "link": "http://arxiv.org/pdf/2612.13368v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
           "summary": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challen...",
@@ -2229,14 +2237,6 @@
           "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
           "published": "2026-12-02",
           "link": "http://arxiv.org/pdf/2612.03752v1",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
-          "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
-          "authors": "Jinhong Huang, Boxiang Song et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03273v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2326,14 +2326,14 @@
           350.0
         ]
       },
-      "price": 1075.0,
-      "market_cap_b": 2792.4,
+      "price": 1040.0,
+      "market_cap_b": 2701.4,
       "revenue_yoy": 31.1,
       "gross_margin": 35.3,
       "operating_margin": 16.9,
       "fcf_b": 44.52,
       "debt_to_ebitda": 0.77,
-      "market_cap_usd_b": 87.3,
+      "market_cap_usd_b": 84.4,
       "arxiv_papers": [
         {
           "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
@@ -2370,6 +2370,12 @@
       ],
       "news": [
         {
+          "title": "Is Schneider Electric (ENXTPA:SU) Undervalued On Its New Motion Hardware Partnership?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/schneider-electric-enxtpa-su-undervalued-111151209.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-08"
+        },
+        {
           "title": "Vicor Stock Gets Major Hyper Scaler Patent License Deal",
           "link": "https://finance.yahoo.com/markets/stocks/articles/vicor-stock-gets-major-hyper-220935702.html",
           "publisher": "Simply Wall St.",
@@ -2386,12 +2392,6 @@
           "link": "https://247wallst.com/investing/2026/11/20/taiwan-stock-market-falls-6-2-to-cap-its-worst-week-since-1991-as-kospi-closes-down-5-2-and-nikkei-225-drops-5-1-in-ai-chip-selloff/",
           "publisher": "24/7 Wall St.",
           "published": "2026-11-20"
-        },
-        {
-          "title": "Trump Signs Thailand Trade Deal: Which Stocks Will Benefit?",
-          "link": "https://beincrypto.com/trump-thailand-trade-deal-tariffs-stocks/",
-          "publisher": "BeInCrypto",
-          "published": "2026-11-19"
         }
       ]
     }
@@ -2399,73 +2399,89 @@
   "arxiv_papers_by_category": {
     "LLM MoE": [
       {
-        "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
-        "summary": "Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed ins...",
-        "authors": "Xuanming Cui, Shlok Kumar Mishra et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11604v1",
+        "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+        "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views:...",
+        "authors": "Tardelli Ronan Coelho Stekel",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13444v1",
         "category": "LLM MoE"
       },
       {
-        "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-        "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligenc...",
-        "authors": "MiniMax, : et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11484v1",
+        "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+        "summary": "Test-time expert reduction (top-k reduction) is a popular way to cut inference cost in Mixture-of-Experts (MoE) language models, avoiding the expensive model retraining. Existing work, however, analyzes the effects of to...",
+        "authors": "Benedikt Ebing, Goran Glavaš",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13386v1",
         "category": "LLM MoE"
       },
       {
-        "title": "C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation",
-        "summary": "Achieving unified multi-skill locomotion for a wheellegged robot via a single policy is challenging because wheel rolling, bipedal walking, jumping, base-height regulation, and terrain traversal involve distinct contact ...",
-        "authors": "Xing He, Jiatao Ding et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11178v1",
+        "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+        "summary": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We ...",
+        "authors": "Boyi Zeng, Jianyu Wei et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13385v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Contrastive Influence Score for Improving Midtraining on Multimodal Understanding",
-        "summary": "Multimodal midtraining extends a pretrained checkpoint with further image, video and audio data. Influence-based selection ranks training samples by how closely their gradients align with a reference gradient on high-qua...",
-        "authors": "Siyu Chen, James et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11048v1",
+        "title": "How Predictable Is Expert Routing in MoE Models?",
+        "summary": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the...",
+        "authors": "Daize Dong, Ximeng Sun et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13265v1",
         "category": "LLM MoE"
       }
     ],
     "Transformer & Attention": [
       {
-        "title": "What Learned KV-Cache Compensation Actually Repairs",
-        "summary": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Train...",
-        "authors": "Satyam Rai",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11620v1",
+        "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
+        "summary": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit volume without boundar...",
+        "authors": "Eashvar Srinivasan, Souvik Dhara et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13635v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-        "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency tha...",
-        "authors": "Haiquan Lu, Zigeng Chen et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11533v1",
+        "title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
+        "summary": "Diffusion large language models (dLLMs) generate text through iterative token refinement. With block-wise key-value (KV) caching, inference alternates between expensive full-context Refresh operations and lightweight Reu...",
+        "authors": "Mona Moghadampanah, Adib Rezaei Shahmirzadi et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13541v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers",
-        "summary": "Text-to-Image generation has evolved from GAN-based approaches to diffusion models, with Diffusion Transformers (DiTs) emerging as efficient alternatives to U-Net architectures. Despite their promise, parameter and compu...",
-        "authors": "Aryan Das, Rini Smita Thakur et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11251v1",
+        "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+        "summary": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model....",
+        "authors": "Zhonghao Dai, Yunfeng Wu et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13358v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "ProgStyle: Image Style Transfer via Progressive Filtering Attention",
-        "summary": "Attention mechanisms have achieved remarkable results in image style transfer due to their ability to model long-range dependencies. However, this feature-intensive modeling paradigm suffers from two limitations. (1) It ...",
-        "authors": "Hongda Liu, Xianke Qiang et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.10546v1",
+        "title": "Self-Attention Dynamics in Transformers: An overview from a dynamical systems perspective",
+        "summary": "The aim of this paper is to provide a self-contained introduction to transformers which is accessible to scientists with a control or dynamical systems background but no prior knowledge in machine learning. In particular...",
+        "authors": "Chenglong Li, Claudio Altafini",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13356v1",
         "category": "Transformer & Attention"
       }
     ],
     "RL & Test-Time Compute": [
+      {
+        "title": "LiTe: A Linear Probe Is Enough to Stop Latent Reasoning",
+        "summary": "Latent chain-of-thought (CoT) models reason through a fixed number K of continuous latent steps and spend the same computation on easy and hard questions. Their answers usually settle before step K, at a step that varies...",
+        "authors": "Jinho Ju, Minhyeok Lee",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.12575v1",
+        "category": "RL & Test-Time Compute"
+      },
+      {
+        "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+        "summary": "Test-time compute scaling offers a promising path for improving foundation models beyond training-time data and parameters. For Vision-Language-Action (VLA) models, however, applying this paradigm through online reinforc...",
+        "authors": "Xinying Yi, Jingjing Jiang et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.12304v1",
+        "category": "RL & Test-Time Compute"
+      },
       {
         "title": "MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding",
         "summary": "Unified motion generation and understanding models jointly address text-to-motion generation and motion-to-text understanding. However, existing methods rely on explicit textual Chain-of-Thought (CoT) reasoning and task-...",
@@ -2481,59 +2497,51 @@
         "published": "2026-12-05",
         "link": "http://arxiv.org/pdf/2612.09196v1",
         "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models",
-        "summary": "Extended chain-of-thought reasoning is often assumed to gradually refine a model's answer. We find a different pattern: reasoning models stabilize their internal representations early, then continue exploring with less i...",
-        "authors": "Ben Jenkins, Mihaela Cardei",
-        "published": "2026-12-05",
-        "link": "http://arxiv.org/pdf/2612.09047v1",
-        "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "Thoughtful Prediction for Data-Efficient Pretraining",
-        "summary": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing do...",
-        "authors": "Jack Hsieh, Neil Band et al.",
-        "published": "2026-12-03",
-        "link": "http://arxiv.org/pdf/2612.05253v1",
-        "category": "RL & Test-Time Compute"
       }
     ],
     "Multimodal & World Models": [
       {
-        "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
-        "summary": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instructions and traverse...",
-        "authors": "Guangdao Zhu, Xu Chen et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11683v1",
+        "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+        "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common referenc...",
+        "authors": "Yunshan Li, Runyi Yang et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13697v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
-        "summary": "Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed ins...",
-        "authors": "Xuanming Cui, Shlok Kumar Mishra et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11604v1",
+        "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+        "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furt...",
+        "authors": "Sweta Jena, Shruthi Muthukumar et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13645v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?",
-        "summary": "Most scientific discoveries begin with abduction -- identifying an anomaly and then formulating a hypothesis to explain it. Humans observe such anomalies most naturally through vision, as when the positron was discovered...",
-        "authors": "Yuhong Shi, Sean Wu et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11521v1",
+        "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
+        "summary": "A single driving scene may support multiple feasible maneuvers, yet existing driving datasets typically provide only one expert trajectory per scene. Learning a behavior-agnostic policy from such supervision is therefore...",
+        "authors": "Haojie Gui, Kai Yang et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13257v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
-        "summary": "As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety of visual contexts which they encounter. An LVLM's propensi...",
-        "authors": "Phillip Howard, Xin Su et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11496v1",
+        "title": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+        "summary": "Global Latent Workspace (GLW) architectures are multimodal systems that connect pretrained specialist representations through a shared latent space. Previous work has demonstrated extensive robustness to input corruption...",
+        "authors": "Roland Bertin-Johannet, Rufin VanRullen",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13190v1",
         "category": "Multimodal & World Models"
       }
     ],
     "CoWoS Packaging": [
+      {
+        "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+        "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+        "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13368v1",
+        "category": "CoWoS Packaging"
+      },
       {
         "title": "LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment",
         "summary": "As Spiking Neural Networks (SNNs) scale to handle complex tasks, their escalating parameter and compute demands necessitate chiplet-based implementations. However, chiplet-based SNN deployment incurs two distinct challen...",
@@ -2557,17 +2565,17 @@
         "published": "2026-12-02",
         "link": "http://arxiv.org/pdf/2612.03752v1",
         "category": "CoWoS Packaging"
-      },
-      {
-        "title": "SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration",
-        "summary": "Chiplet partitioning groups modules across dies and affects manufacturing cost and system performance. Jointly optimizing both requires establishing RTL-to-architecture correspondences. However, RTL modules cannot be dir...",
-        "authors": "Jinhong Huang, Boxiang Song et al.",
-        "published": "2026-12-02",
-        "link": "http://arxiv.org/pdf/2612.03273v1",
-        "category": "CoWoS Packaging"
       }
     ],
     "Silicon Photonics": [
+      {
+        "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
+        "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
+        "authors": "Dewan Saiham, Tasnuva Farheen et al.",
+        "published": "2026-12-08",
+        "link": "http://arxiv.org/pdf/2612.13368v1",
+        "category": "Silicon Photonics"
+      },
       {
         "title": "How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects",
         "summary": "Mixture-of-experts models dispatch token activations to selected experts across accelerators and combine their outputs. Optical circuits can redirect bandwidth as destinations change, but receiver and protocol recovery c...",
@@ -2590,14 +2598,6 @@
         "authors": "José Capmany, Daniel Pérez et al.",
         "published": "2026-12-03",
         "link": "http://arxiv.org/pdf/2612.05096v1",
-        "category": "Silicon Photonics"
-      },
-      {
-        "title": "Transfer-printed suspended nanophotonic devices on optical fibre-tips",
-        "summary": "Integrating nanophotonic devices directly onto optical fibre facets enables compact probes for sensing and measurement in challenging environments, but preserving the performance of suspended high-index photonic structur...",
-        "authors": "Elise A. B. Burns, Sean P. Bommer et al.",
-        "published": "2026-12-01",
-        "link": "http://arxiv.org/pdf/2612.02094v1",
         "category": "Silicon Photonics"
       }
     ],
