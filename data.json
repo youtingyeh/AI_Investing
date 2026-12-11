@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 19:24:43 CST (UTC+8)",
+  "last_updated": "2026-12-11 20:11:28 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -150,72 +150,72 @@
           71.0
         ]
       },
-      "price": 132.82,
-      "market_cap_b": 3207.2,
+      "price": 125.57,
+      "market_cap_b": 3013.7,
       "revenue_yoy": 103.2,
       "gross_margin": 74.9,
       "operating_margin": 66.1,
-      "fcf_b": 99.24,
+      "fcf_b": 98.34,
       "debt_to_ebitda": 0.16,
-      "market_cap_usd_b": 3207.2,
+      "market_cap_usd_b": 3013.7,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Nvidia just put a giant warning label on its own stock",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors go risk-off amid AI, Fed worries",
+          "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
           "publisher": "Yahoo Finance",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
+          "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+          "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+          "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-10"
-        },
-        {
-          "title": "Nvidia-backed CoreWeave prepares for an AI winter",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-backed-coreweave-prepares-for-an-ai-winter-095316019.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "How Nvidia's chips move across the world",
-          "link": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-          "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09"
         }
       ]
     },
@@ -278,14 +278,14 @@
           76.8
         ]
       },
-      "price": 316.37,
-      "market_cap_b": 1510.2,
+      "price": 322.66,
+      "market_cap_b": 1540.3,
       "revenue_yoy": 96.7,
       "gross_margin": 74.1,
       "operating_margin": 51.7,
-      "fcf_b": 23.96,
+      "fcf_b": 32.39,
       "debt_to_ebitda": 0.9,
-      "market_cap_usd_b": 1510.2,
+      "market_cap_usd_b": 1540.3,
       "arxiv_papers": [
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
@@ -322,28 +322,28 @@
       ],
       "news": [
         {
-          "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
-          "link": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html",
+          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+          "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-          "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance",
-          "link": "https://investorshub.advfn.com/market-news/article/41610/broadcom-shares-rise-as-quarterly-revenue-increases-97-and-ai-chip-demand-supports-above-consensus-guidance",
-          "publisher": "InvestorsHub",
           "published": "2026-12-10"
         },
         {
-          "title": "Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE",
-          "publisher": "Stocktwits",
-          "published": "2026-12-10"
+          "title": "This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances",
+          "link": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-quantum-computing-113732473.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Are Broadcom's $50 Billion Guarantees An AI Bubble Risk?",
+          "link": "https://www.trefis.com/stock/avgo/articles/634025/are-broadcom-s-50-billion-guarantees-an-ai-bubble-risk/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -406,72 +406,72 @@
           14.2
         ]
       },
-      "price": 437.85,
-      "market_cap_b": 724.7,
+      "price": 407.45,
+      "market_cap_b": 674.4,
       "revenue_yoy": 44.7,
       "gross_margin": 56.0,
       "operating_margin": 17.8,
       "fcf_b": 7.36,
       "debt_to_ebitda": 0.83,
-      "market_cap_usd_b": 724.7,
+      "market_cap_usd_b": 674.4,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
-          "publisher": "Stocktwits",
-          "published": "2026-12-10"
+          "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-11"
         },
         {
-          "title": "Jim Cramer Feels “Very Strongly That AMD Should Be Bought.” Nvidia’s Mess Is AMD’s Opening",
-          "link": "https://www.tikr.com/blog/jim-cramer-feels-very-strongly-that-amd-should-be-bought-nvidias-mess-is-amds-opening?ref=yahoofinance&tlnk=yf-261210-5gcxcj3g",
-          "publisher": "TIKR",
-          "published": "2026-12-10"
+          "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+          "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-11"
         },
         {
-          "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-          "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd",
-          "publisher": "TheStreet",
-          "published": "2026-12-10"
+          "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+          "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "publisher": "Benzinga Private Markets",
+          "published": "2026-12-11"
         },
         {
-          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-          "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-09"
+          "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
+          "link": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -534,49 +534,61 @@
           2.75
         ]
       },
-      "price": 161.14,
-      "market_cap_b": 172.4,
+      "price": 152.12,
+      "market_cap_b": 162.8,
       "revenue_yoy": 27.1,
       "gross_margin": 97.4,
       "operating_margin": 17.0,
       "fcf_b": 1.14,
       "debt_to_ebitda": 0.44,
-      "market_cap_usd_b": 172.4,
+      "market_cap_usd_b": 162.8,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
+        {
+          "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
+          "link": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/snps-stock-rises-9-post-133100000.html",
+          "publisher": "Zacks",
+          "published": "2026-12-10"
+        },
         {
           "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
           "link": "https://www.fool.com/coverage/better-buy/2026/12/09/arm-vs-western-digital-which-stock-is-a-better-buy-for-2027/",
@@ -588,18 +600,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-164107322.html",
           "publisher": "MT Newswires",
           "published": "2026-12-09"
-        },
-        {
-          "title": "Billionaire Stanley Druckenmiller is Selling These 5 AI Stocks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-selling-5-135842374.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-08"
         }
       ]
     },
@@ -662,15 +662,31 @@
           7.9
         ]
       },
-      "price": 185.03,
-      "market_cap_b": 71.2,
+      "price": 170.46,
+      "market_cap_b": 65.6,
       "revenue_yoy": 61.2,
       "gross_margin": 38.1,
       "operating_margin": 21.1,
       "fcf_b": 2.96,
       "debt_to_ebitda": 1.05,
-      "market_cap_usd_b": 71.2,
+      "market_cap_usd_b": 65.6,
       "arxiv_papers": [
+        {
+          "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+          "summary": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Me...",
+          "authors": "Alberto Marchisio, Muhammad Kashif et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16842v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
+          "authors": "Xinhua Xiao",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16477v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
           "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
@@ -686,48 +702,32 @@
           "published": "2026-12-05",
           "link": "http://arxiv.org/pdf/2612.08612v1",
           "category": "CoWoS Packaging"
-        },
-        {
-          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
-          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
-          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
-          "published": "2026-12-03",
-          "link": "http://arxiv.org/pdf/2612.04797v2",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
-          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
-          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03752v1",
-          "category": "CoWoS Packaging"
         }
       ],
       "news": [
         {
-          "title": "Vertiv Holdings Co (VRT) Opens Second UAE Plant, Is The Pullback A Valuation Opportunity?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-holdings-co-vrt-opens-201247431.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-09"
+          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
         },
         {
-          "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex “Plateau” Already in the Price?",
-          "link": "https://www.tikr.com/blog/vertiv-sinks-12-in-a-week-on-ai-spending-fears-is-a-capex-plateau-already-in-the-price?ref=yahoofinance&tlnk=yf-261209-x8r63vfr",
+          "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
+          "link": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+          "link": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc",
           "publisher": "TIKR",
-          "published": "2026-12-09"
+          "published": "2026-12-10"
         },
         {
-          "title": "Modexus Soars 24% on All-Cash $14.5 Billion Samsung Buyout: “A Significant Step”",
-          "link": "https://www.tikr.com/blog/modexus-soars-24-on-all-cash-14-5-billion-samsung-buyout-a-significant-step?ref=yahoofinance&tlnk=yf-261209-ghh9xg9r",
+          "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+          "link": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46",
           "publisher": "TIKR",
-          "published": "2026-12-09"
-        },
-        {
-          "title": "Can Modexus Solutions' $14.5B Samsung Deal Expand Its Market Reach?",
-          "link": "https://finance.yahoo.com/technology/articles/modexus-solutions-14-5b-samsung-130800306.html",
-          "publisher": "Zacks",
-          "published": "2026-12-09"
+          "published": "2026-12-10"
         }
       ]
     },
@@ -790,72 +790,72 @@
           312.0
         ]
       },
-      "price": 457.89,
-      "market_cap_b": 3400.4,
+      "price": 441.6,
+      "market_cap_b": 3279.4,
       "revenue_yoy": 18.8,
       "gross_margin": 67.7,
       "operating_margin": 47.1,
       "fcf_b": 2.99,
       "debt_to_ebitda": 0.65,
-      "market_cap_usd_b": 3400.4,
+      "market_cap_usd_b": 3279.4,
       "arxiv_papers": [
         {
-          "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
-          "summary": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts. Training them requires fast architectural iteration and high cluster throug...",
-          "authors": "Zhixin Wang, Junwei Chen et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15224v1",
+          "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+          "summary": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash...",
+          "authors": "Hakam Atassi, Noa Zilberman et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.17137v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training",
-          "summary": "Variable-length multimodal Diffusion Transformer (DiT) training has no single notion of \"sample size.\" Joint sequence lengths in one step span over an order of magnitude across resolutions, frame counts, and modality mix...",
-          "authors": "Zhuoru Ma, Jiahao Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15211v1",
+          "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+          "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert...",
+          "authors": "Jun Yang, Wei Zhang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16993v1",
           "category": "LLM MoE"
         },
         {
-          "title": "LORE: Learning to Omit Redundant Experts",
-          "summary": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying...",
-          "authors": "Haoyue Tan, Shengnan Wang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15200v1",
+          "title": "Dual-Column Tensor Parallelism for MoE Inference",
+          "summary": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using eith...",
+          "authors": "Guancheng Du, Qize Yang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16928v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
-          "summary": "The 188 GB 8-bit version of the Qwen3.8-Flash-Next mixture-of-experts model exceeds the 128 GB of unified memory on a DGX Spark. Each token uses only a fraction of the experts, but fetching them from SSD can leave the GP...",
-          "authors": "Hiromu Nishiuchi, Tazro Ohta",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15161v1",
+          "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+          "summary": "Sparse Mixture-of-Experts (MoE) policies equip long-horizon language agents with specialized capacity for diverse interaction contexts. Such policies entail two coupled decisions for each action: selecting an expert and ...",
+          "authors": "Qiwei Zeng, Linhao Wang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16587v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
-          "link": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "The CEO Is a Total Dork. That’s Good.",
+          "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-11"
         },
         {
-          "title": "Bull of the Day: Take-Two Interactive (TTWO)",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bull-day-two-interactive-ttwo-080000264.html",
-          "publisher": "Zacks",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "Brad Smith: Daily Life Has “More Safety Requirements” Than the Most Powerful AI Model. Rules Are Coming",
-          "link": "https://www.tikr.com/blog/brad-smith-daily-life-has-more-safety-requirements-than-the-most-powerful-ai-model-rules-are-coming?ref=yahoofinance&tlnk=yf-261210-5jh2m2cp",
+          "title": "AI Could See “a Lot of Failure in the Sector, Probably Up to CoreWeave,” Without Systemic Damage, per CNBC’s Peterson",
+          "link": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp",
           "publisher": "TIKR",
-          "published": "2026-12-10"
+          "published": "2026-12-11"
         },
         {
-          "title": "Investors are bailing on Marvell, but its CEO isn't",
-          "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt",
-          "publisher": "TheStreet",
-          "published": "2026-12-10"
+          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -918,71 +918,71 @@
           92.4
         ]
       },
-      "price": 282.54,
-      "market_cap_b": 3473.5,
+      "price": 271.98,
+      "market_cap_b": 3343.7,
       "revenue_yoy": 24.7,
       "gross_margin": 60.9,
       "operating_margin": 33.3,
       "fcf_b": -1.16,
       "debt_to_ebitda": 0.81,
-      "market_cap_usd_b": 3473.5,
+      "market_cap_usd_b": 3343.7,
       "arxiv_papers": [
         {
-          "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
-          "summary": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts. Training them requires fast architectural iteration and high cluster throug...",
-          "authors": "Zhixin Wang, Junwei Chen et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15224v1",
+          "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+          "summary": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash...",
+          "authors": "Hakam Atassi, Noa Zilberman et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.17137v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training",
-          "summary": "Variable-length multimodal Diffusion Transformer (DiT) training has no single notion of \"sample size.\" Joint sequence lengths in one step span over an order of magnitude across resolutions, frame counts, and modality mix...",
-          "authors": "Zhuoru Ma, Jiahao Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15211v1",
+          "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+          "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert...",
+          "authors": "Jun Yang, Wei Zhang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16993v1",
           "category": "LLM MoE"
         },
         {
-          "title": "LORE: Learning to Omit Redundant Experts",
-          "summary": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying...",
-          "authors": "Haoyue Tan, Shengnan Wang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15200v1",
+          "title": "Dual-Column Tensor Parallelism for MoE Inference",
+          "summary": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using eith...",
+          "authors": "Guancheng Du, Qize Yang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16928v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
-          "summary": "The 188 GB 8-bit version of the Qwen3.8-Flash-Next mixture-of-experts model exceeds the 128 GB of unified memory on a DGX Spark. Each token uses only a fraction of the experts, but fetching them from SSD can leave the GP...",
-          "authors": "Hiromu Nishiuchi, Tazro Ohta",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15161v1",
+          "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+          "summary": "Sparse Mixture-of-Experts (MoE) policies equip long-horizon language agents with specialized capacity for diverse interaction contexts. Such policies entail two coupled decisions for each action: selecting an expert and ...",
+          "authors": "Qiwei Zeng, Linhao Wang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16587v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
-          "link": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html",
+          "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Alphabet Looks Cheap: Can The Stock Jump 40%?",
+          "link": "https://www.trefis.com/stock/googl/articles/633992/alphabet-looks-cheap-can-the-stock-jump-40/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "LCI to build Broadwing Energy plant in Illinois",
-          "link": "https://www.energymonitor.ai/news/lci-to-build-broadwing-energy/",
-          "publisher": "Energy Monitor",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "LCI to build Broadwing Energy plant in Illinois",
-          "link": "https://www.power-technology.com/news/lci-to-build-broadwing-energy/",
-          "publisher": "Power Technology",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-          "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html",
-          "publisher": "Oilprice.com",
           "published": "2026-12-10"
         }
       ]
@@ -1046,72 +1046,72 @@
           171.5
         ]
       },
-      "price": 257.55,
-      "market_cap_b": 2784.9,
+      "price": 249.89,
+      "market_cap_b": 2702.1,
       "revenue_yoy": 12.1,
       "gross_margin": 51.4,
       "operating_margin": 13.1,
       "fcf_b": -34.73,
       "debt_to_ebitda": 1.66,
-      "market_cap_usd_b": 2784.9,
+      "market_cap_usd_b": 2702.1,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Why the Fed may be 'fighting the wrong battle' with higher rates",
-          "link": "https://finance.yahoo.com/economy/article/why-the-fed-may-be-fighting-the-wrong-battle-with-higher-rates-110000544.html",
+          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Why Love The Yo-Yo Economy?",
+          "link": "https://www.trefis.com/stock/spy/articles/633812/why-love-the-yo-yo-economy/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-10"
         },
         {
-          "title": "New York City to Vote on Legislation Restricting Amazon’s Control Over Third-Party Delivery Workers",
-          "link": "https://investorshub.advfn.com/market-news/article/41612/new-york-city-to-vote-on-legislation-restricting-amazons-control-over-third-party-delivery-workers",
-          "publisher": "InvestorsHub",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
-          "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/",
+          "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
+          "link": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/",
           "publisher": "Motley Fool",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "November US container imports were second-highest on record, Descartes says",
-          "link": "https://finance.yahoo.com/economy/articles/november-us-container-imports-were-100302271.html",
-          "publisher": "Reuters",
-          "published": "2026-12-10"
+          "published": "2026-12-11"
         }
       ]
     },
@@ -1174,72 +1174,72 @@
           108.0
         ]
       },
-      "price": 99.35,
-      "market_cap_b": 309.7,
+      "price": 96.76,
+      "market_cap_b": 301.7,
       "revenue_yoy": 29.6,
       "gross_margin": 64.0,
       "operating_margin": 34.3,
       "fcf_b": -45.85,
       "debt_to_ebitda": 4.91,
-      "market_cap_usd_b": 309.7,
+      "market_cap_usd_b": 301.7,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Oracle's AI spending spree has Wall Street pricing its debt like junk: Chart of the Day",
-          "link": "https://finance.yahoo.com/markets/article/oracles-ai-spending-spree-has-wall-street-pricing-its-debt-like-junk-chart-of-the-day-110000046.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "Buying Oracle? Watch Its Nearly $29 Billion Cash Gap",
+          "link": "https://www.trefis.com/stock/orcl/articles/634020/buying-oracle-watch-its-nearly-29-billion-cash-gap/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
         },
         {
-          "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
-          "link": "https://finance.yahoo.com/technology/articles/much-does-build-data-center-080000400.html",
-          "publisher": "Fortune",
-          "published": "2026-12-10"
+          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
         },
         {
-          "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-10"
+          "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBLX In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI",
+          "publisher": "Stocktwits",
+          "published": "2026-12-11"
         },
         {
-          "title": "126% Upside for Oracle? Oppenheimer Thinks So, and Here’s How",
-          "link": "https://www.tikr.com/blog/126-upside-for-oracle-oppenheimer-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-9vv2xq4w",
-          "publisher": "TIKR",
-          "published": "2026-12-10"
+          "title": "3 Top Insider Stocks To Watch With Up To 87% Earnings Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-insider-stocks-watch-101310784.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -1302,72 +1302,72 @@
           4.9
         ]
       },
-      "price": 188.41,
-      "market_cap_b": 454.0,
+      "price": 180.87,
+      "market_cap_b": 435.8,
       "revenue_yoy": 95.9,
       "gross_margin": 84.7,
       "operating_margin": 45.6,
       "fcf_b": 2.65,
       "debt_to_ebitda": 0.07,
-      "market_cap_usd_b": 454.0,
+      "market_cap_usd_b": 435.8,
       "arxiv_papers": [
         {
-          "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
-          "summary": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts. Training them requires fast architectural iteration and high cluster throug...",
-          "authors": "Zhixin Wang, Junwei Chen et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15224v1",
+          "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+          "summary": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash...",
+          "authors": "Hakam Atassi, Noa Zilberman et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.17137v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training",
-          "summary": "Variable-length multimodal Diffusion Transformer (DiT) training has no single notion of \"sample size.\" Joint sequence lengths in one step span over an order of magnitude across resolutions, frame counts, and modality mix...",
-          "authors": "Zhuoru Ma, Jiahao Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15211v1",
+          "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+          "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert...",
+          "authors": "Jun Yang, Wei Zhang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16993v1",
           "category": "LLM MoE"
         },
         {
-          "title": "LORE: Learning to Omit Redundant Experts",
-          "summary": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying...",
-          "authors": "Haoyue Tan, Shengnan Wang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15200v1",
+          "title": "Dual-Column Tensor Parallelism for MoE Inference",
+          "summary": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using eith...",
+          "authors": "Guancheng Du, Qize Yang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16928v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
-          "summary": "The 188 GB 8-bit version of the Qwen3.8-Flash-Next mixture-of-experts model exceeds the 128 GB of unified memory on a DGX Spark. Each token uses only a fraction of the experts, but fetching them from SSD can leave the GP...",
-          "authors": "Hiromu Nishiuchi, Tazro Ohta",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.15161v1",
+          "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+          "summary": "Sparse Mixture-of-Experts (MoE) policies equip long-horizon language agents with specialized capacity for diverse interaction contexts. Such policies entail two coupled decisions for each action: selecting an expert and ...",
+          "authors": "Qiwei Zeng, Linhao Wang et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16587v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
-          "publisher": "Stocktwits",
+          "title": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+          "link": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-10"
         },
         {
-          "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
+          "title": "Palantir CEO Alex Karp on AI's future",
+          "link": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-10"
         },
         {
-          "title": "Palantir Technologies Inc. (PLTR) Beats Stock Market Upswing: What Investors Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-beats-214503892.html",
-          "publisher": "Zacks",
-          "published": "2026-12-09"
+          "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+          "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-10"
         },
         {
-          "title": "10 Tech Stocks Insiders Are Selling Right Now",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/10-tech-stocks-insiders-selling-205025424.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-09"
+          "title": "Alex Karp: China’s government is ‘fascist masquerading as capitalists,’ but don’t underestimate it",
+          "link": "https://finance.yahoo.com/video/alex-karp-chinas-government-is-fascist-masquerading-as-capitalists-but-dont-underestimate-it-214740824.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-10"
         }
       ]
     },
@@ -1430,15 +1430,31 @@
           2600.0
         ]
       },
-      "price": 2110.0,
-      "market_cap_b": 54717.3,
+      "price": 2010.0,
+      "market_cap_b": 52124.1,
       "revenue_yoy": 50.9,
       "gross_margin": 65.8,
       "operating_margin": 58.0,
       "fcf_b": 1042.59,
       "debt_to_ebitda": 0.3,
-      "market_cap_usd_b": 1709.9,
+      "market_cap_usd_b": 1628.9,
       "arxiv_papers": [
+        {
+          "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+          "summary": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Me...",
+          "authors": "Alberto Marchisio, Muhammad Kashif et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16842v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
+          "authors": "Xinhua Xiao",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16477v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
           "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
@@ -1454,48 +1470,32 @@
           "published": "2026-12-05",
           "link": "http://arxiv.org/pdf/2612.08612v1",
           "category": "CoWoS Packaging"
-        },
-        {
-          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
-          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
-          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
-          "published": "2026-12-03",
-          "link": "http://arxiv.org/pdf/2612.04797v2",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
-          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
-          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03752v1",
-          "category": "CoWoS Packaging"
         }
       ],
       "news": [
         {
-          "title": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
-          "link": "https://investorshub.advfn.com/market-news/article/41620/tsmc-reports-63-5-year-on-year-increase-in-november-revenue-amid-continued-ai-chip-demand",
-          "publisher": "InvestorsHub",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-          "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "The AI Sector Is Much More Robust Than Investors Realize, Says This Chips Expert",
-          "link": "https://www.barrons.com/articles/the-ai-sector-is-much-more-robust-than-investors-realize-says-this-chips-expert-5afdd094?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "How Nvidia's chips move across the world",
-          "link": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-09"
+          "published": "2026-12-10"
+        },
+        {
+          "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
+          "link": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm",
+          "publisher": "TIKR",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+          "link": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -1558,45 +1558,45 @@
           75.0
         ]
       },
-      "price": 4160.0,
-      "market_cap_b": 359.2,
+      "price": 3765.0,
+      "market_cap_b": 325.1,
       "revenue_yoy": 296.5,
       "gross_margin": 26.9,
       "operating_margin": 18.4,
       "fcf_b": -21.0,
       "debt_to_ebitda": 0.03,
-      "market_cap_usd_b": 11.2,
+      "market_cap_usd_b": 10.2,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1686,14 +1686,14 @@
           150.0
         ]
       },
-      "price": 1685.0,
-      "market_cap_b": 945.4,
+      "price": 1535.0,
+      "market_cap_b": 861.2,
       "revenue_yoy": 65.5,
       "gross_margin": 18.6,
       "operating_margin": 13.8,
       "fcf_b": -24.13,
       "debt_to_ebitda": 0.39,
-      "market_cap_usd_b": 29.5,
+      "market_cap_usd_b": 26.9,
       "arxiv_papers": [
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
@@ -1814,45 +1814,45 @@
           440.0
         ]
       },
-      "price": 1480.0,
-      "market_cap_b": 864.4,
+      "price": 1400.0,
+      "market_cap_b": 817.6,
       "revenue_yoy": 62.9,
       "gross_margin": 8.3,
       "operating_margin": 6.8,
       "fcf_b": -88.8,
       "debt_to_ebitda": 2.06,
-      "market_cap_usd_b": 27.0,
+      "market_cap_usd_b": 25.6,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1942,15 +1942,31 @@
           1380.0
         ]
       },
-      "price": 213.0,
-      "market_cap_b": 2997.8,
+      "price": 206.0,
+      "market_cap_b": 2899.3,
       "revenue_yoy": 46.5,
       "gross_margin": 6.0,
       "operating_margin": 3.6,
       "fcf_b": -203.72,
       "debt_to_ebitda": 3.27,
-      "market_cap_usd_b": 93.7,
+      "market_cap_usd_b": 90.6,
       "arxiv_papers": [
+        {
+          "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+          "summary": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Me...",
+          "authors": "Alberto Marchisio, Muhammad Kashif et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16842v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
+          "authors": "Xinhua Xiao",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16477v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
           "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
@@ -1965,22 +1981,6 @@
           "authors": "Ram Subramanian Iyer, Anubhab et al.",
           "published": "2026-12-05",
           "link": "http://arxiv.org/pdf/2612.08612v1",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
-          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
-          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
-          "published": "2026-12-03",
-          "link": "http://arxiv.org/pdf/2612.04797v2",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
-          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
-          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03752v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2070,45 +2070,45 @@
           810.0
         ]
       },
-      "price": 268.0,
-      "market_cap_b": 1098.7,
+      "price": 261.5,
+      "market_cap_b": 1072.0,
       "revenue_yoy": 125.2,
       "gross_margin": 5.1,
       "operating_margin": 3.2,
       "fcf_b": -95.05,
       "debt_to_ebitda": 3.09,
-      "market_cap_usd_b": 34.3,
+      "market_cap_usd_b": 33.5,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
@@ -2198,15 +2198,31 @@
           78.0
         ]
       },
-      "price": 2535.0,
-      "market_cap_b": 1000.0,
+      "price": 2285.0,
+      "market_cap_b": 901.4,
       "revenue_yoy": 51.8,
       "gross_margin": 30.8,
       "operating_margin": 25.5,
       "fcf_b": 32.25,
       "debt_to_ebitda": 0.7,
-      "market_cap_usd_b": 31.2,
+      "market_cap_usd_b": 28.2,
       "arxiv_papers": [
+        {
+          "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+          "summary": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Me...",
+          "authors": "Alberto Marchisio, Muhammad Kashif et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16842v1",
+          "category": "CoWoS Packaging"
+        },
+        {
+          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
+          "authors": "Xinhua Xiao",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16477v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
           "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
@@ -2221,22 +2237,6 @@
           "authors": "Ram Subramanian Iyer, Anubhab et al.",
           "published": "2026-12-05",
           "link": "http://arxiv.org/pdf/2612.08612v1",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
-          "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
-          "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
-          "published": "2026-12-03",
-          "link": "http://arxiv.org/pdf/2612.04797v2",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
-          "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
-          "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
-          "published": "2026-12-02",
-          "link": "http://arxiv.org/pdf/2612.03752v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2326,49 +2326,55 @@
           350.0
         ]
       },
-      "price": 1045.0,
-      "market_cap_b": 2714.4,
+      "price": 955.0,
+      "market_cap_b": 2480.7,
       "revenue_yoy": 31.1,
       "gross_margin": 35.3,
       "operating_margin": 16.9,
       "fcf_b": 44.52,
       "debt_to_ebitda": 0.77,
-      "market_cap_usd_b": 84.8,
+      "market_cap_usd_b": 77.5,
       "arxiv_papers": [
         {
-          "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-          "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-          "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14824v1",
+          "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+          "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+          "authors": "Junjie Chen, Yang Li et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16457v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-          "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-          "authors": "Xukun Qin, Pingrui Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14607v1",
+          "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+          "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+          "authors": "Sam Flanders",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16331v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-          "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-          "authors": "Jiahao Wang, Kaixi Zhang et al.",
-          "published": "2026-12-09",
-          "link": "http://arxiv.org/pdf/2612.14428v1",
+          "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+          "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+          "authors": "Sule Bai, Ximan Liu et al.",
+          "published": "2026-12-10",
+          "link": "http://arxiv.org/pdf/2612.16321v1",
           "category": "AI Accelerator"
         },
         {
-          "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-          "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-          "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-          "published": "2026-12-08",
-          "link": "http://arxiv.org/pdf/2612.14096v1",
+          "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+          "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+          "authors": "Haoran Wu, Can Xiao et al.",
+          "published": "2026-12-09",
+          "link": "http://arxiv.org/pdf/2612.15798v1",
           "category": "AI Accelerator"
         }
       ],
       "news": [
+        {
+          "title": "Should Liquid Cooling Partnership Require Action From Schneider Electric (ENXTPA:SU) Investors?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/liquid-cooling-partnership-require-action-002008486.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11"
+        },
         {
           "title": "Is Schneider Electric (ENXTPA:SU) Undervalued On Its New Motion Hardware Partnership?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/schneider-electric-enxtpa-su-undervalued-111151209.html",
@@ -2386,12 +2392,6 @@
           "link": "https://finance.yahoo.com/technology/ai/articles/why-delta-electronics-stock-key-071144588.html",
           "publisher": "Simply Wall St.",
           "published": "2026-11-28"
-        },
-        {
-          "title": "Taiwan Stock Market Falls 6.2% to Cap Its Worst Week Since 1991 as KOSPI Closes Down 5.2% and Nikkei 225 Drops 5.1% in AI Chip Selloff",
-          "link": "https://247wallst.com/investing/2026/11/20/taiwan-stock-market-falls-6-2-to-cap-its-worst-week-since-1991-as-kospi-closes-down-5-2-and-nikkei-225-drops-5-1-in-ai-chip-selloff/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-20"
         }
       ]
     }
@@ -2399,73 +2399,89 @@
   "arxiv_papers_by_category": {
     "LLM MoE": [
       {
-        "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
-        "summary": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts. Training them requires fast architectural iteration and high cluster throug...",
-        "authors": "Zhixin Wang, Junwei Chen et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15224v1",
+        "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+        "summary": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash...",
+        "authors": "Hakam Atassi, Noa Zilberman et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17137v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training",
-        "summary": "Variable-length multimodal Diffusion Transformer (DiT) training has no single notion of \"sample size.\" Joint sequence lengths in one step span over an order of magnitude across resolutions, frame counts, and modality mix...",
-        "authors": "Zhuoru Ma, Jiahao Zhang et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15211v1",
+        "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+        "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert...",
+        "authors": "Jun Yang, Wei Zhang et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16993v1",
         "category": "LLM MoE"
       },
       {
-        "title": "LORE: Learning to Omit Redundant Experts",
-        "summary": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying...",
-        "authors": "Haoyue Tan, Shengnan Wang et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15200v1",
+        "title": "Dual-Column Tensor Parallelism for MoE Inference",
+        "summary": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using eith...",
+        "authors": "Guancheng Du, Qize Yang et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16928v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
-        "summary": "The 188 GB 8-bit version of the Qwen3.8-Flash-Next mixture-of-experts model exceeds the 128 GB of unified memory on a DGX Spark. Each token uses only a fraction of the experts, but fetching them from SSD can leave the GP...",
-        "authors": "Hiromu Nishiuchi, Tazro Ohta",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15161v1",
+        "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
+        "summary": "Sparse Mixture-of-Experts (MoE) policies equip long-horizon language agents with specialized capacity for diverse interaction contexts. Such policies entail two coupled decisions for each action: selecting an expert and ...",
+        "authors": "Qiwei Zeng, Linhao Wang et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16587v1",
         "category": "LLM MoE"
       }
     ],
     "Transformer & Attention": [
       {
-        "title": "SAGE-Net: Surrounding context Aware Gender and Age Estimation Network for Mobile Devices",
-        "summary": "Estimating age and gender from face images in real-world conditions is inherently difficult, as performance is often affected by variations in lighting, facial orientation, and background clutter. While transformers exce...",
-        "authors": "Shwetank Choudhary, Dhruvil Megha et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15203v1",
+        "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+        "summary": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields ...",
+        "authors": "Curtis Siemens",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17084v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "StateCake: Compiling Versioned Recurrent State for Branched LLM Inference",
-        "summary": "Parallel sampling and beam search generate multiple sequences from a shared prefix. While Transformers can share append-only KV caches across branches, models with fixed-size recurrent state update it in place as they ge...",
-        "authors": "Feiyang Wu, Zhuohang Bian et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.14411v1",
+        "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+        "summary": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round...",
+        "authors": "Jiayu Qin, Shipeng Bai et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17080v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
-        "summary": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training. Existing...",
-        "authors": "Xin Liu, Qichen Tan et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.14139v1",
+        "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+        "summary": "Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated b...",
+        "authors": "Sidi Mohamed Sid'El Moctar, Hélène Bouvrais",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16246v1",
         "category": "Transformer & Attention"
       },
       {
-        "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
-        "summary": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction...",
-        "authors": "Yu Mao",
-        "published": "2026-12-08",
-        "link": "http://arxiv.org/pdf/2612.14014v1",
+        "title": "Sampling correlated nucleons in $^{16}$O with flow matching generative model",
+        "summary": "Correlated nucleon configurations are needed to describe the fluctuating geometry of nuclear collisions. Generative models have demonstrated potential in accelerating Monte Carlo sampling for physical simulations, yet th...",
+        "authors": "Jia-Nan Lu, Yu-Jing Huang et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16201v1",
         "category": "Transformer & Attention"
       }
     ],
     "RL & Test-Time Compute": [
+      {
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representa...",
+        "authors": "Ruiyang Si, Guodong Lv et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17172v1",
+        "category": "RL & Test-Time Compute"
+      },
+      {
+        "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
+        "summary": "Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallo...",
+        "authors": "Ru Wang, Gouki Minegishi et al.",
+        "published": "2026-12-09",
+        "link": "http://arxiv.org/pdf/2612.15632v1",
+        "category": "RL & Test-Time Compute"
+      },
       {
         "title": "LiTe: A Linear Probe Is Enough to Stop Latent Reasoning",
         "summary": "Latent chain-of-thought (CoT) models reason through a fixed number K of continuous latent steps and spend the same computation on easy and hard questions. Their answers usually settle before step K, at a step that varies...",
@@ -2481,59 +2497,59 @@
         "published": "2026-12-08",
         "link": "http://arxiv.org/pdf/2612.12304v1",
         "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding",
-        "summary": "Unified motion generation and understanding models jointly address text-to-motion generation and motion-to-text understanding. However, existing methods rely on explicit textual Chain-of-Thought (CoT) reasoning and task-...",
-        "authors": "Wenhao Shen, Hao Wang et al.",
-        "published": "2026-12-07",
-        "link": "http://arxiv.org/pdf/2612.11000v1",
-        "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
-        "summary": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched e...",
-        "authors": "Richard Dewey, János Botyánszki et al.",
-        "published": "2026-12-05",
-        "link": "http://arxiv.org/pdf/2612.09196v1",
-        "category": "RL & Test-Time Compute"
       }
     ],
     "Multimodal & World Models": [
       {
-        "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-        "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transfo...",
-        "authors": "Thao Nguyen, Viet Nguyen et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15489v1",
+        "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+        "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by v...",
+        "authors": "Gayatri Deshmukh, Onkar Susladkar et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17316v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-        "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accum...",
-        "authors": "Thao Nguyen, Viet Nguyen et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15482v1",
+        "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+        "summary": "Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observations, providing dense feedback for reinforcement learning, trajectory ranking, demonstration filtering, an...",
+        "authors": "Zijian Wu, Mazeyu Ji et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17163v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
-        "summary": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver sel...",
-        "authors": "Shenglang Zhang, Xiang Ding et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15338v1",
+        "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+        "summary": "Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that t...",
+        "authors": "Zelal Çiçek Taçyıldız Öztürk, Ruben Härle et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.17128v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-        "summary": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward st...",
-        "authors": "Hanyun Cui, Fansen Meng et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.15336v1",
+        "title": "SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent",
+        "summary": "Vision-Language Models (VLMs) have achieved remarkable progress across a wide range of general-purpose tasks. However, their performance degrades significantly when applied to specialized domains such as sports, where pr...",
+        "authors": "Shijie Zhang, Zongjian Wu et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16825v1",
         "category": "Multimodal & World Models"
       }
     ],
     "CoWoS Packaging": [
+      {
+        "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+        "summary": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Me...",
+        "authors": "Alberto Marchisio, Muhammad Kashif et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16842v1",
+        "category": "CoWoS Packaging"
+      },
+      {
+        "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+        "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
+        "authors": "Xinhua Xiao",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16477v1",
+        "category": "CoWoS Packaging"
+      },
       {
         "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
         "summary": "The integration of photonic interconnects in silicon-photonic (SiPh) interposers for co-packaged optics (CPO) systems offers significant advantages in bandwidth, energy efficiency, and scalability for emerging data-inten...",
@@ -2548,22 +2564,6 @@
         "authors": "Ram Subramanian Iyer, Anubhab et al.",
         "published": "2026-12-05",
         "link": "http://arxiv.org/pdf/2612.08612v1",
-        "category": "CoWoS Packaging"
-      },
-      {
-        "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
-        "summary": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cy...",
-        "authors": "Md Rezoan Ferdous, Aritra Dasgupta et al.",
-        "published": "2026-12-03",
-        "link": "http://arxiv.org/pdf/2612.04797v2",
-        "category": "CoWoS Packaging"
-      },
-      {
-        "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
-        "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall....",
-        "authors": "Mohammed Nabeel, Akashdeep Saha et al.",
-        "published": "2026-12-02",
-        "link": "http://arxiv.org/pdf/2612.03752v1",
         "category": "CoWoS Packaging"
       }
     ],
@@ -2603,35 +2603,35 @@
     ],
     "AI Accelerator": [
       {
-        "title": "Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate",
-        "summary": "Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb te...",
-        "authors": "Xiangzhi Xie, Zeyu Luo et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.14824v1",
+        "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+        "summary": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters li...",
+        "authors": "Junjie Chen, Yang Li et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16457v1",
         "category": "AI Accelerator"
       },
       {
-        "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
-        "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy g...",
-        "authors": "Xukun Qin, Pingrui Zhang et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.14607v1",
+        "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+        "summary": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders...",
+        "authors": "Sam Flanders",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16331v1",
         "category": "AI Accelerator"
       },
       {
-        "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
-        "summary": "This paper provides the first large-scale characterization of deployed intra-cluster LLM request scheduling policies at Alibaba Bailian, one of the world's largest model-as-a-service providers. We find a missing requirem...",
-        "authors": "Jiahao Wang, Kaixi Zhang et al.",
-        "published": "2026-12-09",
-        "link": "http://arxiv.org/pdf/2612.14428v1",
+        "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+        "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capa...",
+        "authors": "Sule Bai, Ximan Liu et al.",
+        "published": "2026-12-10",
+        "link": "http://arxiv.org/pdf/2612.16321v1",
         "category": "AI Accelerator"
       },
       {
-        "title": "WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation",
-        "summary": "Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design complexity drives simulation runtimes ever higher, forcing verification engineers to either tolerate long turnaround times or cu...",
-        "authors": "Soheil Gholami Shahrouz, Yulang Luo et al.",
-        "published": "2026-12-08",
-        "link": "http://arxiv.org/pdf/2612.14096v1",
+        "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+        "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, ...",
+        "authors": "Haoran Wu, Can Xiao et al.",
+        "published": "2026-12-09",
+        "link": "http://arxiv.org/pdf/2612.15798v1",
         "category": "AI Accelerator"
       }
     ]
