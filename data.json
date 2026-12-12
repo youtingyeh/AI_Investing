@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 20:11:28 CST (UTC+8)",
+  "last_updated": "2026-12-12 20:23:55 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -150,14 +150,14 @@
           71.0
         ]
       },
-      "price": 125.57,
-      "market_cap_b": 3013.7,
+      "price": 127.53,
+      "market_cap_b": 3060.7,
       "revenue_yoy": 103.2,
       "gross_margin": 74.9,
       "operating_margin": 66.1,
       "fcf_b": 98.34,
       "debt_to_ebitda": 0.16,
-      "market_cap_usd_b": 3013.7,
+      "market_cap_usd_b": 3060.7,
       "arxiv_papers": [
         {
           "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
@@ -194,28 +194,28 @@
       ],
       "news": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors go risk-off amid AI, Fed worries",
-          "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
-          "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-          "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-          "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
+          "title": "Anthropic is winning as cracks emerge in the AI boom",
+          "link": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-10"
+          "published": "2026-12-11"
+        },
+        {
+          "title": "McDonald’s Became a Dividend King This Year. This Consumer Stock Could Join It in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/12/mcdonalds-became-a-dividend-king-this-year-this-consumer-stock-could-join-it-in-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12"
+        },
+        {
+          "title": "MarketBeat Week in Review - 12/7 - 12/11",
+          "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12"
+        },
+        {
+          "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031",
+          "link": "https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2031/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12"
         }
       ]
     },
@@ -278,14 +278,14 @@
           76.8
         ]
       },
-      "price": 322.66,
-      "market_cap_b": 1540.3,
+      "price": 350.8,
+      "market_cap_b": 1674.6,
       "revenue_yoy": 96.7,
       "gross_margin": 74.1,
       "operating_margin": 51.7,
       "fcf_b": 32.39,
       "debt_to_ebitda": 0.9,
-      "market_cap_usd_b": 1540.3,
+      "market_cap_usd_b": 1674.6,
       "arxiv_papers": [
         {
           "title": "Runtime Programmable Thermal Management for Co-Packaged Optics Using DVFS",
@@ -322,28 +322,28 @@
       ],
       "news": [
         {
-          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "Apollo Global Management Ties Executive Pay to $220 Share Price, Revamps Earnings Reporting",
+          "link": "https://www.marketbeat.com/instant-alerts/event-apollo-global-management-ties-executive-pay-to-220-share-price-revamps-earnings-reporting-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12"
         },
         {
-          "title": "This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances",
-          "link": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-quantum-computing-113732473.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11"
+          "title": "MarketBeat Week in Review - 12/7 - 12/11",
+          "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12"
         },
         {
-          "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-11"
+          "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+          "link": "https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         },
         {
-          "title": "Are Broadcom's $50 Billion Guarantees An AI Bubble Risk?",
-          "link": "https://www.trefis.com/stock/avgo/articles/634025/are-broadcom-s-50-billion-guarantees-an-ai-bubble-risk/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
+          "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
+          "link": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         }
       ]
     },
@@ -406,14 +406,14 @@
           14.2
         ]
       },
-      "price": 407.45,
-      "market_cap_b": 674.4,
+      "price": 420.28,
+      "market_cap_b": 695.6,
       "revenue_yoy": 44.7,
       "gross_margin": 56.0,
       "operating_margin": 17.8,
       "fcf_b": 7.36,
       "debt_to_ebitda": 0.83,
-      "market_cap_usd_b": 674.4,
+      "market_cap_usd_b": 695.6,
       "arxiv_papers": [
         {
           "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
@@ -450,27 +450,27 @@
       ],
       "news": [
         {
-          "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-11"
+          "title": "AMD Has Slid Since October: Why Citi Still Sees 71% Upside After Cutting Its Target",
+          "link": "https://www.tikr.com/blog/amd-has-slid-since-october-why-citi-still-sees-77-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261212-4fm95g6j",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         },
         {
-          "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-          "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
-          "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-          "publisher": "Benzinga Private Markets",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
-          "link": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
+          "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
+          "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
           "publisher": "Simply Wall St.",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "link": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+          "link": "https://www.tikr.com/blog/chip-earnings-estimates-are-just-too-high-for-2027-per-a-closing-bell-guest-nvidia-and-amd-have-more-downside?ref=yahoofinance&tlnk=yf-261211-43qg7f24",
+          "publisher": "TIKR",
           "published": "2026-12-11"
         }
       ]
@@ -534,14 +534,14 @@
           2.75
         ]
       },
-      "price": 152.12,
-      "market_cap_b": 162.8,
+      "price": 156.95,
+      "market_cap_b": 167.9,
       "revenue_yoy": 27.1,
       "gross_margin": 97.4,
       "operating_margin": 17.0,
       "fcf_b": 1.14,
       "debt_to_ebitda": 0.44,
-      "market_cap_usd_b": 162.8,
+      "market_cap_usd_b": 167.9,
       "arxiv_papers": [
         {
           "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
@@ -662,14 +662,14 @@
           7.9
         ]
       },
-      "price": 170.46,
-      "market_cap_b": 65.6,
+      "price": 172.29,
+      "market_cap_b": 66.3,
       "revenue_yoy": 61.2,
       "gross_margin": 38.1,
       "operating_margin": 21.1,
       "fcf_b": 2.96,
       "debt_to_ebitda": 1.05,
-      "market_cap_usd_b": 65.6,
+      "market_cap_usd_b": 66.3,
       "arxiv_papers": [
         {
           "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
@@ -706,28 +706,28 @@
       ],
       "news": [
         {
-          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-          "publisher": "Trefis",
+          "title": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+          "link": "https://www.tikr.com/blog/hawley-wants-a-one-year-data-center-moratorium-so-far-local-bans-have-stalled-just-2-3-gw-good-news-for-vertiv?ref=yahoofinance&tlnk=yf-261212-hcf2r8fq",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
+        },
+        {
+          "title": "Can Eaton's Expanding Electrical Business Drive Higher Free Cash Flow?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/eatons-expanding-electrical-business-drive-162500713.html",
+          "publisher": "Zacks",
           "published": "2026-12-11"
         },
         {
-          "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
-          "link": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
-          "publisher": "Trefis",
+          "title": "Dylan Patel’s SemiAnalysis Reportedly Cut Its 2028 AI Power Forecast to “38 Gigawatts.” So Where Does That Leave Nvidia?",
+          "link": "https://www.tikr.com/blog/dylan-patels-semianalysis-reportedly-cut-its-2028-ai-power-forecast-to-38-gigawatts-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261211-qr57xrj9",
+          "publisher": "TIKR",
           "published": "2026-12-11"
         },
         {
-          "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
-          "link": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc",
-          "publisher": "TIKR",
-          "published": "2026-12-10"
-        },
-        {
-          "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
-          "link": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46",
-          "publisher": "TIKR",
-          "published": "2026-12-10"
+          "title": "Is Vertiv Stock Overvalued Or Priced For Growth?",
+          "link": "https://www.trefis.com/stock/vrt/articles/634103/is-vertiv-stock-overvalued-or-priced-for-growth/2026-12-11",
+          "publisher": "Trefis",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -790,14 +790,14 @@
           312.0
         ]
       },
-      "price": 441.6,
-      "market_cap_b": 3279.4,
+      "price": 439.91,
+      "market_cap_b": 3266.9,
       "revenue_yoy": 18.8,
       "gross_margin": 67.7,
       "operating_margin": 47.1,
       "fcf_b": 2.99,
       "debt_to_ebitda": 0.65,
-      "market_cap_usd_b": 3279.4,
+      "market_cap_usd_b": 3266.9,
       "arxiv_papers": [
         {
           "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
@@ -834,28 +834,28 @@
       ],
       "news": [
         {
-          "title": "The CEO Is a Total Dork. That’s Good.",
-          "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
+          "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+          "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-11"
         },
         {
-          "title": "AI Could See “a Lot of Failure in the Sector, Probably Up to CoreWeave,” Without Systemic Damage, per CNBC’s Peterson",
-          "link": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp",
+          "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+          "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
           "publisher": "TIKR",
-          "published": "2026-12-11"
+          "published": "2026-12-12"
         },
         {
-          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
+          "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+          "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-12"
         },
         {
-          "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-11"
+          "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+          "publisher": "Stocktwits",
+          "published": "2026-12-12"
         }
       ]
     },
@@ -918,14 +918,14 @@
           92.4
         ]
       },
-      "price": 271.98,
-      "market_cap_b": 3343.7,
+      "price": 268.85,
+      "market_cap_b": 3305.2,
       "revenue_yoy": 24.7,
       "gross_margin": 60.9,
       "operating_margin": 33.3,
       "fcf_b": -1.16,
       "debt_to_ebitda": 0.81,
-      "market_cap_usd_b": 3343.7,
+      "market_cap_usd_b": 3305.2,
       "arxiv_papers": [
         {
           "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
@@ -962,28 +962,28 @@
       ],
       "news": [
         {
-          "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-11"
+          "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+          "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         },
         {
-          "title": "Alphabet Looks Cheap: Can The Stock Jump 40%?",
-          "link": "https://www.trefis.com/stock/googl/articles/633992/alphabet-looks-cheap-can-the-stock-jump-40/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
+          "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
+          "link": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         },
         {
-          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
+          "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+          "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12"
         },
         {
-          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+          "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         }
       ]
     },
@@ -1046,14 +1046,14 @@
           171.5
         ]
       },
-      "price": 249.89,
-      "market_cap_b": 2702.1,
+      "price": 252.39,
+      "market_cap_b": 2729.1,
       "revenue_yoy": 12.1,
       "gross_margin": 51.4,
       "operating_margin": 13.1,
       "fcf_b": -34.73,
       "debt_to_ebitda": 1.66,
-      "market_cap_usd_b": 2702.1,
+      "market_cap_usd_b": 2729.1,
       "arxiv_papers": [
         {
           "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
@@ -1090,28 +1090,28 @@
       ],
       "news": [
         {
-          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
+          "title": "IBM's quantum pitch now comes with a number",
+          "link": "https://www.thestreet.com/investing/ibm-quantum-pitch-30-billion-number",
+          "publisher": "TheStreet",
+          "published": "2026-12-12"
         },
         {
-          "title": "Why Love The Yo-Yo Economy?",
-          "link": "https://www.trefis.com/stock/spy/articles/633812/why-love-the-yo-yo-economy/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
+          "title": "MarketBeat Week in Review - 12/7 - 12/11",
+          "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12"
         },
         {
-          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+          "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         },
         {
-          "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
-          "link": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-11"
+          "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+          "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
         }
       ]
     },
@@ -1174,14 +1174,14 @@
           108.0
         ]
       },
-      "price": 96.76,
-      "market_cap_b": 301.7,
+      "price": 97.18,
+      "market_cap_b": 303.0,
       "revenue_yoy": 29.6,
       "gross_margin": 64.0,
       "operating_margin": 34.3,
       "fcf_b": -45.85,
       "debt_to_ebitda": 4.91,
-      "market_cap_usd_b": 301.7,
+      "market_cap_usd_b": 303.0,
       "arxiv_papers": [
         {
           "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
@@ -1218,27 +1218,27 @@
       ],
       "news": [
         {
-          "title": "Buying Oracle? Watch Its Nearly $29 Billion Cash Gap",
-          "link": "https://www.trefis.com/stock/orcl/articles/634020/buying-oracle-watch-its-nearly-29-billion-cash-gap/2026-12-11",
-          "publisher": "Trefis",
+          "title": "MarketBeat Week in Review - 12/7 - 12/11",
+          "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12"
+        },
+        {
+          "title": "AMD Has Slid Since October: Why Citi Still Sees 71% Upside After Cutting Its Target",
+          "link": "https://www.tikr.com/blog/amd-has-slid-since-october-why-citi-still-sees-77-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261212-4fm95g6j",
+          "publisher": "TIKR",
+          "published": "2026-12-12"
+        },
+        {
+          "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
           "published": "2026-12-11"
         },
         {
-          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
-          "link": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
-          "publisher": "Trefis",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBLX In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI",
-          "publisher": "Stocktwits",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "3 Top Insider Stocks To Watch With Up To 87% Earnings Growth",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-top-insider-stocks-watch-101310784.html",
-          "publisher": "Simply Wall St.",
+          "title": "The Average Social Security Check Will Be $2,170 a Month in 2027. Here’s How Much It Takes in PFFD’s Preferred Stocks to Match It",
+          "link": "https://247wallst.com/investing/etf/2026/12/11/the-average-social-security-check-will-be-2170-a-month-in-2027-heres-how-much-it-takes-in-pffds-preferred-stocks-to-match-it/",
+          "publisher": "24/7 Wall St.",
           "published": "2026-12-11"
         }
       ]
@@ -1302,14 +1302,14 @@
           4.9
         ]
       },
-      "price": 180.87,
-      "market_cap_b": 435.8,
+      "price": 179.83,
+      "market_cap_b": 433.3,
       "revenue_yoy": 95.9,
       "gross_margin": 84.7,
       "operating_margin": 45.6,
       "fcf_b": 2.65,
       "debt_to_ebitda": 0.07,
-      "market_cap_usd_b": 435.8,
+      "market_cap_usd_b": 433.3,
       "arxiv_papers": [
         {
           "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
@@ -1346,28 +1346,28 @@
       ],
       "news": [
         {
-          "title": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
-          "link": "https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
+          "link": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-becomes-051716789.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-12"
         },
         {
-          "title": "Palantir CEO Alex Karp on AI's future",
-          "link": "https://finance.yahoo.com/video/palantir-ceo-alex-karp-on-ais-future-221045532.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-10"
+          "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+          "link": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles",
+          "publisher": "TheStreet",
+          "published": "2026-12-12"
         },
         {
-          "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-          "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-10"
+          "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
+          "link": "https://www.fool.com/investing/2026/12/11/palantir-s-stock-is-flat-in-2026-is-it-a-buy-for-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-11"
         },
         {
-          "title": "Alex Karp: China’s government is ‘fascist masquerading as capitalists,’ but don’t underestimate it",
-          "link": "https://finance.yahoo.com/video/alex-karp-chinas-government-is-fascist-masquerading-as-capitalists-but-dont-underestimate-it-214740824.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-10"
+          "title": "Palantir Stock Keeps Falling. The Fed's Latest Move Is Adding Pressure",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-keeps-falling-feds-172617025.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-11"
         }
       ]
     },
@@ -1474,27 +1474,27 @@
       ],
       "news": [
         {
-          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10"
+          "title": "MarketBeat Week in Review - 12/7 - 12/11",
+          "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12"
         },
         {
-          "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
-          "link": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm",
+          "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+          "link": "https://www.tikr.com/blog/citi-cut-its-lam-research-target-to-335-from-435-it-still-sees-88-upside?ref=yahoofinance&tlnk=yf-261212-j384mh9f",
           "publisher": "TIKR",
+          "published": "2026-12-12"
+        },
+        {
+          "title": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-exceeds-market-returns-214503201.html",
+          "publisher": "Zacks",
           "published": "2026-12-11"
         },
         {
-          "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
-          "link": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-11"
-        },
-        {
-          "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
-          "publisher": "Investing.com",
+          "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "link": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/",
+          "publisher": "24/7 Wall St.",
           "published": "2026-12-11"
         }
       ]
