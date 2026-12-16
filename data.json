@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 00:54:44 CST (UTC+8)",
+  "last_updated": "2026-12-16 18:14:47 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -150,15 +150,23 @@
           71.0
         ]
       },
-      "price": 122.05,
-      "market_cap_b": 2929.1,
+      "price": 119.22,
+      "market_cap_b": 2861.3,
       "revenue_yoy": 103.2,
       "gross_margin": 74.9,
       "operating_margin": 66.1,
       "fcf_b": 77.34,
       "debt_to_ebitda": 0.16,
-      "market_cap_usd_b": 2929.1,
+      "market_cap_usd_b": 2861.3,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -182,39 +190,31 @@
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+          "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Nvidia stock hits lowest level since May 2025",
+          "link": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
           "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-15"
         },
         {
-          "title": "Nvidia stopping shipments of approved AI chips to China: Report",
-          "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
-          "link": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html",
-          "publisher": "Yahoo Finance",
+          "title": "Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20",
+          "link": "https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-15"
         }
       ]
@@ -278,15 +278,23 @@
           76.8
         ]
       },
-      "price": 356.88,
-      "market_cap_b": 1703.6,
+      "price": 349.95,
+      "market_cap_b": 1670.5,
       "revenue_yoy": 96.7,
       "gross_margin": 74.1,
       "operating_margin": 51.7,
       "fcf_b": 32.39,
       "debt_to_ebitda": 0.9,
-      "market_cap_usd_b": 1703.6,
+      "market_cap_usd_b": 1670.5,
       "arxiv_papers": [
+        {
+          "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
+          "summary": "The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, and arrangement of its optical elements. Because the capacity of a con...",
+          "authors": "Jingkai Song, Yichi Zhang et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.23576v1",
+          "category": "Silicon Photonics"
+        },
         {
           "title": "SI-traceable, packaged photonic thermometer",
           "summary": "Photonic thermometry offers a promising alternative to resistance-based temperature sensing, yet practical implementations capable of SI-traceable measurements with millikelvin-level uncertainties remain limited. Here, w...",
@@ -310,39 +318,31 @@
           "published": "2026-12-12",
           "link": "http://arxiv.org/pdf/2612.20005v1",
           "category": "Silicon Photonics"
-        },
-        {
-          "title": "LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale",
-          "summary": "Photonic computing and optical interconnects offer a promising path to overcome the computing, communication, and energy bottlenecks of large-scale AI systems. However, photonic technologies are largely optimized at the ...",
-          "authors": "Ziang Yin, Shihao Song et al.",
-          "published": "2026-12-12",
-          "link": "http://arxiv.org/pdf/2612.19758v1",
-          "category": "Silicon Photonics"
         }
       ],
       "news": [
         {
-          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-          "publisher": "Yahoo Finance",
+          "title": "Why Broadcom Is a Top AI Stock for 2027",
+          "link": "https://www.fool.com/investing/2026/12/16/why-broadcom-is-a-top-ai-stock-for-2027/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
+          "publisher": "Motley Fool",
           "published": "2026-12-15"
         },
         {
-          "title": "S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-          "publisher": "Reuters",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
-          "link": "https://www.tikr.com/blog/broadcom-is-taking-some-incremental-share-at-amazon-and-google-per-an-analyst-amazons-nvidia-order-says-otherwise?ref=yahoofinance&tlnk=yf-261215-5652m8vm",
-          "publisher": "TIKR",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Broadcom's Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business 'Terrible'",
-          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64159902/broadcom-ai-chip-sales-soar?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-          "publisher": "Benzinga Prediction Markets",
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
+          "publisher": "Motley Fool",
           "published": "2026-12-15"
         }
       ]
@@ -406,15 +406,23 @@
           14.2
         ]
       },
-      "price": 416.0,
-      "market_cap_b": 688.5,
+      "price": 415.79,
+      "market_cap_b": 688.2,
       "revenue_yoy": 44.7,
       "gross_margin": 56.0,
       "operating_margin": 17.8,
       "fcf_b": 7.36,
       "debt_to_ebitda": 0.83,
-      "market_cap_usd_b": 688.5,
+      "market_cap_usd_b": 688.2,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -438,40 +446,32 @@
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Trump Makes His Case for Selling AI Chips to China",
-          "link": "https://247wallst.com/investing/2026/12/15/trump-makes-his-case-for-selling-ai-chips-to-china/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15"
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16"
         },
         {
-          "title": "Clinical Breakthrough in Wet AMD Drives Kodiak Sciences’ (KOD) Q3 Outperformance",
-          "link": "https://finance.yahoo.com/healthcare/articles/clinical-breakthrough-wet-amd-drives-160627277.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-15"
+          "title": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html",
+          "publisher": "Zacks",
+          "published": "2026-12-16"
         },
         {
-          "title": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees “A Notable but Temporary Overhang”",
-          "link": "https://www.tikr.com/blog/anthropic-soars-7-on-lockup-day-as-oracle-lifts-ai-jpmorgan-sees-a-notable-but-temporary-overhang?ref=yahoofinance&tlnk=yf-261215-mh422vx9",
+          "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips. That’s a Warning for Nvidia’s Cash Flow",
+          "link": "https://www.tikr.com/blog/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-thats-a-warning-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-fv4gfxhc",
           "publisher": "TIKR",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         },
         {
-          "title": "AI Leadership Shake Up Might Change The Case For Investing In AMD Stock",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-leadership-shake-might-change-151013446.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-15"
+          "title": "Oracle’s CEO Sees a “Higher Demand Environment” Than Ever as Cloud Infrastructure Revenue More Than Doubles",
+          "link": "https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328",
+          "publisher": "TIKR",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -534,15 +534,23 @@
           2.75
         ]
       },
-      "price": 162.6,
-      "market_cap_b": 174.0,
+      "price": 156.44,
+      "market_cap_b": 167.4,
       "revenue_yoy": 27.1,
       "gross_margin": 97.4,
       "operating_margin": 17.0,
       "fcf_b": 1.14,
       "debt_to_ebitda": 0.44,
-      "market_cap_usd_b": 174.0,
+      "market_cap_usd_b": 167.4,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -566,21 +574,25 @@
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)",
+          "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
           "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "Why Arm Holdings Stock Was Moving Higher Today",
+          "link": "https://www.fool.com/investing/2026/12/15/why-arm-holdings-stock-was-moving-higher-today/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”",
+          "link": "https://www.tikr.com/blog/arm-soars-6-as-oracle-beats-and-says-its-ai-build-out-is-fully-funded?ref=yahoofinance&tlnk=yf-261215-hgc3m4gq",
+          "publisher": "TIKR",
           "published": "2026-12-15"
         },
         {
@@ -588,18 +600,6 @@
           "link": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now",
           "publisher": "TheStreet",
           "published": "2026-12-13"
-        },
-        {
-          "title": "“SoftBank Is Their Own Lehman,” per the RiskReversal Pod. Arm Holders Own the Fallout",
-          "link": "https://www.tikr.com/blog/softbank-is-their-own-lehman-per-the-riskreversal-pod-arm-holders-own-the-fallout?ref=yahoofinance&tlnk=yf-261212-f5p2w28r",
-          "publisher": "TIKR",
-          "published": "2026-12-12"
-        },
-        {
-          "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
-          "link": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11"
         }
       ]
     },
@@ -662,15 +662,23 @@
           7.9
         ]
       },
-      "price": 172.35,
-      "market_cap_b": 66.4,
+      "price": 168.22,
+      "market_cap_b": 64.8,
       "revenue_yoy": 61.2,
       "gross_margin": 38.1,
       "operating_margin": 21.1,
       "fcf_b": 2.96,
       "debt_to_ebitda": 1.05,
-      "market_cap_usd_b": 66.4,
+      "market_cap_usd_b": 64.8,
       "arxiv_papers": [
+        {
+          "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+          "summary": "High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no effective method to arbitrate the PCIe link, which connects the GPU and CPU, across app...",
+          "authors": "Aditya K Kamath, Arvind Krishnamurthy et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.23957v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
           "summary": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies of...",
@@ -694,17 +702,21 @@
           "published": "2026-12-10",
           "link": "http://arxiv.org/pdf/2612.16842v1",
           "category": "CoWoS Packaging"
-        },
-        {
-          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
-          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
-          "authors": "Xinhua Xiao",
-          "published": "2026-12-10",
-          "link": "http://arxiv.org/pdf/2612.16477v1",
-          "category": "CoWoS Packaging"
         }
       ],
       "news": [
+        {
+          "title": "GE Vernova Lost 20% in 3 Months as JPMorgan Calls a Peak. Its Backlog Is Still Growing",
+          "link": "https://www.tikr.com/blog/ge-vernova-lost-20-in-3-months-as-jpmorgan-calls-a-peak-its-backlog-is-still-growing?ref=yahoofinance&tlnk=yf-261215-cvg8cwr9",
+          "publisher": "TIKR",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "AI Data Centers Have Another Bottleneck. This Stock Could Be a Beneficiary",
+          "link": "https://247wallst.com/investing/2026/12/15/ai-data-centers-have-another-bottleneck-this-stock-could-be-a-beneficiary/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-15"
+        },
         {
           "title": "How Sales Outlook Hike Will Impact Vertiv Stock Investors",
           "link": "https://finance.yahoo.com/markets/stocks/articles/sales-outlook-hike-impact-vertiv-140941491.html",
@@ -716,18 +728,6 @@
           "link": "https://www.tikr.com/blog/sterling-infrastructure-is-down-72-from-its-june-high-while-its-earnings-doubled-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-2h37fcf2",
           "publisher": "TIKR",
           "published": "2026-12-15"
-        },
-        {
-          "title": "60% Upside for Vertiv? Citi Thinks So, and Here’s How",
-          "link": "https://www.tikr.com/blog/60-upside-for-vertiv-citi-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-5j8cv5fj",
-          "publisher": "TIKR",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Modexus Just Gained 139% in a Month on Samsung’s $267.35 Cash Offer. Take Profits, or Hold for the Close?",
-          "link": "https://www.tikr.com/blog/modexus-just-gained-139-in-a-month-on-samsungs-267-35-cash-offer-take-profits-or-hold-for-the-close?ref=yahoofinance&tlnk=yf-261214-xm8vw922",
-          "publisher": "TIKR",
-          "published": "2026-12-14"
         }
       ]
     },
@@ -790,72 +790,72 @@
           312.0
         ]
       },
-      "price": 426.03,
-      "market_cap_b": 3163.8,
+      "price": 422.28,
+      "market_cap_b": 3135.9,
       "revenue_yoy": 18.8,
       "gross_margin": 67.7,
       "operating_margin": 47.1,
       "fcf_b": 2.99,
       "debt_to_ebitda": 0.65,
-      "market_cap_usd_b": 3163.8,
+      "market_cap_usd_b": 3135.9,
       "arxiv_papers": [
         {
-          "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-          "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it ...",
-          "authors": "Nengneng Yu, Peiqing Chen et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.22935v1",
+          "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+          "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
+          "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24945v1",
           "category": "LLM MoE"
         },
         {
-          "title": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
-          "summary": "Sparse activation lets multimodal Mixture-of-Experts (MoE) models compute with only a few experts per token, yet deployment still requires storing and keeping the full expert table resident in memory. Training-free exper...",
-          "authors": "Lin Li, Jiajun Yu et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.21671v1",
+          "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+          "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
+          "authors": "Fanfan Liu, Youyang Yin et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24780v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Fish Audio Realtime1-Mini Technical Report",
-          "summary": "We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid...",
-          "authors": "Yifan Cheng, Shijia Liao et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.21664v1",
+          "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+          "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
+          "authors": "Hannah Atmer, Stefanos Kaxiras",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24686v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",
-          "summary": "In SwiGLU and GeGLU layers, smooth gate functions dip below zero on the negative half-line, so nominally closed gates emit small non-zero outputs. Across seven open-weight models from 2B to 35B parameters, we find that d...",
-          "authors": "Ziyang Xu",
-          "published": "2026-12-13",
-          "link": "http://arxiv.org/pdf/2612.21007v1",
+          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
+          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
+          "authors": "Jialiang Tang, Yuan Wei et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24643v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
-          "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-14"
+          "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+          "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-16"
         },
         {
-          "title": "Microsoft Corp.’s (MSFT) Azure Growth Driven by Unmet Computing Demand",
-          "link": "https://finance.yahoo.com/technology/articles/microsoft-corp-msft-azure-growth-162306375.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-15"
+          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16"
         },
         {
-          "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
-          "link": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400",
-          "publisher": "CryptoProwl",
-          "published": "2026-12-15"
+          "title": "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
+          "link": "https://www.barrons.com/articles/allstate-ai-cyberattack-corporate-risk-93628fcf?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-16"
         },
         {
-          "title": "Microsoft Stock Called Oversold After Service Outages",
-          "link": "https://www.investors.com/news/technology/microsoft-stock-called-oversold-after-service-outages/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-15"
+          "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
+          "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -918,72 +918,72 @@
           92.4
         ]
       },
-      "price": 266.32,
-      "market_cap_b": 3274.2,
+      "price": 262.57,
+      "market_cap_b": 3228.0,
       "revenue_yoy": 24.7,
       "gross_margin": 60.9,
       "operating_margin": 33.3,
       "fcf_b": -1.16,
       "debt_to_ebitda": 0.81,
-      "market_cap_usd_b": 3274.2,
+      "market_cap_usd_b": 3228.0,
       "arxiv_papers": [
         {
-          "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-          "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it ...",
-          "authors": "Nengneng Yu, Peiqing Chen et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.22935v1",
+          "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+          "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
+          "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24945v1",
           "category": "LLM MoE"
         },
         {
-          "title": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
-          "summary": "Sparse activation lets multimodal Mixture-of-Experts (MoE) models compute with only a few experts per token, yet deployment still requires storing and keeping the full expert table resident in memory. Training-free exper...",
-          "authors": "Lin Li, Jiajun Yu et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.21671v1",
+          "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+          "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
+          "authors": "Fanfan Liu, Youyang Yin et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24780v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Fish Audio Realtime1-Mini Technical Report",
-          "summary": "We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid...",
-          "authors": "Yifan Cheng, Shijia Liao et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.21664v1",
+          "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+          "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
+          "authors": "Hannah Atmer, Stefanos Kaxiras",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24686v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",
-          "summary": "In SwiGLU and GeGLU layers, smooth gate functions dip below zero on the negative half-line, so nominally closed gates emit small non-zero outputs. Across seven open-weight models from 2B to 35B parameters, we find that d...",
-          "authors": "Ziyang Xu",
-          "published": "2026-12-13",
-          "link": "http://arxiv.org/pdf/2612.21007v1",
+          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
+          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
+          "authors": "Jialiang Tang, Yuan Wei et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24643v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
-          "link": "https://www.barrons.com/articles/applied-optoelectronics-stock-oracle-earnings-ai-e096d773?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "ChatGPT 6.3 Astra could put OpenAI back on top of the AI race",
-          "link": "https://finance.yahoo.com/video/chatgpt-63-astra-could-put-openai-back-on-top-of-the-ai-race-155554511.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "If I Could Only Buy 1 Growth Stock With $500 Before the End of the Year, This Would Be It -- a Stock That Has Averaged Annual Gains of 21% Over the Past Decade",
-          "link": "https://www.fool.com/investing/2026/12/15/if-i-could-only-buy-1-growth-stock-with-500-before-the-end-of-the-year-this-would-be-it/",
+          "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
+          "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
           "publisher": "Motley Fool",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         },
         {
-          "title": "‘Anthropic Has Got Stock That’s for Sale Out the Wazoo,’ Says Jim Cramer. Anthropic Just Rose 5% as 303 Million Shares Unlock",
-          "link": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15"
+          "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
+          "link": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
+          "link": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph",
+          "publisher": "TIKR",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -1046,15 +1046,23 @@
           171.5
         ]
       },
-      "price": 254.86,
-      "market_cap_b": 2755.8,
+      "price": 250.87,
+      "market_cap_b": 2712.7,
       "revenue_yoy": 12.1,
       "gross_margin": 51.4,
       "operating_margin": 13.1,
       "fcf_b": -34.73,
       "debt_to_ebitda": 1.66,
-      "market_cap_usd_b": 2755.8,
+      "market_cap_usd_b": 2712.7,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -1078,40 +1086,32 @@
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration",
-          "link": "https://finance.yahoo.com/markets/article/amazon-google-unlikely-to-dump-anthropic-stock-despite-massive-lockup-expiration-111716797.html",
+          "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
+          "link": "https://finance.yahoo.com/technology/article/amazon-doubles-down-on-threat-to-move-delivery-operations-out-of-nyc-if-mamdani-backed-bill-passes-221757328.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-15"
         },
         {
-          "title": "Top Midday Stories: Nvidia Halts Shipments of Lower-End Chips to China; Oracle Q2 Earnings, Guidance Top Estimates",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-halts-164444039.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-15"
+          "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
+          "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-16"
         },
         {
-          "title": "Netflix “Makes Triple the Amount in Profit” Disney Makes From Streaming, per Josh Brown. Can Disney Close the Gap?",
-          "link": "https://www.tikr.com/blog/netflix-makes-triple-the-amount-in-profit-disney-makes-from-streaming-per-josh-brown-can-disney-close-the-gap?ref=yahoofinance&tlnk=yf-261215-g2p3ch39",
-          "publisher": "TIKR",
-          "published": "2026-12-15"
+          "title": "Amazon expands 30-minute delivery service to 300 US locations",
+          "link": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/",
+          "publisher": "Retail Insight Network",
+          "published": "2026-12-16"
         },
         {
-          "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.",
-          "link": "https://247wallst.com/investing/2026/12/15/nvidia-just-introduced-buy-now-pay-later-to-the-ai-boom-thats-not-a-good-sign-for-wall-street/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15"
+          "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -1174,15 +1174,23 @@
           108.0
         ]
       },
-      "price": 109.71,
-      "market_cap_b": 342.0,
+      "price": 108.32,
+      "market_cap_b": 337.7,
       "revenue_yoy": 37.6,
       "gross_margin": 61.9,
       "operating_margin": 35.2,
-      "fcf_b": -48.37,
+      "fcf_b": -48.38,
       "debt_to_ebitda": 4.39,
-      "market_cap_usd_b": 342.0,
+      "market_cap_usd_b": 337.7,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -1206,40 +1214,32 @@
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
           "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
-          "category": "AI Accelerator"
         }
       ],
       "news": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq comeback fizzles as bitcoin drops, Oracle stock rises",
-          "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
+          "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
+          "link": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
+          "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-15"
         },
         {
-          "title": "Oracle stock jumps after beat on earnings and revenue",
-          "link": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-14"
+          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16"
         },
         {
-          "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
-          "link": "https://finance.yahoo.com/technology/article/oracles-data-center-secret-70-of-new-ai-capacity-came-from-outside-its-biggest-sites-152815773.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
+          "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+          "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
+          "publisher": "Zacks",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -1302,71 +1302,71 @@
           4.9
         ]
       },
-      "price": 180.41,
-      "market_cap_b": 434.7,
+      "price": 177.96,
+      "market_cap_b": 428.8,
       "revenue_yoy": 95.9,
       "gross_margin": 84.7,
       "operating_margin": 45.6,
       "fcf_b": 2.65,
       "debt_to_ebitda": 0.07,
-      "market_cap_usd_b": 434.7,
+      "market_cap_usd_b": 428.8,
       "arxiv_papers": [
         {
-          "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-          "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it ...",
-          "authors": "Nengneng Yu, Peiqing Chen et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.22935v1",
+          "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+          "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
+          "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24945v1",
           "category": "LLM MoE"
         },
         {
-          "title": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
-          "summary": "Sparse activation lets multimodal Mixture-of-Experts (MoE) models compute with only a few experts per token, yet deployment still requires storing and keeping the full expert table resident in memory. Training-free exper...",
-          "authors": "Lin Li, Jiajun Yu et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.21671v1",
+          "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+          "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
+          "authors": "Fanfan Liu, Youyang Yin et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24780v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Fish Audio Realtime1-Mini Technical Report",
-          "summary": "We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid...",
-          "authors": "Yifan Cheng, Shijia Liao et al.",
-          "published": "2026-12-14",
-          "link": "http://arxiv.org/pdf/2612.21664v1",
+          "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+          "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
+          "authors": "Hannah Atmer, Stefanos Kaxiras",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24686v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",
-          "summary": "In SwiGLU and GeGLU layers, smooth gate functions dip below zero on the negative half-line, so nominally closed gates emit small non-zero outputs. Across seven open-weight models from 2B to 35B parameters, we find that d...",
-          "authors": "Ziyang Xu",
-          "published": "2026-12-13",
-          "link": "http://arxiv.org/pdf/2612.21007v1",
+          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
+          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
+          "authors": "Jialiang Tang, Yuan Wei et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24643v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Tech’s P/E Has Been “Cut in Half From 32 to 16,” per Schwab’s Liz Ann Sonders. Time to Buy Nvidia?",
-          "link": "https://www.tikr.com/blog/is-nvidia-stock-a-buy-tech-forward-pe?ref=yahoofinance&tlnk=yf-261215-v6j76qqc",
-          "publisher": "TIKR",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-sustain-remarkable-rule-40-134900549.html",
+          "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-increases-214503022.html",
           "publisher": "Zacks",
           "published": "2026-12-15"
         },
         {
-          "title": "Palantir Technologies Inc. (PLTR) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-attracting-130008356.html",
+          "title": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html",
           "publisher": "Zacks",
           "published": "2026-12-15"
         },
         {
-          "title": "8 Stocks' Growth Is About To Boom For The Next Five Years",
-          "link": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-growth-is-about-to-take-off-for-the-next-five-years/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
+          "title": "AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-stocks-hit-perfect-storm-173006028.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-15"
+        },
+        {
+          "title": "5 Best 10x Stocks to Buy Now",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-10x-stocks-buy-171356951.html",
+          "publisher": "Insider Monkey",
           "published": "2026-12-15"
         }
       ]
@@ -1430,15 +1430,23 @@
           2600.0
         ]
       },
-      "price": 2000.0,
-      "market_cap_b": 51864.7,
+      "price": 2020.0,
+      "market_cap_b": 52383.4,
       "revenue_yoy": 50.9,
       "gross_margin": 65.8,
       "operating_margin": 58.0,
       "fcf_b": 1042.59,
       "debt_to_ebitda": 0.3,
-      "market_cap_usd_b": 1620.8,
+      "market_cap_usd_b": 1637.0,
       "arxiv_papers": [
+        {
+          "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+          "summary": "High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no effective method to arbitrate the PCIe link, which connects the GPU and CPU, across app...",
+          "authors": "Aditya K Kamath, Arvind Krishnamurthy et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.23957v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
           "summary": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies of...",
@@ -1462,39 +1470,31 @@
           "published": "2026-12-10",
           "link": "http://arxiv.org/pdf/2612.16842v1",
           "category": "CoWoS Packaging"
-        },
-        {
-          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
-          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
-          "authors": "Xinhua Xiao",
-          "published": "2026-12-10",
-          "link": "http://arxiv.org/pdf/2612.16477v1",
-          "category": "CoWoS Packaging"
         }
       ],
       "news": [
         {
-          "title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success",
-          "link": "https://247wallst.com/investing/2026/12/15/intel-doesnt-have-to-beat-tsmc-to-make-its-foundry-business-a-success/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Applied Materials Is Up 16% in 2026 but 60% Off Its June High. Is It Time to Load Up?",
-          "link": "https://www.tikr.com/blog/applied-materials-is-up-16-in-2026-but-60-off-its-june-high-is-it-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-qr4mhv3v",
+          "title": "Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design",
+          "link": "https://www.tikr.com/blog/opinion-fast-custom-chips-could-be-very-bad-for-tsmc-per-a-podcast-guest-its-moat-rests-on-slow-design?ref=yahoofinance&tlnk=yf-261216-hmqvghvc",
           "publisher": "TIKR",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         },
         {
-          "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-15"
+          "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+          "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16"
         },
         {
-          "title": "Is It Worth Investing in TSMC (TSM) Based on Wall Street's Bullish Views?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-tsmc-tsm-based-133006634.html",
-          "publisher": "Zacks",
+          "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+          "link": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html",
+          "publisher": "Reuters",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
+          "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html",
+          "publisher": "Simply Wall St.",
           "published": "2026-12-15"
         }
       ]
@@ -1558,15 +1558,23 @@
           75.0
         ]
       },
-      "price": 4090.0,
-      "market_cap_b": 353.2,
+      "price": 4495.0,
+      "market_cap_b": 388.1,
       "revenue_yoy": 296.5,
       "gross_margin": 26.9,
       "operating_margin": 18.4,
       "fcf_b": -21.0,
       "debt_to_ebitda": 0.03,
-      "market_cap_usd_b": 11.0,
+      "market_cap_usd_b": 12.1,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -1589,14 +1597,6 @@
           "authors": "Chang Meng, Xiangfei Hu et al.",
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1686,15 +1686,23 @@
           150.0
         ]
       },
-      "price": 1585.0,
-      "market_cap_b": 889.3,
+      "price": 1700.0,
+      "market_cap_b": 953.8,
       "revenue_yoy": 65.5,
       "gross_margin": 18.6,
       "operating_margin": 13.8,
       "fcf_b": -24.13,
       "debt_to_ebitda": 0.39,
-      "market_cap_usd_b": 27.8,
+      "market_cap_usd_b": 29.8,
       "arxiv_papers": [
+        {
+          "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
+          "summary": "The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, and arrangement of its optical elements. Because the capacity of a con...",
+          "authors": "Jingkai Song, Yichi Zhang et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.23576v1",
+          "category": "Silicon Photonics"
+        },
         {
           "title": "SI-traceable, packaged photonic thermometer",
           "summary": "Photonic thermometry offers a promising alternative to resistance-based temperature sensing, yet practical implementations capable of SI-traceable measurements with millikelvin-level uncertainties remain limited. Here, w...",
@@ -1717,14 +1725,6 @@
           "authors": "Ting Wang, Zhengyi Cao et al.",
           "published": "2026-12-12",
           "link": "http://arxiv.org/pdf/2612.20005v1",
-          "category": "Silicon Photonics"
-        },
-        {
-          "title": "LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale",
-          "summary": "Photonic computing and optical interconnects offer a promising path to overcome the computing, communication, and energy bottlenecks of large-scale AI systems. However, photonic technologies are largely optimized at the ...",
-          "authors": "Ziang Yin, Shihao Song et al.",
-          "published": "2026-12-12",
-          "link": "http://arxiv.org/pdf/2612.19758v1",
           "category": "Silicon Photonics"
         }
       ],
@@ -1814,15 +1814,23 @@
           440.0
         ]
       },
-      "price": 1370.0,
-      "market_cap_b": 800.1,
+      "price": 1505.0,
+      "market_cap_b": 879.0,
       "revenue_yoy": 62.9,
       "gross_margin": 8.3,
       "operating_margin": 6.8,
       "fcf_b": -88.8,
       "debt_to_ebitda": 2.06,
-      "market_cap_usd_b": 25.0,
+      "market_cap_usd_b": 27.5,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -1845,14 +1853,6 @@
           "authors": "Chang Meng, Xiangfei Hu et al.",
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
           "category": "AI Accelerator"
         }
       ],
@@ -1942,15 +1942,23 @@
           1380.0
         ]
       },
-      "price": 206.0,
-      "market_cap_b": 2899.3,
+      "price": 212.0,
+      "market_cap_b": 2983.7,
       "revenue_yoy": 46.5,
       "gross_margin": 6.0,
       "operating_margin": 3.6,
       "fcf_b": -203.72,
       "debt_to_ebitda": 3.27,
-      "market_cap_usd_b": 90.6,
+      "market_cap_usd_b": 93.2,
       "arxiv_papers": [
+        {
+          "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+          "summary": "High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no effective method to arbitrate the PCIe link, which connects the GPU and CPU, across app...",
+          "authors": "Aditya K Kamath, Arvind Krishnamurthy et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.23957v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
           "summary": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies of...",
@@ -1973,14 +1981,6 @@
           "authors": "Alberto Marchisio, Muhammad Kashif et al.",
           "published": "2026-12-10",
           "link": "http://arxiv.org/pdf/2612.16842v1",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
-          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
-          "authors": "Xinhua Xiao",
-          "published": "2026-12-10",
-          "link": "http://arxiv.org/pdf/2612.16477v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2070,15 +2070,23 @@
           810.0
         ]
       },
-      "price": 258.5,
-      "market_cap_b": 1059.7,
+      "price": 264.0,
+      "market_cap_b": 1082.3,
       "revenue_yoy": 125.2,
       "gross_margin": 5.1,
       "operating_margin": 3.2,
       "fcf_b": -95.05,
       "debt_to_ebitda": 3.09,
-      "market_cap_usd_b": 33.1,
+      "market_cap_usd_b": 33.8,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -2101,14 +2109,6 @@
           "authors": "Chang Meng, Xiangfei Hu et al.",
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
           "category": "AI Accelerator"
         }
       ],
@@ -2198,15 +2198,23 @@
           78.0
         ]
       },
-      "price": 2205.0,
-      "market_cap_b": 869.8,
+      "price": 2360.0,
+      "market_cap_b": 931.0,
       "revenue_yoy": 51.8,
       "gross_margin": 30.8,
       "operating_margin": 25.5,
       "fcf_b": 32.25,
       "debt_to_ebitda": 0.7,
-      "market_cap_usd_b": 27.2,
+      "market_cap_usd_b": 29.1,
       "arxiv_papers": [
+        {
+          "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+          "summary": "High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no effective method to arbitrate the PCIe link, which connects the GPU and CPU, across app...",
+          "authors": "Aditya K Kamath, Arvind Krishnamurthy et al.",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.23957v1",
+          "category": "CoWoS Packaging"
+        },
         {
           "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
           "summary": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies of...",
@@ -2229,14 +2237,6 @@
           "authors": "Alberto Marchisio, Muhammad Kashif et al.",
           "published": "2026-12-10",
           "link": "http://arxiv.org/pdf/2612.16842v1",
-          "category": "CoWoS Packaging"
-        },
-        {
-          "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
-          "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
-          "authors": "Xinhua Xiao",
-          "published": "2026-12-10",
-          "link": "http://arxiv.org/pdf/2612.16477v1",
           "category": "CoWoS Packaging"
         }
       ],
@@ -2326,15 +2326,23 @@
           350.0
         ]
       },
-      "price": 919.0,
-      "market_cap_b": 2387.1,
+      "price": 971.0,
+      "market_cap_b": 2522.2,
       "revenue_yoy": 31.1,
       "gross_margin": 35.3,
       "operating_margin": 16.9,
       "fcf_b": 44.52,
       "debt_to_ebitda": 0.77,
-      "market_cap_usd_b": 74.6,
+      "market_cap_usd_b": 78.8,
       "arxiv_papers": [
+        {
+          "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+          "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+          "authors": "Isis Hobus",
+          "published": "2026-12-15",
+          "link": "http://arxiv.org/pdf/2612.24349v1",
+          "category": "AI Accelerator"
+        },
         {
           "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
           "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -2357,14 +2365,6 @@
           "authors": "Chang Meng, Xiangfei Hu et al.",
           "published": "2026-12-11",
           "link": "http://arxiv.org/pdf/2612.18973v1",
-          "category": "AI Accelerator"
-        },
-        {
-          "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-          "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-          "authors": "Lev Tankelevitch, Emily Doherty et al.",
-          "published": "2026-12-11",
-          "link": "http://arxiv.org/pdf/2612.18618v1",
           "category": "AI Accelerator"
         }
       ],
@@ -2399,39 +2399,63 @@
   "arxiv_papers_by_category": {
     "LLM MoE": [
       {
-        "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-        "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it ...",
-        "authors": "Nengneng Yu, Peiqing Chen et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22935v1",
+        "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+        "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
+        "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24945v1",
         "category": "LLM MoE"
       },
       {
-        "title": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
-        "summary": "Sparse activation lets multimodal Mixture-of-Experts (MoE) models compute with only a few experts per token, yet deployment still requires storing and keeping the full expert table resident in memory. Training-free exper...",
-        "authors": "Lin Li, Jiajun Yu et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.21671v1",
+        "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+        "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
+        "authors": "Fanfan Liu, Youyang Yin et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24780v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Fish Audio Realtime1-Mini Technical Report",
-        "summary": "We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid...",
-        "authors": "Yifan Cheng, Shijia Liao et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.21664v1",
+        "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+        "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
+        "authors": "Hannah Atmer, Stefanos Kaxiras",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24686v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs",
-        "summary": "In SwiGLU and GeGLU layers, smooth gate functions dip below zero on the negative half-line, so nominally closed gates emit small non-zero outputs. Across seven open-weight models from 2B to 35B parameters, we find that d...",
-        "authors": "Ziyang Xu",
-        "published": "2026-12-13",
-        "link": "http://arxiv.org/pdf/2612.21007v1",
+        "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
+        "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
+        "authors": "Jialiang Tang, Yuan Wei et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24643v1",
         "category": "LLM MoE"
       }
     ],
     "Transformer & Attention": [
+      {
+        "title": "SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation",
+        "summary": "Instance segmentation is a critical computer vision task for applications ranging from autonomous driving to medical imaging, but existing methods struggle to balance high-quality segmentation with real-time performance....",
+        "authors": "Zhou Fang, Hai Huang et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24633v1",
+        "category": "Transformer & Attention"
+      },
+      {
+        "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+        "summary": "Looped Transformers scale effective depth by repeatedly applying a weight-shared stack. Even with Attention Residuals, uniform looping suffers diminishing returns after a few passes, with abrupt readout shifts at shared ...",
+        "authors": "Muhan Xiao, Shijian Li",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24497v1",
+        "category": "Transformer & Attention"
+      },
+      {
+        "title": "Attention: Demystifying the Foundations of Transformers for Statisticians and Data Scientists",
+        "summary": "In statistics and data science, we often need to model complex dependencies among observations. When large quantities of data are available, the attention mechanism and transformers from the artificial intelligence liter...",
+        "authors": "Edric Tam, Barbara Engelhardt",
+        "published": "2026-12-14",
+        "link": "http://arxiv.org/pdf/2612.23450v1",
+        "category": "Transformer & Attention"
+      },
       {
         "title": "Tight VC-Dimension Bounds for Delta Linear Attention",
         "summary": "We establish matching VC-dimension bounds for delta linear attention using affine projections and gates, with residual connections and without normalization or feed-forward sublayers. Let positive integers $L,T,d,r$ deno...",
@@ -2439,41 +2463,9 @@
         "published": "2026-12-14",
         "link": "http://arxiv.org/pdf/2612.22274v1",
         "category": "Transformer & Attention"
-      },
-      {
-        "title": "Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communication",
-        "summary": "Correctly predicting the channel is crucial for tackling the issue of channel aging in mobile communications, where channels change quickly over time. Current methods for predicting channels mostly rely on processing sig...",
-        "authors": "Qiuheng Zhou, Sergiy Melnyk et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22179v1",
-        "category": "Transformer & Attention"
-      },
-      {
-        "title": "Vector Bundle Attention: A Geometric Framework for Attention and Transformers",
-        "summary": "Transformers are the dominant architecture in machine learning, yet a comprehensive mathematical model that explains their structure and gives their parameters an interpretation is still missing. We propose a geometric f...",
-        "authors": "Jonas Cassel, Fabio Schlindwein et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.21874v1",
-        "category": "Transformer & Attention"
-      },
-      {
-        "title": "SynHMR: Synergistic Joint-Mesh Modeling for LiDAR-based Human Mesh Reconstruction",
-        "summary": "LiDAR-based Human Mesh Reconstruction (HMR) is crucial for understanding human activities in real-world environments. However, the inherent sparsity of LiDAR point clouds often causes severe loss of anatomical details, l...",
-        "authors": "Rui Shi, Xiaoqi An et al.",
-        "published": "2026-12-13",
-        "link": "http://arxiv.org/pdf/2612.20893v1",
-        "category": "Transformer & Attention"
       }
     ],
     "RL & Test-Time Compute": [
-      {
-        "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
-        "summary": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and d...",
-        "authors": "Ping Guo, Tiantian Zhang et al.",
-        "published": "2026-12-13",
-        "link": "http://arxiv.org/pdf/2612.20844v1",
-        "category": "RL & Test-Time Compute"
-      },
       {
         "title": "Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization",
         "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as an effective paradigm for eliciting reasoning capabilities in large language models (LLMs), yet its application to classification tasks with limited la...",
@@ -2497,43 +2489,59 @@
         "published": "2026-12-12",
         "link": "http://arxiv.org/pdf/2612.19760v1",
         "category": "RL & Test-Time Compute"
+      },
+      {
+        "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+        "summary": "We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward train...",
+        "authors": "Ming Liu, Liwen Wang et al.",
+        "published": "2026-12-11",
+        "link": "http://arxiv.org/pdf/2612.19314v1",
+        "category": "RL & Test-Time Compute"
       }
     ],
     "Multimodal & World Models": [
       {
-        "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
-        "summary": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external har...",
-        "authors": "Manyuan Zhang, Pingrui Zhang et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22941v1",
+        "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+        "summary": "Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about ...",
+        "authors": "Wanfang Yang, Zechen Bai et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24283v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search",
-        "summary": "Interactive known-item search seeks an exact video moment under time and hardware constraints. Visual retrieval alone can miss text, speech, and actions, while additional models increase memory use and latency. We presen...",
-        "authors": "Son Q. D. Phan, Hoang-Quan Nguyen et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22728v1",
+        "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+        "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core prob...",
+        "authors": "Weicheng Zheng, Qiao Sun et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24279v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation",
-        "summary": "Vision-language navigation in dynamic social environments requires robots to adapt local execution to human interactions while preserving the original navigation intent. Existing advances in multimodal understanding and ...",
-        "authors": "Zejun Wei, Jiehao Luo et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22486v1",
+        "title": "OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding",
+        "summary": "Magnetic resonance imaging (MRI) relies on multiple sequences that provide complementary information, making their joint interpretation essential for clinical diagnosis. Despite recent advances in medical multimodal larg...",
+        "authors": "Heming Dong, Yibing Fu et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24124v1",
         "category": "Multimodal & World Models"
       },
       {
-        "title": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
-        "summary": "Robotic manipulation with vision-language-action (VLA) models requires efficient inference over multimodal inputs, yet processing dense visual tokens increases computational cost. Existing training-free pruning methods o...",
-        "authors": "Lei Xiong, Zihao Ren et al.",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22363v1",
+        "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+        "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on exter...",
+        "authors": "Yuan Zhang, Junwen Pan et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.23921v1",
         "category": "Multimodal & World Models"
       }
     ],
     "CoWoS Packaging": [
+      {
+        "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+        "summary": "High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no effective method to arbitrate the PCIe link, which connects the GPU and CPU, across app...",
+        "authors": "Aditya K Kamath, Arvind Krishnamurthy et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.23957v1",
+        "category": "CoWoS Packaging"
+      },
       {
         "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
         "summary": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies of...",
@@ -2557,17 +2565,17 @@
         "published": "2026-12-10",
         "link": "http://arxiv.org/pdf/2612.16842v1",
         "category": "CoWoS Packaging"
-      },
-      {
-        "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
-        "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash...",
-        "authors": "Xinhua Xiao",
-        "published": "2026-12-10",
-        "link": "http://arxiv.org/pdf/2612.16477v1",
-        "category": "CoWoS Packaging"
       }
     ],
     "Silicon Photonics": [
+      {
+        "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
+        "summary": "The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, and arrangement of its optical elements. Because the capacity of a con...",
+        "authors": "Jingkai Song, Yichi Zhang et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.23576v1",
+        "category": "Silicon Photonics"
+      },
       {
         "title": "SI-traceable, packaged photonic thermometer",
         "summary": "Photonic thermometry offers a promising alternative to resistance-based temperature sensing, yet practical implementations capable of SI-traceable measurements with millikelvin-level uncertainties remain limited. Here, w...",
@@ -2591,17 +2599,17 @@
         "published": "2026-12-12",
         "link": "http://arxiv.org/pdf/2612.20005v1",
         "category": "Silicon Photonics"
-      },
-      {
-        "title": "LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale",
-        "summary": "Photonic computing and optical interconnects offer a promising path to overcome the computing, communication, and energy bottlenecks of large-scale AI systems. However, photonic technologies are largely optimized at the ...",
-        "authors": "Ziang Yin, Shihao Song et al.",
-        "published": "2026-12-12",
-        "link": "http://arxiv.org/pdf/2612.19758v1",
-        "category": "Silicon Photonics"
       }
     ],
     "AI Accelerator": [
+      {
+        "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
+        "summary": "In 2028, the ALICE experiment will install ITS3, an upgrade of its Inner Tracking System that replaces the three innermost layers with wafer-scale stitched sensors bent around the beam pipe, while the four outer layers r...",
+        "authors": "Isis Hobus",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.24349v1",
+        "category": "AI Accelerator"
+      },
       {
         "title": "Distance-Selective Auditory Augmentation on Wireless Hearables",
         "summary": "The ability to selectively attend to speakers based on their distance from a listener remains a fundamental challenge for both biological and artificial auditory systems. While humans can reasonably localize sound direct...",
@@ -2624,14 +2632,6 @@
         "authors": "Chang Meng, Xiangfei Hu et al.",
         "published": "2026-12-11",
         "link": "http://arxiv.org/pdf/2612.18973v1",
-        "category": "AI Accelerator"
-      },
-      {
-        "title": "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality",
-        "summary": "As AI accelerates knowledge-work production, human work increasingly centers on coordination, prioritization, and judgment. Meetings are critical to this work, but unclear goals, misaligned expectations, and undefined su...",
-        "authors": "Lev Tankelevitch, Emily Doherty et al.",
-        "published": "2026-12-11",
-        "link": "http://arxiv.org/pdf/2612.18618v1",
         "category": "AI Accelerator"
       }
     ]
