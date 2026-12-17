@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 18:14:47 CST (UTC+8)",
+  "last_updated": "2026-12-17 11:24:21 CST (UTC+8)",
   "status": "LIVE_CLOUD_SYNC",
   "macro_kpis": {
     "csp_capex": {
@@ -150,14 +150,14 @@
           71.0
         ]
       },
-      "price": 119.22,
-      "market_cap_b": 2861.3,
+      "price": 123.28,
+      "market_cap_b": 2958.7,
       "revenue_yoy": 103.2,
       "gross_margin": 74.9,
       "operating_margin": 66.1,
       "fcf_b": 77.34,
       "debt_to_ebitda": 0.16,
-      "market_cap_usd_b": 2861.3,
+      "market_cap_usd_b": 2958.7,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -194,28 +194,28 @@
       ],
       "news": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
-          "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
+          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+          "link": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16"
         },
         {
-          "title": "Nvidia stock hits lowest level since May 2025",
-          "link": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
+          "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+          "link": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         },
         {
-          "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
-          "link": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
+          "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
+          "link": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+          "link": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20",
-          "link": "https://finance.yahoo.com/video/investors-weigh-2027-price-targets-nvidia-buy-now--pay-later-chips-tech-leaders-at-g20-184507048.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         }
       ]
     },
@@ -278,14 +278,14 @@
           76.8
         ]
       },
-      "price": 349.95,
-      "market_cap_b": 1670.5,
+      "price": 360.68,
+      "market_cap_b": 1721.8,
       "revenue_yoy": 96.7,
       "gross_margin": 74.1,
       "operating_margin": 51.7,
       "fcf_b": 32.39,
       "debt_to_ebitda": 0.9,
-      "market_cap_usd_b": 1670.5,
+      "market_cap_usd_b": 1721.8,
       "arxiv_papers": [
         {
           "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
@@ -322,28 +322,28 @@
       ],
       "news": [
         {
-          "title": "Why Broadcom Is a Top AI Stock for 2027",
-          "link": "https://www.fool.com/investing/2026/12/16/why-broadcom-is-a-top-ai-stock-for-2027/",
-          "publisher": "Motley Fool",
+          "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+          "link": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-16"
         },
         {
-          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
-          "publisher": "Stocktwits",
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "link": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-16"
         },
         {
-          "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15"
+          "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+          "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-17"
         },
         {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15"
+          "title": "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-fair-value-021137749.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-17"
         }
       ]
     },
@@ -406,14 +406,14 @@
           14.2
         ]
       },
-      "price": 415.79,
-      "market_cap_b": 688.2,
+      "price": 454.45,
+      "market_cap_b": 752.1,
       "revenue_yoy": 44.7,
       "gross_margin": 56.0,
       "operating_margin": 17.8,
       "fcf_b": 7.36,
       "debt_to_ebitda": 0.83,
-      "market_cap_usd_b": 688.2,
+      "market_cap_usd_b": 752.1,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -450,26 +450,26 @@
       ],
       "news": [
         {
-          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-          "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
-          "publisher": "Stocktwits",
+          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
+          "publisher": "Motley Fool",
           "published": "2026-12-16"
         },
         {
-          "title": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html",
-          "publisher": "Zacks",
+          "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+          "publisher": "Motley Fool",
           "published": "2026-12-16"
         },
         {
-          "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips. That’s a Warning for Nvidia’s Cash Flow",
-          "link": "https://www.tikr.com/blog/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-thats-a-warning-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-fv4gfxhc",
-          "publisher": "TIKR",
+          "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
           "published": "2026-12-16"
         },
         {
-          "title": "Oracle’s CEO Sees a “Higher Demand Environment” Than Ever as Cloud Infrastructure Revenue More Than Doubles",
-          "link": "https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328",
+          "title": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
+          "link": "https://www.tikr.com/blog/micron-and-sk-hynix-stocks-are-absurdly-cheap-now-time-to-buy?ref=yahoofinance&tlnk=yf-261216-qp9f9fmx",
           "publisher": "TIKR",
           "published": "2026-12-16"
         }
@@ -534,14 +534,14 @@
           2.75
         ]
       },
-      "price": 156.44,
-      "market_cap_b": 167.4,
+      "price": 170.79,
+      "market_cap_b": 182.7,
       "revenue_yoy": 27.1,
       "gross_margin": 97.4,
       "operating_margin": 17.0,
       "fcf_b": 1.14,
       "debt_to_ebitda": 0.44,
-      "market_cap_usd_b": 167.4,
+      "market_cap_usd_b": 182.7,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -578,28 +578,28 @@
       ],
       "news": [
         {
-          "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
-          "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-15"
+          "title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16"
         },
         {
-          "title": "Why Arm Holdings Stock Was Moving Higher Today",
-          "link": "https://www.fool.com/investing/2026/12/15/why-arm-holdings-stock-was-moving-higher-today/",
+          "title": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/arm-stocks-jump-8-81-190132759.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Why Arm Holdings Stock Jumped Today",
+          "link": "https://www.fool.com/investing/2026/12/16/why-arm-holdings-stock-jumped-today/",
           "publisher": "Motley Fool",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         },
         {
-          "title": "Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”",
-          "link": "https://www.tikr.com/blog/arm-soars-6-as-oracle-beats-and-says-its-ai-build-out-is-fully-funded?ref=yahoofinance&tlnk=yf-261215-hgc3m4gq",
-          "publisher": "TIKR",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Happy Holidays! Fuel prices are diving — for now",
-          "link": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now",
-          "publisher": "TheStreet",
-          "published": "2026-12-13"
+          "title": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -662,14 +662,14 @@
           7.9
         ]
       },
-      "price": 168.22,
-      "market_cap_b": 64.8,
+      "price": 181.13,
+      "market_cap_b": 69.7,
       "revenue_yoy": 61.2,
       "gross_margin": 38.1,
       "operating_margin": 21.1,
       "fcf_b": 2.96,
       "debt_to_ebitda": 1.05,
-      "market_cap_usd_b": 64.8,
+      "market_cap_usd_b": 69.7,
       "arxiv_papers": [
         {
           "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
@@ -706,28 +706,28 @@
       ],
       "news": [
         {
-          "title": "GE Vernova Lost 20% in 3 Months as JPMorgan Calls a Peak. Its Backlog Is Still Growing",
-          "link": "https://www.tikr.com/blog/ge-vernova-lost-20-in-3-months-as-jpmorgan-calls-a-peak-its-backlog-is-still-growing?ref=yahoofinance&tlnk=yf-261215-cvg8cwr9",
+          "title": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
+          "link": "https://www.tikr.com/blog/bloom-energy-soars-7-ge-vernova-up-8-as-ai-power-stocks-rebound-from-selloff?ref=yahoofinance&tlnk=yf-261216-759pgh72",
           "publisher": "TIKR",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
         },
         {
-          "title": "AI Data Centers Have Another Bottleneck. This Stock Could Be a Beneficiary",
-          "link": "https://247wallst.com/investing/2026/12/15/ai-data-centers-have-another-bottleneck-this-stock-could-be-a-beneficiary/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "How Sales Outlook Hike Will Impact Vertiv Stock Investors",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sales-outlook-hike-impact-vertiv-140941491.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Sterling Infrastructure Is Down 69% From Its June High While Its Earnings Doubled. Time to Load Up?",
-          "link": "https://www.tikr.com/blog/sterling-infrastructure-is-down-72-from-its-june-high-while-its-earnings-doubled-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-2h37fcf2",
+          "title": "CoreWeave Soars 12% as Jabil’s AI Beat Sparks Rebound in Battered AI Stocks",
+          "link": "https://www.tikr.com/blog/coreweave-soars-12-as-jabils-ai-beat-sparks-rebound-in-battered-ai-stocks?ref=yahoofinance&tlnk=yf-261216-6h3jcrf6",
           "publisher": "TIKR",
-          "published": "2026-12-15"
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html",
+          "publisher": "Zacks",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -790,72 +790,72 @@
           312.0
         ]
       },
-      "price": 422.28,
-      "market_cap_b": 3135.9,
+      "price": 422.29,
+      "market_cap_b": 3136.0,
       "revenue_yoy": 18.8,
       "gross_margin": 67.7,
       "operating_margin": 47.1,
       "fcf_b": 2.99,
       "debt_to_ebitda": 0.65,
-      "market_cap_usd_b": 3135.9,
+      "market_cap_usd_b": 3136.0,
       "arxiv_papers": [
         {
-          "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
-          "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
-          "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
-          "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24945v1",
+          "title": "A Roofline Analysis of Communication in Distributed LLM Inference",
+          "summary": "Roofline analysis guides performance optimization by identifying resource bottlenecks and quantifying optimization headroom. In distributed large language model (LLM) inference, communication constraints and dependencies...",
+          "authors": "Quanfeng Lv, He Kong et al.",
+          "published": "2026-12-16",
+          "link": "http://arxiv.org/pdf/2612.26201v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-          "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
-          "authors": "Fanfan Liu, Youyang Yin et al.",
-          "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24780v1",
+          "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+          "summary": "Mixture-of-Experts (MoE) LLMs activate only a few experts for each token, so offloading the massive expert weights to CPU DRAM has become a standard practice. In confidential computing, however, this offloading incurs le...",
+          "authors": "Yucheng Fu, Tianyao Gu et al.",
+          "published": "2026-12-16",
+          "link": "http://arxiv.org/pdf/2612.25731v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
-          "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
-          "authors": "Hannah Atmer, Stefanos Kaxiras",
+          "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+          "summary": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (contin...",
+          "authors": "Keerthi Gopalakrishnan, Aysenur Inan et al.",
           "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24686v1",
+          "link": "http://arxiv.org/pdf/2612.25649v1",
           "category": "LLM MoE"
         },
         {
-          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
-          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
-          "authors": "Jialiang Tang, Yuan Wei et al.",
+          "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+          "summary": "Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however, redundancy reduces diversity and degrades prediction quality. Exist...",
+          "authors": "Mary Collins, Christine Schubert Kabban et al.",
           "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24643v1",
+          "link": "http://arxiv.org/pdf/2612.25509v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
-          "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/",
-          "publisher": "Motley Fool",
+          "title": "Cybersecurity experts say don't panic about recent AI announcements",
+          "link": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html",
+          "publisher": "Yahoo Finance",
           "published": "2026-12-16"
         },
         {
-          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
+          "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
           "publisher": "Stocktwits",
-          "published": "2026-12-16"
+          "published": "2026-12-17"
         },
         {
-          "title": "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
-          "link": "https://www.barrons.com/articles/allstate-ai-cyberattack-corporate-risk-93628fcf?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-16"
+          "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
+          "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-17"
         },
         {
-          "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
-          "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-16"
+          "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
+          "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-17"
         }
       ]
     },
@@ -918,72 +918,72 @@
           92.4
         ]
       },
-      "price": 262.57,
-      "market_cap_b": 3228.0,
+      "price": 266.0,
+      "market_cap_b": 3270.2,
       "revenue_yoy": 24.7,
       "gross_margin": 60.9,
       "operating_margin": 33.3,
       "fcf_b": -1.16,
       "debt_to_ebitda": 0.81,
-      "market_cap_usd_b": 3228.0,
+      "market_cap_usd_b": 3270.2,
       "arxiv_papers": [
         {
-          "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
-          "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
-          "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
-          "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24945v1",
+          "title": "A Roofline Analysis of Communication in Distributed LLM Inference",
+          "summary": "Roofline analysis guides performance optimization by identifying resource bottlenecks and quantifying optimization headroom. In distributed large language model (LLM) inference, communication constraints and dependencies...",
+          "authors": "Quanfeng Lv, He Kong et al.",
+          "published": "2026-12-16",
+          "link": "http://arxiv.org/pdf/2612.26201v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-          "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
-          "authors": "Fanfan Liu, Youyang Yin et al.",
-          "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24780v1",
+          "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+          "summary": "Mixture-of-Experts (MoE) LLMs activate only a few experts for each token, so offloading the massive expert weights to CPU DRAM has become a standard practice. In confidential computing, however, this offloading incurs le...",
+          "authors": "Yucheng Fu, Tianyao Gu et al.",
+          "published": "2026-12-16",
+          "link": "http://arxiv.org/pdf/2612.25731v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
-          "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
-          "authors": "Hannah Atmer, Stefanos Kaxiras",
+          "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+          "summary": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (contin...",
+          "authors": "Keerthi Gopalakrishnan, Aysenur Inan et al.",
           "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24686v1",
+          "link": "http://arxiv.org/pdf/2612.25649v1",
           "category": "LLM MoE"
         },
         {
-          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
-          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
-          "authors": "Jialiang Tang, Yuan Wei et al.",
+          "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+          "summary": "Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however, redundancy reduces diversity and degrades prediction quality. Exist...",
+          "authors": "Mary Collins, Christine Schubert Kabban et al.",
           "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24643v1",
+          "link": "http://arxiv.org/pdf/2612.25509v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
-          "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
-          "publisher": "Motley Fool",
-          "published": "2026-12-16"
-        },
-        {
-          "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
-          "link": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-16"
-        },
-        {
-          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
+          "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB",
           "publisher": "Stocktwits",
-          "published": "2026-12-16"
+          "published": "2026-12-17"
         },
         {
-          "title": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
-          "link": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph",
-          "publisher": "TIKR",
-          "published": "2026-12-16"
+          "title": "How Investors May Respond To Google (GOOGL) FTC Privacy Settlement",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-google-googl-021108586.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
+          "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
+          "link": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex",
+          "publisher": "Bisnow",
+          "published": "2026-12-17"
         }
       ]
     },
@@ -1046,14 +1046,14 @@
           171.5
         ]
       },
-      "price": 250.87,
-      "market_cap_b": 2712.7,
+      "price": 250.29,
+      "market_cap_b": 2706.4,
       "revenue_yoy": 12.1,
       "gross_margin": 51.4,
       "operating_margin": 13.1,
       "fcf_b": -34.73,
       "debt_to_ebitda": 1.66,
-      "market_cap_usd_b": 2712.7,
+      "market_cap_usd_b": 2706.4,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -1090,28 +1090,28 @@
       ],
       "news": [
         {
-          "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
-          "link": "https://finance.yahoo.com/technology/article/amazon-doubles-down-on-threat-to-move-delivery-operations-out-of-nyc-if-mamdani-backed-bill-passes-221757328.html",
+          "title": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+          "link": "https://finance.yahoo.com/video/nyc-delivery-protection-act-poised-to-license-regulate-amazon-delivery-drivers-144550756.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-16"
+        },
+        {
+          "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+          "link": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
-          "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/",
-          "publisher": "Motley Fool",
           "published": "2026-12-16"
         },
         {
-          "title": "Amazon expands 30-minute delivery service to 300 US locations",
-          "link": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/",
-          "publisher": "Retail Insight Network",
-          "published": "2026-12-16"
+          "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO",
+          "publisher": "Stocktwits",
+          "published": "2026-12-17"
         },
         {
-          "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-16"
+          "title": "MacKenzie Scott Just Gave Feeding America $1 Billion, About 1% of What Her Amazon Shares From the Jeff Bezos Divorce Would Be Worth Today. Here’s What a 66-Year-Old Who Bought Amazon That Day Saves by Giving the Way She Does",
+          "link": "https://247wallst.com/investing/2026/12/16/mackenzie-scott-just-gave-feeding-america-1-billion-about-1-of-what-her-amazon-shares-from-the-jeff-bezos-divorce-would-be-worth-today-heres-what-a-66-year-old-who-bought-amazon-that-day-saves-by/",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-17"
         }
       ]
     },
@@ -1174,14 +1174,14 @@
           108.0
         ]
       },
-      "price": 108.32,
-      "market_cap_b": 337.7,
+      "price": 112.42,
+      "market_cap_b": 350.5,
       "revenue_yoy": 37.6,
       "gross_margin": 61.9,
       "operating_margin": 35.2,
       "fcf_b": -48.38,
       "debt_to_ebitda": 4.39,
-      "market_cap_usd_b": 337.7,
+      "market_cap_usd_b": 350.5,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -1218,27 +1218,27 @@
       ],
       "news": [
         {
-          "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-          "link": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html",
+          "title": "What the latest VIX spike may be trying to tell investors",
+          "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
           "publisher": "Yahoo Finance Video",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
-          "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-15"
-        },
-        {
-          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
-          "publisher": "Stocktwits",
           "published": "2026-12-16"
         },
         {
-          "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-          "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-          "publisher": "Zacks",
+          "title": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ",
+          "publisher": "Stocktwits",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Review & Preview: Miracle on Wall Street?",
+          "link": "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Oracle wants to help pay power bills near its new data center",
+          "link": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills",
+          "publisher": "TheStreet",
           "published": "2026-12-16"
         }
       ]
@@ -1302,72 +1302,72 @@
           4.9
         ]
       },
-      "price": 177.96,
-      "market_cap_b": 428.8,
+      "price": 182.96,
+      "market_cap_b": 440.8,
       "revenue_yoy": 95.9,
       "gross_margin": 84.7,
       "operating_margin": 45.6,
       "fcf_b": 2.65,
       "debt_to_ebitda": 0.07,
-      "market_cap_usd_b": 428.8,
+      "market_cap_usd_b": 440.8,
       "arxiv_papers": [
         {
-          "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
-          "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
-          "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
-          "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24945v1",
+          "title": "A Roofline Analysis of Communication in Distributed LLM Inference",
+          "summary": "Roofline analysis guides performance optimization by identifying resource bottlenecks and quantifying optimization headroom. In distributed large language model (LLM) inference, communication constraints and dependencies...",
+          "authors": "Quanfeng Lv, He Kong et al.",
+          "published": "2026-12-16",
+          "link": "http://arxiv.org/pdf/2612.26201v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-          "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
-          "authors": "Fanfan Liu, Youyang Yin et al.",
-          "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24780v1",
+          "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+          "summary": "Mixture-of-Experts (MoE) LLMs activate only a few experts for each token, so offloading the massive expert weights to CPU DRAM has become a standard practice. In confidential computing, however, this offloading incurs le...",
+          "authors": "Yucheng Fu, Tianyao Gu et al.",
+          "published": "2026-12-16",
+          "link": "http://arxiv.org/pdf/2612.25731v1",
           "category": "LLM MoE"
         },
         {
-          "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
-          "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
-          "authors": "Hannah Atmer, Stefanos Kaxiras",
+          "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+          "summary": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (contin...",
+          "authors": "Keerthi Gopalakrishnan, Aysenur Inan et al.",
           "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24686v1",
+          "link": "http://arxiv.org/pdf/2612.25649v1",
           "category": "LLM MoE"
         },
         {
-          "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
-          "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
-          "authors": "Jialiang Tang, Yuan Wei et al.",
+          "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+          "summary": "Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however, redundancy reduces diversity and degrades prediction quality. Exist...",
+          "authors": "Mary Collins, Christine Schubert Kabban et al.",
           "published": "2026-12-15",
-          "link": "http://arxiv.org/pdf/2612.24643v1",
+          "link": "http://arxiv.org/pdf/2612.25509v1",
           "category": "LLM MoE"
         }
       ],
       "news": [
         {
-          "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-increases-214503022.html",
-          "publisher": "Zacks",
-          "published": "2026-12-15"
+          "title": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO",
+          "publisher": "Stocktwits",
+          "published": "2026-12-17"
         },
         {
-          "title": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html",
-          "publisher": "Zacks",
-          "published": "2026-12-15"
+          "title": "Why Palantir Technologies (PLTR) Is Back In The Spotlight",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-palantir-technologies-pltr-back-211327754.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16"
         },
         {
-          "title": "AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-stocks-hit-perfect-storm-173006028.html",
-          "publisher": "Benzinga",
-          "published": "2026-12-15"
+          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16"
         },
         {
-          "title": "5 Best 10x Stocks to Buy Now",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-10x-stocks-buy-171356951.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-15"
+          "title": "What a Bigger Palantir Partnership Means for Zeta Global Stock",
+          "link": "https://www.barchart.com/story/news/9316411/what-a-bigger-palantir-partnership-means-for-zeta-global-stock",
+          "publisher": "Barchart",
+          "published": "2026-12-16"
         }
       ]
     },
@@ -1430,14 +1430,14 @@
           2600.0
         ]
       },
-      "price": 2020.0,
-      "market_cap_b": 52383.4,
+      "price": 2085.0,
+      "market_cap_b": 54069.0,
       "revenue_yoy": 50.9,
       "gross_margin": 65.8,
       "operating_margin": 58.0,
       "fcf_b": 1042.59,
       "debt_to_ebitda": 0.3,
-      "market_cap_usd_b": 1637.0,
+      "market_cap_usd_b": 1689.7,
       "arxiv_papers": [
         {
           "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
@@ -1474,28 +1474,28 @@
       ],
       "news": [
         {
-          "title": "Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design",
-          "link": "https://www.tikr.com/blog/opinion-fast-custom-chips-could-be-very-bad-for-tsmc-per-a-podcast-guest-its-moat-rests-on-slow-design?ref=yahoofinance&tlnk=yf-261216-hmqvghvc",
+          "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
+          "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+          "link": "https://www.fool.com/investing/2026/12/16/here-s-where-i-think-taiwan-semiconductor-stock-will-be-in-3-years/",
+          "publisher": "Motley Fool",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More",
+          "link": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-taiwan-semiconductor?ref=yahoofinance&tlnk=yf-261216-3m2f5mp3",
           "publisher": "TIKR",
           "published": "2026-12-16"
         },
         {
-          "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-          "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq",
+          "title": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+          "link": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc",
           "publisher": "Stocktwits",
           "published": "2026-12-16"
-        },
-        {
-          "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-          "link": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html",
-          "publisher": "Reuters",
-          "published": "2026-12-16"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
-          "link": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-15"
         }
       ]
     },
@@ -1558,14 +1558,14 @@
           75.0
         ]
       },
-      "price": 4495.0,
-      "market_cap_b": 388.1,
+      "price": 4600.0,
+      "market_cap_b": 397.2,
       "revenue_yoy": 296.5,
       "gross_margin": 26.9,
       "operating_margin": 18.4,
       "fcf_b": -21.0,
       "debt_to_ebitda": 0.03,
-      "market_cap_usd_b": 12.1,
+      "market_cap_usd_b": 12.4,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -1686,14 +1686,14 @@
           150.0
         ]
       },
-      "price": 1700.0,
-      "market_cap_b": 953.8,
+      "price": 1850.0,
+      "market_cap_b": 1038.0,
       "revenue_yoy": 65.5,
       "gross_margin": 18.6,
       "operating_margin": 13.8,
       "fcf_b": -24.13,
       "debt_to_ebitda": 0.39,
-      "market_cap_usd_b": 29.8,
+      "market_cap_usd_b": 32.4,
       "arxiv_papers": [
         {
           "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
@@ -1814,14 +1814,14 @@
           440.0
         ]
       },
-      "price": 1505.0,
-      "market_cap_b": 879.0,
+      "price": 1590.0,
+      "market_cap_b": 928.6,
       "revenue_yoy": 62.9,
       "gross_margin": 8.3,
       "operating_margin": 6.8,
       "fcf_b": -88.8,
       "debt_to_ebitda": 2.06,
-      "market_cap_usd_b": 27.5,
+      "market_cap_usd_b": 29.0,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -1942,14 +1942,14 @@
           1380.0
         ]
       },
-      "price": 212.0,
-      "market_cap_b": 2983.7,
+      "price": 216.5,
+      "market_cap_b": 3047.1,
       "revenue_yoy": 46.5,
       "gross_margin": 6.0,
       "operating_margin": 3.6,
       "fcf_b": -203.72,
       "debt_to_ebitda": 3.27,
-      "market_cap_usd_b": 93.2,
+      "market_cap_usd_b": 95.2,
       "arxiv_papers": [
         {
           "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
@@ -2070,14 +2070,14 @@
           810.0
         ]
       },
-      "price": 264.0,
-      "market_cap_b": 1082.3,
+      "price": 273.0,
+      "market_cap_b": 1119.2,
       "revenue_yoy": 125.2,
       "gross_margin": 5.1,
       "operating_margin": 3.2,
       "fcf_b": -95.05,
       "debt_to_ebitda": 3.09,
-      "market_cap_usd_b": 33.8,
+      "market_cap_usd_b": 35.0,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -2198,14 +2198,14 @@
           78.0
         ]
       },
-      "price": 2360.0,
-      "market_cap_b": 931.0,
+      "price": 2535.0,
+      "market_cap_b": 1000.0,
       "revenue_yoy": 51.8,
       "gross_margin": 30.8,
       "operating_margin": 25.5,
       "fcf_b": 32.25,
       "debt_to_ebitda": 0.7,
-      "market_cap_usd_b": 29.1,
+      "market_cap_usd_b": 31.2,
       "arxiv_papers": [
         {
           "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
@@ -2260,10 +2260,10 @@
           "published": "Wed, 07 Oct 2026"
         },
         {
-          "title": "Taiwan Stocks Plunge 2,393 Points; AI High-Flyers Elite Material, Unimicron, Asia Vital Components Hit Limit Down as Foreign Brokerage Says Valuation Overcorrected - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oeDRXYlZOeHZOQ1FJVnlBdnI3V3BFR0NBbk1aRFlsNFFVSVBudlRaUUxmVFRJOTdMck44RXBwWTF0djdocTdIZHpyMTRkTzRhR2VNUGtGSlA5STNzenBuanJHRWFoOUoxYzViYXhhWHlaS1hibkE?oc=5",
+          "title": "Asia Vital Components Co., Ltd. (3017.TW) stock price, news, quote and history - Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lTGtzdnJzbkVOcnJ5aC1XajF3OGdYN1pLTnJkZG5zS3g5QXlSWGVLTDZqR0xWNTdtV3NQTDlzR1hsaFpHRWQ2MzJ2ZGkyaTEzSjJlSGhB?oc=5",
           "publisher": "Google News",
-          "published": "Fri, 20 Nov 2026"
+          "published": "Sat, 02 Jun 2018"
         }
       ]
     },
@@ -2326,14 +2326,14 @@
           350.0
         ]
       },
-      "price": 971.0,
-      "market_cap_b": 2522.2,
+      "price": 1025.0,
+      "market_cap_b": 2662.5,
       "revenue_yoy": 31.1,
       "gross_margin": 35.3,
       "operating_margin": 16.9,
       "fcf_b": 44.52,
       "debt_to_ebitda": 0.77,
-      "market_cap_usd_b": 78.8,
+      "market_cap_usd_b": 83.2,
       "arxiv_papers": [
         {
           "title": "Performance of a monolithic stitched sensor with timing: the ALICE ITS3 MOST",
@@ -2399,39 +2399,55 @@
   "arxiv_papers_by_category": {
     "LLM MoE": [
       {
-        "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
-        "summary": "Test-time adaptation (TTA) must cope with conditions that disappear and return. Updating a single model can overwrite useful adaptations, whereas test-time mixtures of experts store separate parameter states and require ...",
-        "authors": "Dwarikanath Mahapatra, Abhijit Das et al.",
-        "published": "2026-12-15",
-        "link": "http://arxiv.org/pdf/2612.24945v1",
+        "title": "A Roofline Analysis of Communication in Distributed LLM Inference",
+        "summary": "Roofline analysis guides performance optimization by identifying resource bottlenecks and quantifying optimization headroom. In distributed large language model (LLM) inference, communication constraints and dependencies...",
+        "authors": "Quanfeng Lv, He Kong et al.",
+        "published": "2026-12-16",
+        "link": "http://arxiv.org/pdf/2612.26201v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-        "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabil...",
-        "authors": "Fanfan Liu, Youyang Yin et al.",
-        "published": "2026-12-15",
-        "link": "http://arxiv.org/pdf/2612.24780v1",
+        "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+        "summary": "Mixture-of-Experts (MoE) LLMs activate only a few experts for each token, so offloading the massive expert weights to CPU DRAM has become a standard practice. In confidential computing, however, this offloading incurs le...",
+        "authors": "Yucheng Fu, Tianyao Gu et al.",
+        "published": "2026-12-16",
+        "link": "http://arxiv.org/pdf/2612.25731v1",
         "category": "LLM MoE"
       },
       {
-        "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
-        "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better....",
-        "authors": "Hannah Atmer, Stefanos Kaxiras",
+        "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+        "summary": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (contin...",
+        "authors": "Keerthi Gopalakrishnan, Aysenur Inan et al.",
         "published": "2026-12-15",
-        "link": "http://arxiv.org/pdf/2612.24686v1",
+        "link": "http://arxiv.org/pdf/2612.25649v1",
         "category": "LLM MoE"
       },
       {
-        "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
-        "summary": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts...",
-        "authors": "Jialiang Tang, Yuan Wei et al.",
+        "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+        "summary": "Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however, redundancy reduces diversity and degrades prediction quality. Exist...",
+        "authors": "Mary Collins, Christine Schubert Kabban et al.",
         "published": "2026-12-15",
-        "link": "http://arxiv.org/pdf/2612.24643v1",
+        "link": "http://arxiv.org/pdf/2612.25509v1",
         "category": "LLM MoE"
       }
     ],
     "Transformer & Attention": [
+      {
+        "title": "Learning spatiotemporal features of absorbing-state phase transitions with a CNN--Transformer network",
+        "summary": "Identifying critical points of nonequilibrium phase transitions from the spatiotemporal evolution of microscopic configurations is an important problem in statistical physics. In this work, we propose a hybrid neural net...",
+        "authors": "Feng Gao, Jianmin Shen et al.",
+        "published": "2026-12-16",
+        "link": "http://arxiv.org/pdf/2612.25896v1",
+        "category": "Transformer & Attention"
+      },
+      {
+        "title": "A Laboratory Model for Studying a Simplified Transformer",
+        "summary": "A Transformer used in practice is a complex model with many interacting components. This makes it difficult to understand what each component does and how the model learns to solve a task. To study these questions, we pr...",
+        "authors": "Natan Kruglyak",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.25429v1",
+        "category": "Transformer & Attention"
+      },
       {
         "title": "SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation",
         "summary": "Instance segmentation is a critical computer vision task for applications ranging from autonomous driving to medical imaging, but existing methods struggle to balance high-quality segmentation with real-time performance....",
@@ -2447,25 +2463,25 @@
         "published": "2026-12-15",
         "link": "http://arxiv.org/pdf/2612.24497v1",
         "category": "Transformer & Attention"
-      },
-      {
-        "title": "Attention: Demystifying the Foundations of Transformers for Statisticians and Data Scientists",
-        "summary": "In statistics and data science, we often need to model complex dependencies among observations. When large quantities of data are available, the attention mechanism and transformers from the artificial intelligence liter...",
-        "authors": "Edric Tam, Barbara Engelhardt",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.23450v1",
-        "category": "Transformer & Attention"
-      },
-      {
-        "title": "Tight VC-Dimension Bounds for Delta Linear Attention",
-        "summary": "We establish matching VC-dimension bounds for delta linear attention using affine projections and gates, with residual connections and without normalization or feed-forward sublayers. Let positive integers $L,T,d,r$ deno...",
-        "authors": "Ye Su, Yong Liu",
-        "published": "2026-12-14",
-        "link": "http://arxiv.org/pdf/2612.22274v1",
-        "category": "Transformer & Attention"
       }
     ],
     "RL & Test-Time Compute": [
+      {
+        "title": "JevAgent: Bringing Decision Models into Agent Systems",
+        "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation...",
+        "authors": "Tao Zhang, Ziqi Zhang et al.",
+        "published": "2026-12-16",
+        "link": "http://arxiv.org/pdf/2612.26255v1",
+        "category": "RL & Test-Time Compute"
+      },
+      {
+        "title": "Can LLMs Plan Without PDDL Post-Training?",
+        "summary": "In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-th...",
+        "authors": "Augusto B. Corrêa, Alexander Tuisov et al.",
+        "published": "2026-12-15",
+        "link": "http://arxiv.org/pdf/2612.25471v1",
+        "category": "RL & Test-Time Compute"
+      },
       {
         "title": "Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization",
         "summary": "Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as an effective paradigm for eliciting reasoning capabilities in large language models (LLMs), yet its application to classification tasks with limited la...",
@@ -2481,25 +2497,17 @@
         "published": "2026-12-12",
         "link": "http://arxiv.org/pdf/2612.19853v1",
         "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution",
-        "summary": "While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how r...",
-        "authors": "Zhenyu Lu, Liupeng Li et al.",
-        "published": "2026-12-12",
-        "link": "http://arxiv.org/pdf/2612.19760v1",
-        "category": "RL & Test-Time Compute"
-      },
-      {
-        "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
-        "summary": "We present Robotic Reward-R1, a video-language reward model that reasons before it scores and that replaces the task-specific success classifier in world-model-based policy optimization without any in-domain reward train...",
-        "authors": "Ming Liu, Liwen Wang et al.",
-        "published": "2026-12-11",
-        "link": "http://arxiv.org/pdf/2612.19314v1",
-        "category": "RL & Test-Time Compute"
       }
     ],
     "Multimodal & World Models": [
+      {
+        "title": "CAMERA: Coverage-Aware Multimodal Enterprise Risk Assessment",
+        "summary": "Financial statements can lag behind changes in operating conditions, while news coverage may omit details relevant to corporate risk. Publicly available visual evidence, such as photographs of production facilities and w...",
+        "authors": "Yuyang Shen, Dingcheng Liu et al.",
+        "published": "2026-12-16",
+        "link": "http://arxiv.org/pdf/2612.26148v1",
+        "category": "Multimodal & World Models"
+      },
       {
         "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
         "summary": "Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about ...",
@@ -2522,14 +2530,6 @@
         "authors": "Heming Dong, Yibing Fu et al.",
         "published": "2026-12-15",
         "link": "http://arxiv.org/pdf/2612.24124v1",
-        "category": "Multimodal & World Models"
-      },
-      {
-        "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
-        "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on exter...",
-        "authors": "Yuan Zhang, Junwen Pan et al.",
-        "published": "2026-12-15",
-        "link": "http://arxiv.org/pdf/2612.23921v1",
         "category": "Multimodal & World Models"
       }
     ],
